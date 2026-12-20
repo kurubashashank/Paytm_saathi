@@ -18,15 +18,18 @@ settings = get_settings()
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    db = get_database()
-    init_db(db)
-    # Auto-seed demo workers & Ravi Kumar (WK0001) on first startup if empty
-    user_cnt = int(db["users"].count_documents({}))
-    if user_cnt == 0:
-        try:
-            import_synthetic_dataset(db, worker_limit=15, assess_worker_id="WK0001")
-        except FileNotFoundError:
-            pass
+    try:
+        db = get_database()
+        init_db(db)
+        # Auto-seed demo workers & Ravi Kumar (WK0001) on first startup if empty
+        user_cnt = int(db["users"].count_documents({}))
+        if user_cnt == 0:
+            try:
+                import_synthetic_dataset(db, worker_limit=15, assess_worker_id="WK0001")
+            except FileNotFoundError:
+                pass
+    except Exception as exc:
+        logger.warning("Startup DB initialization skipped/deferred: %s", exc)
     yield
 
 
