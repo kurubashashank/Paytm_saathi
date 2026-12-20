@@ -40,6 +40,8 @@ class Settings(BaseSettings):
     smtp_port: int = 587
     smtp_email: str = ""
     smtp_app_password: str = ""
+    resend_api_key: str = ""
+    resend_from_email: str = "Paytm Saathi <onboarding@resend.dev>"
 
     # Dataset locations
     paysim_csv_path: str = str(PROJECT_ROOT / "PS_20174392719_1491204439457_log.csv")

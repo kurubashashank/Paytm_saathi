@@ -35,6 +35,29 @@ def email_status() -> dict[str, Any]:
 
 def send_email(to_email: str, subject: str, text_body: str, html_body: str | None = None) -> dict[str, Any]:
     s = get_settings()
+
+    # 1. Optional HTTPS email API (Resend) — works even when cloud hosts block outbound SMTP ports
+    if s.resend_api_key.strip():
+        try:
+            import httpx
+
+            resp = httpx.post(
+                "https://api.resend.com/emails",
+                headers={"Authorization": f"Bearer {s.resend_api_key.strip()}"},
+                json={
+                    "from": s.resend_from_email,
+                    "to": [to_email],
+                    "subject": subject,
+                    "text": text_body,
+                    **({"html": html_body} if html_body else {}),
+                },
+                timeout=12.0,
+            )
+            if resp.status_code in (200, 201):
+                return {"sent": True, "to": to_email, "subject": subject, "provider": "resend"}
+        except Exception:
+            pass
+
     if not s.smtp_configured:
         return {"sent": False, "reason": "SMTP credentials not configured in .env"}
 
@@ -48,8 +71,10 @@ def send_email(to_email: str, subject: str, text_body: str, html_body: str | Non
 
     app_pw = s.smtp_app_password.replace(" ", "")
 
+    # 2. Try configured SMTP port (default 587 STARTTLS), then fallback to 465 SMTP_SSL
+    last_exc: Exception | None = None
     try:
-        with smtplib.SMTP(s.smtp_host, s.smtp_port, timeout=15) as server:
+        with smtplib.SMTP(s.smtp_host, s.smtp_port, timeout=10) as server:
             server.ehlo()
             server.starttls()
             server.ehlo()
@@ -57,7 +82,18 @@ def send_email(to_email: str, subject: str, text_body: str, html_body: str | Non
             server.send_message(msg)
         return {"sent": True, "to": to_email, "subject": subject}
     except Exception as exc:
-        return {"sent": False, "reason": f"SMTP delivery failed: {type(exc).__name__}"}
+        last_exc = exc
+
+    try:
+        with smtplib.SMTP_SSL(s.smtp_host, 465, timeout=10) as server:
+            server.login(s.smtp_email, app_pw)
+            server.send_message(msg)
+        return {"sent": True, "to": to_email, "subject": subject}
+    except Exception as exc2:
+        return {
+            "sent": False,
+            "reason": f"SMTP delivery failed: {type(exc2).__name__} (cloud host may block outbound SMTP ports 587/465; configure RESEND_API_KEY for HTTPS email delivery)",
+        }
 
 
 def send_otp_email(to_email: str, otp_code: str, role: str) -> dict[str, Any]:
