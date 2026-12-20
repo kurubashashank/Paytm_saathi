@@ -1,0 +1,53 @@
+{
+  "profiles_rows": 1000,
+  "transactions_rows": 100000,
+  "scenarios_rows": 18,
+  "missing_values_profiles": 0,
+  "missing_values_transactions": 0,
+  "duplicate_worker_ids": 0,
+  "duplicate_transaction_ids": 0,
+  "invalid_amounts_le_0": 0,
+  "invalid_timestamps": 0,
+  "invalid_statuses": 0,
+  "invalid_directions": 0,
+  "invalid_worker_references": 0,
+  "invalid_scenario_types": 0,
+  "pending_failed_reversed_marked_suspicious": 0,
+  "normal_high_value_marked_suspicious": 0,
+  "suspicion_without_anomaly_flag": 0,
+  "anomaly_count": 11365,
+  "anomaly_pct": 11.37,
+  "fraud_suspicion_count": 5608,
+  "fraud_suspicion_pct": 5.61,
+  "status_distribution": {
+    "SUCCESS": 92659,
+    "FAILED": 2955,
+    "PENDING": 2927,
+    "REVERSED": 1459
+  },
+  "direction_distribution": {
+    "DEBIT": 61171,
+    "CREDIT": 38829
+  },
+  "scenario_counts": {
+    "DELIVERY_INCOME": 14468,
+    "NORMAL_EXPENSE": 14358,
+    "NORMAL_INCOME": 13709,
+    "FUEL_EXPENSE": 10767,
+    "CAB_AUTO_EARNINGS": 10652,
+    "FOOD_EXPENSE": 10044,
+    "UTILITY_PAYMENT": 4876,
+    "FAILED_TRANSACTION": 2955,
+    "NEW_RECIPIENT_PAYMENT": 2941,
+    "PENDING_TRANSACTION": 2927,
+    "NORMAL_HIGH_VALUE": 2420,
+    "SHORT_INTERVAL_BURST": 2330,
+    "UNUSUAL_TIMING": 1932,
+    "REVERSED_TRANSACTION": 1459,
+    "HIGH_VALUE_DEBIT_UNUSUAL": 1455,
+    "UNRECOGNIZED_DEBIT_REPORT": 983,
+    "DUPLICATE_CANDIDATE": 897,
+    "SUSPICIOUS_PATTERN_COMBO": 827
+  },
+  "passed_all_integrity_checks": true
+}

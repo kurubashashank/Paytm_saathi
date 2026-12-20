@@ -1,0 +1,1001 @@
+worker_id,display_name,worker_category,preferred_language,city,state,typical_daily_income,average_transaction_amount,average_daily_transaction_count,active_hours,usual_payment_channels,account_age_days,primary_bank,data_provenance
+WK0001,Ravi Kumar,food_delivery_partner,te,Hyderabad,Telangana,1650.0,480.0,10.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,420,SBI,SYNTHETIC
+WK0002,Murugan Sharma,food_delivery_partner,hi,Kolkata,West Bengal,1371.28,742.09,10.6,08:00-22:00,UPI|IMPS,624,Axis,SYNTHETIC
+WK0003,Salman Verma,cab_auto_driver,en,Chennai,Tamil Nadu,1256.76,692.95,10.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1143,SBI,SYNTHETIC
+WK0004,Varun Nair,independent_service_provider,te,Hyderabad,Telangana,1426.98,530.19,6.2,09:00-20:00,UPI|WALLET,670,SBI,SYNTHETIC
+WK0005,Nikhil Yadav,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1545.93,453.96,7.3,08:00-22:00,UPI|WALLET|IMPS,672,Yes Bank,SYNTHETIC
+WK0006,Selvam Kulkarni,cab_auto_driver,kn,Bengaluru,Karnataka,1713.08,710.23,10.2,06:00-22:00,UPI,1102,Kotak,SYNTHETIC
+WK0007,Deepa Kulkarni,food_delivery_partner,te,Hyderabad,Telangana,1458.13,508.65,10.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,70,IndusInd,SYNTHETIC
+WK0008,Manoj Patel,freelance_platform_worker,hi,Delhi,Delhi,2266.39,899.21,5.6,10:00-21:00,UPI,1130,PNB,SYNTHETIC
+WK0009,Rekha Kumar,cab_auto_driver,en,Hyderabad,Telangana,1527.34,562.72,6.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,810,IndusInd,SYNTHETIC
+WK0010,Karthik Shaik,food_delivery_partner,hi,Pune,Maharashtra,950.92,764.24,7.2,08:00-22:00,UPI,647,Axis,SYNTHETIC
+WK0011,Deepak Reddy,cab_auto_driver,hi,Kolkata,West Bengal,1860.16,619.28,5.6,06:00-22:00,UPI|IMPS,1345,SBI,SYNTHETIC
+WK0012,Lakshmi Naidu,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1658.22,384.39,10.1,06:00-22:00,UPI|BANK_TRANSFER|IMPS,825,Yes Bank,SYNTHETIC
+WK0013,Ramesh Iyer,food_delivery_partner,en,Hyderabad,Telangana,1396.0,441.37,5.8,08:00-22:00,UPI|IMPS,1431,SBI,SYNTHETIC
+WK0014,Srinivas Kulkarni,cab_auto_driver,hi,Hyderabad,Telangana,1277.19,843.82,10.0,06:00-22:00,UPI|WALLET,475,PNB,SYNTHETIC
+WK0015,Naveen Yadav,food_delivery_partner,ta,Chennai,Tamil Nadu,1356.81,649.43,4.6,08:00-22:00,UPI|WALLET|IMPS,1265,SBI,SYNTHETIC
+WK0016,Nikhil Shetty,freelance_platform_worker,en,Kolkata,West Bengal,2213.71,858.6,4.9,10:00-21:00,UPI|IMPS,696,Axis,SYNTHETIC
+WK0017,Arjun Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1187.15,827.11,10.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1413,IndusInd,SYNTHETIC
+WK0018,Ashok Yadav,cab_auto_driver,en,Hyderabad,Telangana,1325.61,831.67,10.8,06:00-22:00,UPI|WALLET,678,Axis,SYNTHETIC
+WK0019,Venkat Pillai,independent_service_provider,ta,Chennai,Tamil Nadu,1739.85,863.72,4.9,09:00-20:00,UPI,814,ICICI,SYNTHETIC
+WK0020,Salman Khan,food_delivery_partner,en,Bengaluru,Karnataka,1518.15,645.76,6.7,08:00-22:00,UPI|WALLET|IMPS,870,ICICI,SYNTHETIC
+WK0021,Geetha Verma,food_delivery_partner,hi,Hyderabad,Telangana,985.11,705.25,8.2,08:00-22:00,UPI,705,Axis,SYNTHETIC
+WK0022,Srinivas Nair,food_delivery_partner,kn,Bengaluru,Karnataka,1429.34,598.62,10.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,802,Yes Bank,SYNTHETIC
+WK0023,Manoj Naidu,cab_auto_driver,en,Kolkata,West Bengal,1183.35,943.05,7.5,06:00-22:00,UPI,990,SBI,SYNTHETIC
+WK0024,Venkat Kulkarni,cab_auto_driver,en,Pune,Maharashtra,1315.6,745.65,5.0,06:00-22:00,UPI|IMPS,1426,ICICI,SYNTHETIC
+WK0025,Kavitha Patel,independent_service_provider,en,Mumbai,Maharashtra,1434.85,938.94,9.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,470,Axis,SYNTHETIC
+WK0026,Karthik Naidu,freelance_platform_worker,te,Hyderabad,Telangana,1300.07,983.3,7.6,10:00-21:00,UPI|IMPS,1365,SBI,SYNTHETIC
+WK0027,Manoj Murthy,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,1353.05,548.08,8.7,10:00-21:00,UPI|IMPS,242,ICICI,SYNTHETIC
+WK0028,Balaji Das,cab_auto_driver,en,Chennai,Tamil Nadu,1950.67,697.12,7.5,06:00-22:00,UPI|WALLET|IMPS,792,ICICI,SYNTHETIC
+WK0029,Venkat Singh,cab_auto_driver,en,Hyderabad,Telangana,1307.97,819.18,6.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1252,HDFC,SYNTHETIC
+WK0030,Shankar Shetty,cab_auto_driver,en,Bengaluru,Karnataka,2052.24,517.25,6.4,06:00-22:00,UPI|BANK_TRANSFER,1338,PNB,SYNTHETIC
+WK0031,Murugan Sharma,cab_auto_driver,kn,Bengaluru,Karnataka,1375.32,600.38,7.2,06:00-22:00,UPI|BANK_TRANSFER,961,ICICI,SYNTHETIC
+WK0032,Karthik Kulkarni,food_delivery_partner,te,Hyderabad,Telangana,1570.82,793.95,6.6,08:00-22:00,UPI|WALLET,342,Yes Bank,SYNTHETIC
+WK0033,Harish Murthy,independent_service_provider,en,Mumbai,Maharashtra,1145.23,892.11,8.8,09:00-20:00,UPI|WALLET,1402,HDFC,SYNTHETIC
+WK0034,Deepa Pillai,independent_service_provider,en,Bengaluru,Karnataka,1477.94,512.19,8.0,09:00-20:00,UPI|WALLET|BANK_TRANSFER,992,PNB,SYNTHETIC
+WK0035,Varun Kumar,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1678.48,734.31,4.9,08:00-22:00,UPI,931,Axis,SYNTHETIC
+WK0036,Varun Kulkarni,cab_auto_driver,te,Hyderabad,Telangana,1932.96,544.41,10.1,06:00-22:00,UPI|WALLET,176,Yes Bank,SYNTHETIC
+WK0037,Karthik Pillai,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1262.93,408.93,8.5,06:00-22:00,UPI|BANK_TRANSFER,609,IndusInd,SYNTHETIC
+WK0038,Imran Rao,food_delivery_partner,ta,Chennai,Tamil Nadu,1292.43,673.65,6.0,08:00-22:00,UPI|WALLET,970,Axis,SYNTHETIC
+WK0039,Rohit Rao,freelance_platform_worker,kn,Bengaluru,Karnataka,2260.38,576.41,8.8,10:00-21:00,UPI|WALLET|BANK_TRANSFER|IMPS,418,Yes Bank,SYNTHETIC
+WK0040,Salman Patel,food_delivery_partner,te,Hyderabad,Telangana,1474.37,672.23,8.3,08:00-22:00,UPI|BANK_TRANSFER,237,IndusInd,SYNTHETIC
+WK0041,Ashok Sharma,cab_auto_driver,ta,Chennai,Tamil Nadu,2197.89,590.68,8.0,06:00-22:00,UPI|WALLET,438,SBI,SYNTHETIC
+WK0042,Swathi Das,cab_auto_driver,en,Pune,Maharashtra,1732.6,646.9,6.7,06:00-22:00,UPI|IMPS,1256,ICICI,SYNTHETIC
+WK0043,Rajesh Shetty,cab_auto_driver,kn,Bengaluru,Karnataka,1212.65,634.87,7.5,06:00-22:00,UPI|IMPS,525,Kotak,SYNTHETIC
+WK0044,Arjun Kulkarni,independent_service_provider,hi,Kolkata,West Bengal,1368.08,764.7,11.4,09:00-20:00,UPI|BANK_TRANSFER|IMPS,1141,ICICI,SYNTHETIC
+WK0045,Srinivas Iyer,food_delivery_partner,kn,Bengaluru,Karnataka,1366.58,577.85,9.3,08:00-22:00,UPI|WALLET|IMPS,59,HDFC,SYNTHETIC
+WK0046,Vijay Gowda,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1483.13,800.86,8.2,08:00-22:00,UPI|BANK_TRANSFER,539,HDFC,SYNTHETIC
+WK0047,Amit Yadav,cab_auto_driver,hi,Delhi,Delhi,2102.18,577.72,11.2,06:00-22:00,UPI|WALLET,1159,Axis,SYNTHETIC
+WK0048,Imran Reddy,food_delivery_partner,te,Hyderabad,Telangana,1455.72,838.06,10.2,08:00-22:00,UPI|BANK_TRANSFER,831,IndusInd,SYNTHETIC
+WK0049,Meena Shetty,freelance_platform_worker,en,Hyderabad,Telangana,1661.59,1145.35,5.5,10:00-21:00,UPI|WALLET|BANK_TRANSFER,596,SBI,SYNTHETIC
+WK0050,Harish Naidu,independent_service_provider,en,Chennai,Tamil Nadu,1649.26,881.5,6.4,09:00-20:00,UPI|WALLET,667,SBI,SYNTHETIC
+WK0051,Naveen Reddy,food_delivery_partner,te,Hyderabad,Telangana,1020.51,434.82,5.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,976,SBI,SYNTHETIC
+WK0052,Deepa Sharma,cab_auto_driver,hi,Mumbai,Maharashtra,1895.52,461.81,6.6,06:00-22:00,UPI|BANK_TRANSFER,290,SBI,SYNTHETIC
+WK0053,Nikhil Murthy,freelance_platform_worker,te,Hyderabad,Telangana,2501.67,617.62,5.2,10:00-21:00,UPI|WALLET|BANK_TRANSFER,1308,Yes Bank,SYNTHETIC
+WK0054,Prakash Joshi,food_delivery_partner,hi,Kolkata,West Bengal,1420.11,819.29,11.5,08:00-22:00,UPI|WALLET|IMPS,132,SBI,SYNTHETIC
+WK0055,Salman Reddy,food_delivery_partner,hi,Delhi,Delhi,1457.95,660.73,9.0,08:00-22:00,UPI|BANK_TRANSFER,832,SBI,SYNTHETIC
+WK0056,Deepa Yadav,independent_service_provider,te,Hyderabad,Telangana,1705.12,887.3,8.0,09:00-20:00,UPI,729,Axis,SYNTHETIC
+WK0057,Lakshmi Kumar,food_delivery_partner,te,Hyderabad,Telangana,1009.8,498.21,8.1,08:00-22:00,UPI,252,IndusInd,SYNTHETIC
+WK0058,Ganesh Shetty,cab_auto_driver,te,Hyderabad,Telangana,1352.67,943.42,7.7,06:00-22:00,UPI|BANK_TRANSFER|IMPS,1337,ICICI,SYNTHETIC
+WK0059,Deepak Patel,food_delivery_partner,hi,Mumbai,Maharashtra,1037.67,491.63,4.7,08:00-22:00,UPI,100,SBI,SYNTHETIC
+WK0060,Sunita Iyer,food_delivery_partner,ta,Chennai,Tamil Nadu,1458.89,469.02,10.4,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1189,Yes Bank,SYNTHETIC
+WK0061,Murugan Das,food_delivery_partner,hi,Pune,Maharashtra,1304.48,586.21,10.8,08:00-22:00,UPI|WALLET,1424,SBI,SYNTHETIC
+WK0062,Srinivas Khan,cab_auto_driver,kn,Bengaluru,Karnataka,2075.45,471.58,6.9,06:00-22:00,UPI|WALLET,1224,PNB,SYNTHETIC
+WK0063,Naveen Sharma,cab_auto_driver,en,Bengaluru,Karnataka,1971.23,843.32,9.6,06:00-22:00,UPI|WALLET|BANK_TRANSFER,857,PNB,SYNTHETIC
+WK0064,Ashok Naidu,food_delivery_partner,hi,Pune,Maharashtra,1482.78,427.06,7.7,08:00-22:00,UPI|WALLET,401,HDFC,SYNTHETIC
+WK0065,Priya Yadav,cab_auto_driver,ta,Chennai,Tamil Nadu,1712.33,646.45,9.9,06:00-22:00,UPI,54,Axis,SYNTHETIC
+WK0066,Venkat Khan,cab_auto_driver,en,Kolkata,West Bengal,1440.81,677.39,8.4,06:00-22:00,UPI|WALLET,1199,Axis,SYNTHETIC
+WK0067,Venkat Das,food_delivery_partner,hi,Mumbai,Maharashtra,1267.32,871.11,10.3,08:00-22:00,UPI|WALLET,1123,Axis,SYNTHETIC
+WK0068,Anitha Nair,food_delivery_partner,te,Hyderabad,Telangana,1279.15,373.52,10.4,08:00-22:00,UPI,332,SBI,SYNTHETIC
+WK0069,Prakash Shaik,food_delivery_partner,en,Hyderabad,Telangana,1315.68,722.82,4.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1363,Axis,SYNTHETIC
+WK0070,Naveen Rao,food_delivery_partner,hi,Kolkata,West Bengal,1192.07,877.68,6.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,857,IndusInd,SYNTHETIC
+WK0071,Kiran Khan,independent_service_provider,ta,Chennai,Tamil Nadu,1708.76,915.74,6.8,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1291,IndusInd,SYNTHETIC
+WK0072,Manoj Naidu,independent_service_provider,te,Vijayawada,Andhra Pradesh,986.08,460.51,8.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER,683,SBI,SYNTHETIC
+WK0073,Balaji Khan,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,1330.49,831.2,8.9,10:00-21:00,UPI|WALLET|BANK_TRANSFER,87,Axis,SYNTHETIC
+WK0074,Murugan Yadav,cab_auto_driver,kn,Bengaluru,Karnataka,1715.37,458.25,6.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1151,ICICI,SYNTHETIC
+WK0075,Manoj Gowda,freelance_platform_worker,kn,Bengaluru,Karnataka,2141.85,872.84,7.3,10:00-21:00,UPI|WALLET|BANK_TRANSFER,667,IndusInd,SYNTHETIC
+WK0076,Rajesh Singh,food_delivery_partner,te,Hyderabad,Telangana,1436.52,843.7,5.1,08:00-22:00,UPI|WALLET,667,SBI,SYNTHETIC
+WK0077,Srinivas Naidu,independent_service_provider,hi,Delhi,Delhi,908.05,968.93,9.0,09:00-20:00,UPI|BANK_TRANSFER|IMPS,837,HDFC,SYNTHETIC
+WK0078,Deepa Khan,food_delivery_partner,ta,Chennai,Tamil Nadu,1014.4,433.21,4.5,08:00-22:00,UPI|BANK_TRANSFER,508,Axis,SYNTHETIC
+WK0079,Rajesh Das,cab_auto_driver,te,Hyderabad,Telangana,1767.6,725.66,9.4,06:00-22:00,UPI|IMPS,1310,IndusInd,SYNTHETIC
+WK0080,Anitha Iyer,food_delivery_partner,en,Mumbai,Maharashtra,1665.26,365.26,6.5,08:00-22:00,UPI,193,SBI,SYNTHETIC
+WK0081,Anitha Das,cab_auto_driver,ta,Chennai,Tamil Nadu,2091.74,693.53,9.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,539,ICICI,SYNTHETIC
+WK0082,Rajesh Reddy,food_delivery_partner,en,Mumbai,Maharashtra,1380.5,770.47,5.9,08:00-22:00,UPI|IMPS,437,IndusInd,SYNTHETIC
+WK0083,Geetha Khan,food_delivery_partner,ta,Chennai,Tamil Nadu,1467.6,377.25,7.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,771,SBI,SYNTHETIC
+WK0084,Geetha Shaik,independent_service_provider,kn,Bengaluru,Karnataka,1462.44,557.64,7.6,09:00-20:00,UPI|WALLET|BANK_TRANSFER,642,SBI,SYNTHETIC
+WK0085,Swathi Verma,food_delivery_partner,en,Mumbai,Maharashtra,1356.52,732.67,7.6,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1136,HDFC,SYNTHETIC
+WK0086,Shankar Das,food_delivery_partner,kn,Bengaluru,Karnataka,1048.9,575.92,8.2,08:00-22:00,UPI|BANK_TRANSFER,304,PNB,SYNTHETIC
+WK0087,Ganesh Murthy,independent_service_provider,hi,Delhi,Delhi,1420.01,763.11,10.8,09:00-20:00,UPI|BANK_TRANSFER,1044,IndusInd,SYNTHETIC
+WK0088,Priya Iyer,independent_service_provider,te,Vijayawada,Andhra Pradesh,1038.07,539.54,8.0,09:00-20:00,UPI|IMPS,639,Axis,SYNTHETIC
+WK0089,Arjun Sharma,freelance_platform_worker,hi,Pune,Maharashtra,1697.62,1298.69,10.0,10:00-21:00,UPI,1150,HDFC,SYNTHETIC
+WK0090,Ravi Patel,food_delivery_partner,te,Hyderabad,Telangana,1483.18,647.6,8.4,08:00-22:00,UPI,543,Kotak,SYNTHETIC
+WK0091,Kavitha Yadav,cab_auto_driver,en,Pune,Maharashtra,2081.58,790.53,10.6,06:00-22:00,UPI|BANK_TRANSFER,1392,Axis,SYNTHETIC
+WK0092,Lakshmi Kulkarni,cab_auto_driver,hi,Bengaluru,Karnataka,1656.65,854.79,11.3,06:00-22:00,UPI|WALLET,338,IndusInd,SYNTHETIC
+WK0093,Geetha Gowda,food_delivery_partner,en,Mumbai,Maharashtra,1482.53,837.4,6.2,08:00-22:00,UPI,1023,HDFC,SYNTHETIC
+WK0094,Farhan Verma,freelance_platform_worker,hi,Delhi,Delhi,2163.53,634.89,5.5,10:00-21:00,UPI|WALLET,352,HDFC,SYNTHETIC
+WK0095,Ganesh Rao,food_delivery_partner,en,Delhi,Delhi,1182.17,372.44,10.2,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1086,Yes Bank,SYNTHETIC
+WK0096,Ravi Naidu,cab_auto_driver,te,Hyderabad,Telangana,1779.47,751.85,6.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,127,HDFC,SYNTHETIC
+WK0097,Mahesh Iyer,food_delivery_partner,hi,Mumbai,Maharashtra,1067.7,640.66,7.3,08:00-22:00,UPI|WALLET,823,SBI,SYNTHETIC
+WK0098,Murugan Patel,cab_auto_driver,te,Hyderabad,Telangana,1283.64,588.8,6.0,06:00-22:00,UPI|WALLET,1163,PNB,SYNTHETIC
+WK0099,Rajesh Kumar,independent_service_provider,ta,Chennai,Tamil Nadu,1274.2,1050.75,7.2,09:00-20:00,UPI,208,Axis,SYNTHETIC
+WK0100,Meena Verma,food_delivery_partner,en,Kolkata,West Bengal,1198.68,473.8,7.0,08:00-22:00,UPI|IMPS,213,Axis,SYNTHETIC
+WK0101,Ravi Naidu,food_delivery_partner,ta,Chennai,Tamil Nadu,1708.33,445.81,6.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,977,Axis,SYNTHETIC
+WK0102,Karthik Verma,cab_auto_driver,ta,Chennai,Tamil Nadu,1709.12,569.6,10.7,06:00-22:00,UPI|BANK_TRANSFER,408,Kotak,SYNTHETIC
+WK0103,Shankar Rao,food_delivery_partner,te,Hyderabad,Telangana,1676.64,614.48,9.2,08:00-22:00,UPI,869,HDFC,SYNTHETIC
+WK0104,Srinivas Yadav,food_delivery_partner,hi,Delhi,Delhi,1166.42,696.63,8.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,397,IndusInd,SYNTHETIC
+WK0105,Kavitha Gowda,food_delivery_partner,en,Chennai,Tamil Nadu,1212.59,778.29,7.6,08:00-22:00,UPI|IMPS,838,Kotak,SYNTHETIC
+WK0106,Meena Verma,freelance_platform_worker,hi,Pune,Maharashtra,1431.59,1304.79,7.3,10:00-21:00,UPI|BANK_TRANSFER,165,Axis,SYNTHETIC
+WK0107,Karthik Yadav,cab_auto_driver,hi,Pune,Maharashtra,1164.82,655.95,5.8,06:00-22:00,UPI,923,Axis,SYNTHETIC
+WK0108,Srinivas Shetty,cab_auto_driver,ta,Chennai,Tamil Nadu,1304.9,646.92,6.6,06:00-22:00,UPI|BANK_TRANSFER,1455,ICICI,SYNTHETIC
+WK0109,Priya Joshi,freelance_platform_worker,hi,Delhi,Delhi,1873.91,1352.63,10.9,10:00-21:00,UPI|BANK_TRANSFER,167,HDFC,SYNTHETIC
+WK0110,Imran Reddy,freelance_platform_worker,en,Chennai,Tamil Nadu,1750.04,972.56,6.2,10:00-21:00,UPI|WALLET,480,HDFC,SYNTHETIC
+WK0111,Deepak Patel,food_delivery_partner,hi,Delhi,Delhi,1605.42,669.22,11.3,08:00-22:00,UPI,601,IndusInd,SYNTHETIC
+WK0112,Naveen Verma,cab_auto_driver,hi,Delhi,Delhi,2091.16,753.92,4.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,50,PNB,SYNTHETIC
+WK0113,Ramesh Khan,food_delivery_partner,ta,Chennai,Tamil Nadu,1034.82,448.88,8.2,08:00-22:00,UPI,178,HDFC,SYNTHETIC
+WK0114,Salman Verma,cab_auto_driver,en,Hyderabad,Telangana,1303.7,557.11,9.5,06:00-22:00,UPI,1340,Yes Bank,SYNTHETIC
+WK0115,Kavitha Singh,freelance_platform_worker,te,Hyderabad,Telangana,1508.58,1306.88,9.0,10:00-21:00,UPI,1171,IndusInd,SYNTHETIC
+WK0116,Rohit Das,independent_service_provider,hi,Delhi,Delhi,1507.66,552.62,5.1,09:00-20:00,UPI|IMPS,304,PNB,SYNTHETIC
+WK0117,Ravi Shetty,food_delivery_partner,te,Hyderabad,Telangana,1187.39,748.9,6.7,08:00-22:00,UPI,232,ICICI,SYNTHETIC
+WK0118,Swathi Gowda,cab_auto_driver,ta,Chennai,Tamil Nadu,1325.17,444.42,6.6,06:00-22:00,UPI|BANK_TRANSFER,900,SBI,SYNTHETIC
+WK0119,Ramesh Rao,independent_service_provider,te,Hyderabad,Telangana,1794.64,686.93,8.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER,938,Yes Bank,SYNTHETIC
+WK0120,Mahesh Pillai,independent_service_provider,ta,Chennai,Tamil Nadu,1625.16,624.0,6.9,09:00-20:00,UPI|WALLET|BANK_TRANSFER,289,SBI,SYNTHETIC
+WK0121,Salman Sharma,food_delivery_partner,en,Chennai,Tamil Nadu,1098.76,829.7,5.2,08:00-22:00,UPI|WALLET|IMPS,647,HDFC,SYNTHETIC
+WK0122,Shankar Patel,food_delivery_partner,hi,Pune,Maharashtra,1606.51,428.69,5.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,652,SBI,SYNTHETIC
+WK0123,Rekha Sharma,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1224.22,696.1,4.6,08:00-22:00,UPI|WALLET,938,SBI,SYNTHETIC
+WK0124,Geetha Singh,cab_auto_driver,hi,Delhi,Delhi,1982.03,931.54,10.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,874,SBI,SYNTHETIC
+WK0125,Deepa Shetty,food_delivery_partner,ta,Chennai,Tamil Nadu,1404.72,669.95,4.8,08:00-22:00,UPI|WALLET|IMPS,675,SBI,SYNTHETIC
+WK0126,Venkat Kumar,food_delivery_partner,te,Hyderabad,Telangana,925.79,791.43,10.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1317,IndusInd,SYNTHETIC
+WK0127,Selvam Pillai,independent_service_provider,te,Hyderabad,Telangana,1007.47,800.32,5.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER,489,PNB,SYNTHETIC
+WK0128,Imran Naidu,freelance_platform_worker,te,Hyderabad,Telangana,1439.98,619.55,9.5,10:00-21:00,UPI|BANK_TRANSFER|IMPS,902,Yes Bank,SYNTHETIC
+WK0129,Anitha Verma,freelance_platform_worker,en,Hyderabad,Telangana,2586.52,708.83,4.7,10:00-21:00,UPI|BANK_TRANSFER,1347,Axis,SYNTHETIC
+WK0130,Rekha Shaik,food_delivery_partner,te,Hyderabad,Telangana,1599.06,550.0,7.9,08:00-22:00,UPI|BANK_TRANSFER,1188,SBI,SYNTHETIC
+WK0131,Mahesh Sharma,food_delivery_partner,en,Bengaluru,Karnataka,1305.0,542.75,9.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,855,Axis,SYNTHETIC
+WK0132,Kiran Reddy,independent_service_provider,hi,Mumbai,Maharashtra,1725.49,1016.27,10.2,09:00-20:00,UPI|BANK_TRANSFER,1213,IndusInd,SYNTHETIC
+WK0133,Deepak Joshi,cab_auto_driver,hi,Pune,Maharashtra,1890.53,936.94,10.6,06:00-22:00,UPI|WALLET|BANK_TRANSFER,715,ICICI,SYNTHETIC
+WK0134,Suresh Kumar,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1472.51,529.26,5.8,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1397,Kotak,SYNTHETIC
+WK0135,Rajesh Joshi,cab_auto_driver,hi,Mumbai,Maharashtra,1572.99,937.77,10.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,309,IndusInd,SYNTHETIC
+WK0136,Lakshmi Verma,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1773.95,760.03,8.0,06:00-22:00,UPI|WALLET|IMPS,1019,HDFC,SYNTHETIC
+WK0137,Rekha Singh,food_delivery_partner,en,Chennai,Tamil Nadu,1368.86,584.41,9.0,08:00-22:00,UPI,652,PNB,SYNTHETIC
+WK0138,Rohit Shaik,cab_auto_driver,kn,Bengaluru,Karnataka,1497.04,688.66,10.7,06:00-22:00,UPI|IMPS,1094,IndusInd,SYNTHETIC
+WK0139,Anitha Nair,freelance_platform_worker,kn,Bengaluru,Karnataka,1731.7,1153.63,9.7,10:00-21:00,UPI|BANK_TRANSFER,208,SBI,SYNTHETIC
+WK0140,Imran Shaik,food_delivery_partner,en,Chennai,Tamil Nadu,1336.07,598.88,9.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1340,HDFC,SYNTHETIC
+WK0141,Priya Patel,food_delivery_partner,kn,Bengaluru,Karnataka,1392.94,527.13,11.4,08:00-22:00,UPI,490,SBI,SYNTHETIC
+WK0142,Manoj Das,independent_service_provider,te,Hyderabad,Telangana,1696.31,778.54,9.5,09:00-20:00,UPI|IMPS,110,SBI,SYNTHETIC
+WK0143,Swathi Shaik,cab_auto_driver,en,Delhi,Delhi,2191.09,898.77,6.6,06:00-22:00,UPI,1411,Axis,SYNTHETIC
+WK0144,Rekha Yadav,cab_auto_driver,te,Hyderabad,Telangana,1526.91,822.61,7.7,06:00-22:00,UPI|WALLET,732,HDFC,SYNTHETIC
+WK0145,Varun Nair,cab_auto_driver,en,Vijayawada,Andhra Pradesh,2028.46,462.45,9.9,06:00-22:00,UPI|WALLET|BANK_TRANSFER,593,HDFC,SYNTHETIC
+WK0146,Sunita Pillai,cab_auto_driver,en,Pune,Maharashtra,1612.6,458.76,4.6,06:00-22:00,UPI|WALLET,1016,PNB,SYNTHETIC
+WK0147,Kiran Rao,cab_auto_driver,te,Hyderabad,Telangana,1866.16,409.06,11.1,06:00-22:00,UPI|WALLET|BANK_TRANSFER,497,Axis,SYNTHETIC
+WK0148,Selvam Yadav,food_delivery_partner,hi,Pune,Maharashtra,1077.51,516.18,10.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,718,Axis,SYNTHETIC
+WK0149,Ganesh Singh,cab_auto_driver,en,Mumbai,Maharashtra,1340.81,389.04,7.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER,417,SBI,SYNTHETIC
+WK0150,Geetha Das,cab_auto_driver,te,Hyderabad,Telangana,1728.02,593.87,11.2,06:00-22:00,UPI,978,PNB,SYNTHETIC
+WK0151,Lakshmi Sharma,food_delivery_partner,en,Kolkata,West Bengal,1058.09,730.35,10.1,08:00-22:00,UPI|WALLET,189,SBI,SYNTHETIC
+WK0152,Arjun Singh,independent_service_provider,ta,Chennai,Tamil Nadu,1051.13,544.77,5.7,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,1048,Yes Bank,SYNTHETIC
+WK0153,Srinivas Pillai,cab_auto_driver,en,Mumbai,Maharashtra,2017.0,791.13,8.2,06:00-22:00,UPI,697,SBI,SYNTHETIC
+WK0154,Karthik Khan,food_delivery_partner,hi,Bengaluru,Karnataka,1455.11,395.0,6.4,08:00-22:00,UPI|WALLET,678,ICICI,SYNTHETIC
+WK0155,Deepa Reddy,food_delivery_partner,ta,Chennai,Tamil Nadu,1713.46,522.15,5.9,08:00-22:00,UPI,706,HDFC,SYNTHETIC
+WK0156,Swathi Joshi,cab_auto_driver,hi,Kolkata,West Bengal,2020.53,769.21,6.0,06:00-22:00,UPI|WALLET|BANK_TRANSFER,746,ICICI,SYNTHETIC
+WK0157,Priya Sharma,food_delivery_partner,hi,Pune,Maharashtra,911.9,379.22,7.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,47,Axis,SYNTHETIC
+WK0158,Prakash Shaik,food_delivery_partner,hi,Delhi,Delhi,1157.0,453.9,10.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER,155,ICICI,SYNTHETIC
+WK0159,Farhan Khan,cab_auto_driver,ta,Chennai,Tamil Nadu,1709.09,869.08,8.8,06:00-22:00,UPI|IMPS,1235,PNB,SYNTHETIC
+WK0160,Santosh Verma,food_delivery_partner,hi,Hyderabad,Telangana,1100.81,815.29,9.8,08:00-22:00,UPI,949,ICICI,SYNTHETIC
+WK0161,Balaji Naidu,freelance_platform_worker,ta,Chennai,Tamil Nadu,2666.81,775.69,5.6,10:00-21:00,UPI|WALLET,184,PNB,SYNTHETIC
+WK0162,Swathi Kumar,food_delivery_partner,ta,Chennai,Tamil Nadu,1380.48,837.03,7.4,08:00-22:00,UPI,483,SBI,SYNTHETIC
+WK0163,Mahesh Verma,food_delivery_partner,hi,Pune,Maharashtra,1046.6,898.6,11.2,08:00-22:00,UPI|BANK_TRANSFER,359,HDFC,SYNTHETIC
+WK0164,Kiran Shaik,cab_auto_driver,en,Mumbai,Maharashtra,1337.54,536.61,10.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1034,Yes Bank,SYNTHETIC
+WK0165,Rohit Murthy,cab_auto_driver,en,Hyderabad,Telangana,1724.14,660.6,7.1,06:00-22:00,UPI|BANK_TRANSFER,1326,Axis,SYNTHETIC
+WK0166,Suresh Naidu,food_delivery_partner,te,Hyderabad,Telangana,1419.41,849.92,6.2,08:00-22:00,UPI|BANK_TRANSFER,1346,ICICI,SYNTHETIC
+WK0167,Farhan Rao,independent_service_provider,kn,Bengaluru,Karnataka,840.39,599.38,7.0,09:00-20:00,UPI|BANK_TRANSFER|IMPS,1382,SBI,SYNTHETIC
+WK0168,Ramesh Singh,food_delivery_partner,te,Hyderabad,Telangana,1397.0,697.44,11.0,08:00-22:00,UPI|IMPS,944,SBI,SYNTHETIC
+WK0169,Sunita Reddy,independent_service_provider,hi,Pune,Maharashtra,940.25,573.82,5.6,09:00-20:00,UPI|WALLET,941,ICICI,SYNTHETIC
+WK0170,Srinivas Pillai,cab_auto_driver,en,Chennai,Tamil Nadu,1371.54,646.62,9.5,06:00-22:00,UPI|WALLET,742,SBI,SYNTHETIC
+WK0171,Ramesh Joshi,freelance_platform_worker,en,Bengaluru,Karnataka,2167.26,591.85,9.4,10:00-21:00,UPI,408,Yes Bank,SYNTHETIC
+WK0172,Prakash Kumar,food_delivery_partner,hi,Mumbai,Maharashtra,1070.24,392.81,10.2,08:00-22:00,UPI,87,ICICI,SYNTHETIC
+WK0173,Priya Kumar,independent_service_provider,en,Vijayawada,Andhra Pradesh,1401.61,606.44,10.0,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1445,ICICI,SYNTHETIC
+WK0174,Selvam Nair,cab_auto_driver,kn,Bengaluru,Karnataka,1428.57,838.42,4.6,06:00-22:00,UPI|WALLET,1169,IndusInd,SYNTHETIC
+WK0175,Amit Gowda,food_delivery_partner,hi,Delhi,Delhi,1387.15,789.71,5.4,08:00-22:00,UPI,426,ICICI,SYNTHETIC
+WK0176,Kavitha Joshi,cab_auto_driver,kn,Bengaluru,Karnataka,1138.01,505.93,6.6,06:00-22:00,UPI|BANK_TRANSFER,456,IndusInd,SYNTHETIC
+WK0177,Varun Pillai,freelance_platform_worker,kn,Bengaluru,Karnataka,1437.22,1245.2,10.3,10:00-21:00,UPI,819,Kotak,SYNTHETIC
+WK0178,Geetha Iyer,cab_auto_driver,en,Bengaluru,Karnataka,1739.09,678.29,11.5,06:00-22:00,UPI,1389,ICICI,SYNTHETIC
+WK0179,Naveen Kulkarni,cab_auto_driver,te,Hyderabad,Telangana,1619.7,479.97,6.7,06:00-22:00,UPI|WALLET,1163,SBI,SYNTHETIC
+WK0180,Kavitha Iyer,food_delivery_partner,en,Pune,Maharashtra,1410.11,828.91,7.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER,503,SBI,SYNTHETIC
+WK0181,Deepak Pillai,freelance_platform_worker,en,Mumbai,Maharashtra,2666.71,864.07,10.0,10:00-21:00,UPI|WALLET|IMPS,751,HDFC,SYNTHETIC
+WK0182,Geetha Rao,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1081.44,850.24,10.7,08:00-22:00,UPI|BANK_TRANSFER|IMPS,479,HDFC,SYNTHETIC
+WK0183,Ravi Shaik,independent_service_provider,kn,Bengaluru,Karnataka,1575.81,1012.69,5.7,09:00-20:00,UPI|WALLET,213,Axis,SYNTHETIC
+WK0184,Ashok Khan,food_delivery_partner,en,Delhi,Delhi,1372.1,369.17,7.8,08:00-22:00,UPI|BANK_TRANSFER|IMPS,868,SBI,SYNTHETIC
+WK0185,Shankar Shetty,freelance_platform_worker,en,Delhi,Delhi,1214.01,625.21,4.7,10:00-21:00,UPI|WALLET,102,Yes Bank,SYNTHETIC
+WK0186,Kiran Joshi,food_delivery_partner,te,Hyderabad,Telangana,1255.48,481.03,7.8,08:00-22:00,UPI|BANK_TRANSFER,1088,PNB,SYNTHETIC
+WK0187,Deepak Singh,independent_service_provider,te,Vijayawada,Andhra Pradesh,833.02,435.72,8.6,09:00-20:00,UPI|WALLET,131,Axis,SYNTHETIC
+WK0188,Lakshmi Patel,food_delivery_partner,te,Hyderabad,Telangana,906.56,709.33,8.5,08:00-22:00,UPI|WALLET,561,SBI,SYNTHETIC
+WK0189,Mahesh Shaik,independent_service_provider,hi,Mumbai,Maharashtra,1718.1,525.09,10.2,09:00-20:00,UPI|WALLET,1208,ICICI,SYNTHETIC
+WK0190,Sunita Reddy,cab_auto_driver,ta,Chennai,Tamil Nadu,1621.4,567.9,8.3,06:00-22:00,UPI|WALLET|IMPS,1253,HDFC,SYNTHETIC
+WK0191,Ashok Rao,cab_auto_driver,te,Hyderabad,Telangana,1709.79,483.16,11.3,06:00-22:00,UPI|WALLET|BANK_TRANSFER,753,Yes Bank,SYNTHETIC
+WK0192,Imran Verma,cab_auto_driver,hi,Delhi,Delhi,1360.69,458.79,8.4,06:00-22:00,UPI|WALLET|IMPS,77,Yes Bank,SYNTHETIC
+WK0193,Anitha Rao,cab_auto_driver,hi,Pune,Maharashtra,1164.54,540.05,9.9,06:00-22:00,UPI|WALLET,203,HDFC,SYNTHETIC
+WK0194,Meena Naidu,cab_auto_driver,ta,Chennai,Tamil Nadu,1675.35,530.68,7.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,704,IndusInd,SYNTHETIC
+WK0195,Rohit Murthy,food_delivery_partner,te,Hyderabad,Telangana,1087.49,606.43,6.2,08:00-22:00,UPI|WALLET,711,SBI,SYNTHETIC
+WK0196,Rajesh Reddy,food_delivery_partner,kn,Bengaluru,Karnataka,1119.77,778.08,6.8,08:00-22:00,UPI|IMPS,742,Yes Bank,SYNTHETIC
+WK0197,Shankar Das,food_delivery_partner,en,Bengaluru,Karnataka,1172.49,617.23,7.2,08:00-22:00,UPI|WALLET|IMPS,909,SBI,SYNTHETIC
+WK0198,Srinivas Shetty,food_delivery_partner,en,Chennai,Tamil Nadu,1724.96,605.54,9.3,08:00-22:00,UPI|BANK_TRANSFER,679,HDFC,SYNTHETIC
+WK0199,Mahesh Reddy,independent_service_provider,en,Pune,Maharashtra,1278.07,1053.14,4.6,09:00-20:00,UPI|WALLET,188,IndusInd,SYNTHETIC
+WK0200,Priya Naidu,freelance_platform_worker,hi,Mumbai,Maharashtra,1697.83,1253.01,9.3,10:00-21:00,UPI,980,IndusInd,SYNTHETIC
+WK0201,Vijay Pillai,cab_auto_driver,hi,Mumbai,Maharashtra,1471.3,449.17,5.5,06:00-22:00,UPI|WALLET,47,HDFC,SYNTHETIC
+WK0202,Srinivas Khan,cab_auto_driver,en,Bengaluru,Karnataka,1474.64,511.91,4.8,06:00-22:00,UPI,164,SBI,SYNTHETIC
+WK0203,Rajesh Shetty,food_delivery_partner,hi,Delhi,Delhi,1526.09,705.65,11.3,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1053,HDFC,SYNTHETIC
+WK0204,Santosh Shaik,food_delivery_partner,ta,Chennai,Tamil Nadu,1065.06,355.07,6.7,08:00-22:00,UPI|WALLET,1325,Axis,SYNTHETIC
+WK0205,Harish Shetty,food_delivery_partner,hi,Delhi,Delhi,1678.65,634.65,8.0,08:00-22:00,UPI,498,HDFC,SYNTHETIC
+WK0206,Anitha Verma,cab_auto_driver,en,Mumbai,Maharashtra,1836.02,591.67,9.6,06:00-22:00,UPI|BANK_TRANSFER,1426,ICICI,SYNTHETIC
+WK0207,Ashok Joshi,food_delivery_partner,en,Chennai,Tamil Nadu,1136.16,537.71,10.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,49,Axis,SYNTHETIC
+WK0208,Santosh Verma,food_delivery_partner,hi,Delhi,Delhi,1539.72,434.9,7.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,855,PNB,SYNTHETIC
+WK0209,Vijay Sharma,independent_service_provider,kn,Bengaluru,Karnataka,1686.02,516.81,6.2,09:00-20:00,UPI|WALLET,254,SBI,SYNTHETIC
+WK0210,Karthik Sharma,cab_auto_driver,kn,Bengaluru,Karnataka,2188.93,570.65,4.7,06:00-22:00,UPI|WALLET,577,SBI,SYNTHETIC
+WK0211,Deepak Shetty,independent_service_provider,en,Hyderabad,Telangana,1054.07,1004.6,9.1,09:00-20:00,UPI|BANK_TRANSFER,548,Axis,SYNTHETIC
+WK0212,Suresh Murthy,food_delivery_partner,en,Chennai,Tamil Nadu,1612.78,897.48,7.7,08:00-22:00,UPI|WALLET|IMPS,1220,PNB,SYNTHETIC
+WK0213,Varun Rao,food_delivery_partner,en,Bengaluru,Karnataka,1381.54,751.19,8.0,08:00-22:00,UPI,1014,SBI,SYNTHETIC
+WK0214,Manoj Patel,food_delivery_partner,en,Pune,Maharashtra,981.51,382.65,9.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,842,HDFC,SYNTHETIC
+WK0215,Nikhil Yadav,cab_auto_driver,hi,Mumbai,Maharashtra,1185.42,476.43,5.1,06:00-22:00,UPI|IMPS,1346,SBI,SYNTHETIC
+WK0216,Shankar Sharma,independent_service_provider,hi,Delhi,Delhi,1190.25,886.58,7.2,09:00-20:00,UPI|WALLET,1139,Kotak,SYNTHETIC
+WK0217,Manoj Singh,food_delivery_partner,te,Hyderabad,Telangana,1022.16,647.64,5.1,08:00-22:00,UPI,1333,Axis,SYNTHETIC
+WK0218,Kiran Reddy,cab_auto_driver,en,Hyderabad,Telangana,1124.66,706.24,7.8,06:00-22:00,UPI|WALLET,1411,ICICI,SYNTHETIC
+WK0219,Deepa Rao,food_delivery_partner,kn,Bengaluru,Karnataka,1668.25,678.55,6.2,08:00-22:00,UPI,705,HDFC,SYNTHETIC
+WK0220,Mahesh Yadav,cab_auto_driver,hi,Bengaluru,Karnataka,1652.06,751.3,6.4,06:00-22:00,UPI|WALLET|IMPS,240,SBI,SYNTHETIC
+WK0221,Rajesh Joshi,freelance_platform_worker,en,Mumbai,Maharashtra,1418.73,1241.32,7.2,10:00-21:00,UPI|BANK_TRANSFER,1185,HDFC,SYNTHETIC
+WK0222,Ravi Patel,freelance_platform_worker,en,Kolkata,West Bengal,1428.82,537.1,8.7,10:00-21:00,UPI|IMPS,1081,ICICI,SYNTHETIC
+WK0223,Ashok Yadav,food_delivery_partner,en,Bengaluru,Karnataka,1323.65,615.18,9.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,86,Axis,SYNTHETIC
+WK0224,Suresh Yadav,food_delivery_partner,kn,Bengaluru,Karnataka,1336.12,615.15,10.0,08:00-22:00,UPI|BANK_TRANSFER,1046,PNB,SYNTHETIC
+WK0225,Venkat Shetty,cab_auto_driver,kn,Bengaluru,Karnataka,1289.08,915.45,6.6,06:00-22:00,UPI|WALLET,753,Yes Bank,SYNTHETIC
+WK0226,Sunita Murthy,food_delivery_partner,en,Kolkata,West Bengal,1653.14,460.07,7.6,08:00-22:00,UPI|BANK_TRANSFER,1358,SBI,SYNTHETIC
+WK0227,Arjun Iyer,independent_service_provider,te,Vijayawada,Andhra Pradesh,1169.26,1039.7,8.2,09:00-20:00,UPI,310,Axis,SYNTHETIC
+WK0228,Kiran Khan,food_delivery_partner,te,Hyderabad,Telangana,1351.85,815.95,7.3,08:00-22:00,UPI,1225,HDFC,SYNTHETIC
+WK0229,Vijay Das,cab_auto_driver,ta,Chennai,Tamil Nadu,1388.63,772.78,5.7,06:00-22:00,UPI|WALLET|IMPS,709,Yes Bank,SYNTHETIC
+WK0230,Lakshmi Joshi,independent_service_provider,en,Chennai,Tamil Nadu,1156.91,1092.89,7.2,09:00-20:00,UPI|WALLET,802,ICICI,SYNTHETIC
+WK0231,Farhan Rao,cab_auto_driver,hi,Hyderabad,Telangana,1887.19,811.63,11.3,06:00-22:00,UPI|WALLET,1184,Kotak,SYNTHETIC
+WK0232,Santosh Rao,freelance_platform_worker,hi,Mumbai,Maharashtra,2020.61,779.09,7.8,10:00-21:00,UPI|BANK_TRANSFER,518,Axis,SYNTHETIC
+WK0233,Ashok Kulkarni,cab_auto_driver,ta,Chennai,Tamil Nadu,1670.5,490.74,4.8,06:00-22:00,UPI|WALLET,1421,SBI,SYNTHETIC
+WK0234,Ramesh Khan,food_delivery_partner,kn,Bengaluru,Karnataka,1172.97,785.59,8.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,862,SBI,SYNTHETIC
+WK0235,Santosh Sharma,food_delivery_partner,ta,Chennai,Tamil Nadu,1380.1,766.16,5.1,08:00-22:00,UPI|WALLET,225,HDFC,SYNTHETIC
+WK0236,Nikhil Khan,food_delivery_partner,ta,Chennai,Tamil Nadu,1269.28,872.55,7.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,278,ICICI,SYNTHETIC
+WK0237,Sunita Verma,cab_auto_driver,en,Vijayawada,Andhra Pradesh,2144.97,428.08,5.3,06:00-22:00,UPI|WALLET,1113,IndusInd,SYNTHETIC
+WK0238,Kavitha Gowda,food_delivery_partner,en,Bengaluru,Karnataka,1435.4,800.39,11.3,08:00-22:00,UPI|IMPS,553,SBI,SYNTHETIC
+WK0239,Lakshmi Gowda,food_delivery_partner,en,Hyderabad,Telangana,1090.87,656.18,8.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,269,PNB,SYNTHETIC
+WK0240,Selvam Patel,cab_auto_driver,hi,Hyderabad,Telangana,2172.03,943.76,7.2,06:00-22:00,UPI,577,PNB,SYNTHETIC
+WK0241,Salman Murthy,food_delivery_partner,hi,Delhi,Delhi,1370.99,522.1,10.4,08:00-22:00,UPI|WALLET,877,ICICI,SYNTHETIC
+WK0242,Deepak Murthy,food_delivery_partner,ta,Chennai,Tamil Nadu,1113.99,778.64,8.1,08:00-22:00,UPI|WALLET,1416,PNB,SYNTHETIC
+WK0243,Srinivas Kulkarni,freelance_platform_worker,hi,Bengaluru,Karnataka,2744.13,541.73,7.2,10:00-21:00,UPI|BANK_TRANSFER,722,Axis,SYNTHETIC
+WK0244,Karthik Verma,cab_auto_driver,kn,Bengaluru,Karnataka,2008.63,387.57,7.4,06:00-22:00,UPI|WALLET|IMPS,940,SBI,SYNTHETIC
+WK0245,Kiran Kumar,cab_auto_driver,te,Hyderabad,Telangana,2084.96,767.96,10.6,06:00-22:00,UPI|BANK_TRANSFER,492,HDFC,SYNTHETIC
+WK0246,Ravi Das,cab_auto_driver,ta,Chennai,Tamil Nadu,1449.47,865.53,6.7,06:00-22:00,UPI,892,ICICI,SYNTHETIC
+WK0247,Rekha Sharma,food_delivery_partner,ta,Chennai,Tamil Nadu,1091.83,557.29,10.0,08:00-22:00,UPI,772,Kotak,SYNTHETIC
+WK0248,Suresh Joshi,cab_auto_driver,hi,Mumbai,Maharashtra,2162.78,453.75,7.6,06:00-22:00,UPI|BANK_TRANSFER,1209,Yes Bank,SYNTHETIC
+WK0249,Meena Joshi,freelance_platform_worker,en,Pune,Maharashtra,2354.51,696.79,10.9,10:00-21:00,UPI,1379,Kotak,SYNTHETIC
+WK0250,Murugan Sharma,freelance_platform_worker,kn,Bengaluru,Karnataka,1850.09,1255.69,9.0,10:00-21:00,UPI|BANK_TRANSFER,1052,Axis,SYNTHETIC
+WK0251,Sunita Kumar,freelance_platform_worker,en,Chennai,Tamil Nadu,1398.68,973.54,9.1,10:00-21:00,UPI|BANK_TRANSFER|IMPS,799,IndusInd,SYNTHETIC
+WK0252,Deepa Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1083.17,350.73,5.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1156,ICICI,SYNTHETIC
+WK0253,Rohit Naidu,food_delivery_partner,te,Hyderabad,Telangana,1353.73,421.55,5.2,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1426,SBI,SYNTHETIC
+WK0254,Balaji Reddy,food_delivery_partner,en,Kolkata,West Bengal,1731.69,359.62,7.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1215,SBI,SYNTHETIC
+WK0255,Swathi Iyer,cab_auto_driver,en,Hyderabad,Telangana,1601.24,648.05,5.5,06:00-22:00,UPI|BANK_TRANSFER|IMPS,221,PNB,SYNTHETIC
+WK0256,Salman Kulkarni,food_delivery_partner,hi,Bengaluru,Karnataka,1410.99,466.29,10.2,08:00-22:00,UPI|WALLET,969,Axis,SYNTHETIC
+WK0257,Amit Verma,food_delivery_partner,te,Hyderabad,Telangana,1592.08,428.2,6.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,155,PNB,SYNTHETIC
+WK0258,Srinivas Reddy,independent_service_provider,te,Vijayawada,Andhra Pradesh,1560.9,769.79,5.9,09:00-20:00,UPI|WALLET,1401,SBI,SYNTHETIC
+WK0259,Salman Naidu,food_delivery_partner,en,Chennai,Tamil Nadu,976.9,364.35,10.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,278,PNB,SYNTHETIC
+WK0260,Nikhil Sharma,food_delivery_partner,hi,Kolkata,West Bengal,1200.03,368.15,8.7,08:00-22:00,UPI,886,Axis,SYNTHETIC
+WK0261,Lakshmi Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1190.23,778.17,5.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1178,SBI,SYNTHETIC
+WK0262,Venkat Rao,independent_service_provider,te,Vijayawada,Andhra Pradesh,1457.14,694.05,10.3,09:00-20:00,UPI,790,ICICI,SYNTHETIC
+WK0263,Manoj Das,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1426.43,721.68,10.5,08:00-22:00,UPI,1338,PNB,SYNTHETIC
+WK0264,Ravi Reddy,freelance_platform_worker,en,Pune,Maharashtra,2253.78,510.56,9.7,10:00-21:00,UPI,751,PNB,SYNTHETIC
+WK0265,Rajesh Das,food_delivery_partner,en,Bengaluru,Karnataka,1189.19,785.65,9.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1404,Yes Bank,SYNTHETIC
+WK0266,Kiran Rao,food_delivery_partner,te,Hyderabad,Telangana,1695.94,388.41,6.4,08:00-22:00,UPI|WALLET|IMPS,412,Axis,SYNTHETIC
+WK0267,Priya Reddy,independent_service_provider,en,Bengaluru,Karnataka,1706.5,602.31,4.7,09:00-20:00,UPI|WALLET,1042,Yes Bank,SYNTHETIC
+WK0268,Rekha Murthy,food_delivery_partner,hi,Kolkata,West Bengal,1264.75,565.11,6.2,08:00-22:00,UPI|WALLET,1234,SBI,SYNTHETIC
+WK0269,Santosh Das,cab_auto_driver,ta,Chennai,Tamil Nadu,1549.95,522.93,5.9,06:00-22:00,UPI|WALLET,112,Kotak,SYNTHETIC
+WK0270,Ramesh Pillai,food_delivery_partner,kn,Bengaluru,Karnataka,1446.04,550.34,10.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,407,Axis,SYNTHETIC
+WK0271,Geetha Reddy,freelance_platform_worker,ta,Chennai,Tamil Nadu,1232.52,694.9,6.4,10:00-21:00,UPI,358,Yes Bank,SYNTHETIC
+WK0272,Venkat Kumar,independent_service_provider,en,Bengaluru,Karnataka,884.5,737.65,7.7,09:00-20:00,UPI|BANK_TRANSFER,402,SBI,SYNTHETIC
+WK0273,Ramesh Shaik,cab_auto_driver,hi,Delhi,Delhi,1349.74,542.49,6.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,725,SBI,SYNTHETIC
+WK0274,Imran Kumar,cab_auto_driver,hi,Delhi,Delhi,2072.92,875.56,5.3,06:00-22:00,UPI|BANK_TRANSFER,1388,IndusInd,SYNTHETIC
+WK0275,Arjun Shaik,food_delivery_partner,en,Kolkata,West Bengal,1260.11,484.55,10.3,08:00-22:00,UPI|WALLET,1143,Yes Bank,SYNTHETIC
+WK0276,Rajesh Murthy,food_delivery_partner,en,Pune,Maharashtra,1228.47,750.28,8.6,08:00-22:00,UPI|IMPS,297,Kotak,SYNTHETIC
+WK0277,Santosh Kumar,food_delivery_partner,hi,Delhi,Delhi,1704.27,888.36,8.5,08:00-22:00,UPI|WALLET,1377,IndusInd,SYNTHETIC
+WK0278,Naveen Khan,food_delivery_partner,en,Kolkata,West Bengal,1707.95,851.83,7.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,856,IndusInd,SYNTHETIC
+WK0279,Harish Shaik,independent_service_provider,te,Hyderabad,Telangana,1253.84,783.33,6.9,09:00-20:00,UPI|BANK_TRANSFER,1112,ICICI,SYNTHETIC
+WK0280,Selvam Yadav,cab_auto_driver,kn,Bengaluru,Karnataka,2115.79,698.0,8.7,06:00-22:00,UPI,1159,ICICI,SYNTHETIC
+WK0281,Lakshmi Yadav,independent_service_provider,hi,Mumbai,Maharashtra,1408.56,594.32,9.5,09:00-20:00,UPI|BANK_TRANSFER,724,Yes Bank,SYNTHETIC
+WK0282,Rekha Murthy,independent_service_provider,en,Delhi,Delhi,1771.57,560.0,11.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER,451,Yes Bank,SYNTHETIC
+WK0283,Amit Das,freelance_platform_worker,hi,Mumbai,Maharashtra,1227.36,759.33,4.7,10:00-21:00,UPI|WALLET|BANK_TRANSFER,234,Yes Bank,SYNTHETIC
+WK0284,Vijay Naidu,independent_service_provider,hi,Mumbai,Maharashtra,957.63,967.57,11.5,09:00-20:00,UPI|WALLET,1163,HDFC,SYNTHETIC
+WK0285,Ravi Singh,cab_auto_driver,en,Hyderabad,Telangana,2178.92,807.84,10.2,06:00-22:00,UPI|WALLET,304,Axis,SYNTHETIC
+WK0286,Ramesh Pillai,food_delivery_partner,ta,Chennai,Tamil Nadu,1673.56,551.9,9.9,08:00-22:00,UPI|WALLET,392,ICICI,SYNTHETIC
+WK0287,Kiran Patel,food_delivery_partner,hi,Pune,Maharashtra,1355.67,573.68,9.9,08:00-22:00,UPI|BANK_TRANSFER,937,SBI,SYNTHETIC
+WK0288,Kiran Das,food_delivery_partner,te,Hyderabad,Telangana,1732.57,495.32,10.3,08:00-22:00,UPI|WALLET|IMPS,1331,SBI,SYNTHETIC
+WK0289,Suresh Reddy,freelance_platform_worker,te,Hyderabad,Telangana,1817.04,572.39,9.1,10:00-21:00,UPI|WALLET,678,HDFC,SYNTHETIC
+WK0290,Suresh Patel,freelance_platform_worker,ta,Chennai,Tamil Nadu,1436.1,1350.28,10.1,10:00-21:00,UPI|BANK_TRANSFER,665,SBI,SYNTHETIC
+WK0291,Meena Shetty,freelance_platform_worker,te,Hyderabad,Telangana,1279.4,1373.23,6.0,10:00-21:00,UPI|IMPS,673,PNB,SYNTHETIC
+WK0292,Manoj Kumar,food_delivery_partner,hi,Hyderabad,Telangana,966.58,826.42,6.0,08:00-22:00,UPI,365,SBI,SYNTHETIC
+WK0293,Varun Shaik,independent_service_provider,te,Vijayawada,Andhra Pradesh,1047.67,488.8,10.7,09:00-20:00,UPI|WALLET,765,HDFC,SYNTHETIC
+WK0294,Selvam Kulkarni,independent_service_provider,hi,Mumbai,Maharashtra,828.66,853.47,10.4,09:00-20:00,UPI,70,IndusInd,SYNTHETIC
+WK0295,Deepa Pillai,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1108.76,573.66,8.2,08:00-22:00,UPI|WALLET|IMPS,653,Axis,SYNTHETIC
+WK0296,Karthik Singh,food_delivery_partner,hi,Kolkata,West Bengal,1500.7,618.78,4.5,08:00-22:00,UPI|BANK_TRANSFER,647,SBI,SYNTHETIC
+WK0297,Prakash Iyer,cab_auto_driver,kn,Bengaluru,Karnataka,1841.71,924.3,11.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER,391,SBI,SYNTHETIC
+WK0298,Sunita Nair,independent_service_provider,te,Hyderabad,Telangana,1718.66,793.42,4.9,09:00-20:00,UPI|BANK_TRANSFER,808,Yes Bank,SYNTHETIC
+WK0299,Deepak Khan,cab_auto_driver,kn,Bengaluru,Karnataka,1967.72,602.75,8.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,62,PNB,SYNTHETIC
+WK0300,Kiran Joshi,cab_auto_driver,te,Hyderabad,Telangana,1190.23,949.53,9.5,06:00-22:00,UPI,1076,Axis,SYNTHETIC
+WK0301,Deepa Khan,cab_auto_driver,hi,Mumbai,Maharashtra,1518.17,877.83,9.3,06:00-22:00,UPI|WALLET,110,Yes Bank,SYNTHETIC
+WK0302,Sunita Sharma,cab_auto_driver,te,Hyderabad,Telangana,1342.65,407.58,9.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1075,IndusInd,SYNTHETIC
+WK0303,Lakshmi Verma,independent_service_provider,hi,Mumbai,Maharashtra,1012.08,1090.19,9.4,09:00-20:00,UPI|WALLET,892,IndusInd,SYNTHETIC
+WK0304,Santosh Das,independent_service_provider,hi,Hyderabad,Telangana,1191.08,469.6,5.0,09:00-20:00,UPI|WALLET,1239,ICICI,SYNTHETIC
+WK0305,Karthik Reddy,cab_auto_driver,kn,Bengaluru,Karnataka,1731.66,720.8,11.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,491,Kotak,SYNTHETIC
+WK0306,Selvam Pillai,food_delivery_partner,kn,Bengaluru,Karnataka,1193.63,609.42,6.4,08:00-22:00,UPI|BANK_TRANSFER,260,Yes Bank,SYNTHETIC
+WK0307,Deepa Reddy,food_delivery_partner,te,Hyderabad,Telangana,950.67,386.28,7.4,08:00-22:00,UPI,511,IndusInd,SYNTHETIC
+WK0308,Arjun Kumar,cab_auto_driver,hi,Bengaluru,Karnataka,1881.79,527.11,8.7,06:00-22:00,UPI|WALLET,530,HDFC,SYNTHETIC
+WK0309,Mahesh Rao,food_delivery_partner,hi,Delhi,Delhi,1617.92,526.29,7.9,08:00-22:00,UPI|BANK_TRANSFER,418,ICICI,SYNTHETIC
+WK0310,Suresh Patel,cab_auto_driver,hi,Delhi,Delhi,2062.21,495.53,8.6,06:00-22:00,UPI|BANK_TRANSFER,1128,PNB,SYNTHETIC
+WK0311,Selvam Kumar,freelance_platform_worker,en,Pune,Maharashtra,1967.29,653.76,10.7,10:00-21:00,UPI|WALLET|BANK_TRANSFER,546,Yes Bank,SYNTHETIC
+WK0312,Vijay Sharma,food_delivery_partner,hi,Mumbai,Maharashtra,1526.38,800.97,6.5,08:00-22:00,UPI|BANK_TRANSFER,720,PNB,SYNTHETIC
+WK0313,Anitha Kumar,food_delivery_partner,ta,Chennai,Tamil Nadu,1635.1,388.68,5.0,08:00-22:00,UPI,1204,Kotak,SYNTHETIC
+WK0314,Rekha Kulkarni,food_delivery_partner,ta,Chennai,Tamil Nadu,1249.43,898.88,9.7,08:00-22:00,UPI|WALLET,370,Kotak,SYNTHETIC
+WK0315,Rohit Murthy,food_delivery_partner,ta,Chennai,Tamil Nadu,1451.09,760.36,6.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1214,PNB,SYNTHETIC
+WK0316,Balaji Gowda,cab_auto_driver,hi,Delhi,Delhi,1649.28,694.57,8.4,06:00-22:00,UPI|BANK_TRANSFER,1190,HDFC,SYNTHETIC
+WK0317,Amit Singh,cab_auto_driver,ta,Chennai,Tamil Nadu,1724.08,856.19,7.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,575,HDFC,SYNTHETIC
+WK0318,Meena Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1012.43,591.4,6.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,868,PNB,SYNTHETIC
+WK0319,Rajesh Sharma,food_delivery_partner,en,Delhi,Delhi,1030.67,629.6,5.4,08:00-22:00,UPI,263,HDFC,SYNTHETIC
+WK0320,Salman Nair,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,1460.37,1290.3,8.9,10:00-21:00,UPI,1417,HDFC,SYNTHETIC
+WK0321,Ravi Pillai,independent_service_provider,hi,Pune,Maharashtra,1323.7,844.16,5.5,09:00-20:00,UPI|BANK_TRANSFER|IMPS,1172,PNB,SYNTHETIC
+WK0322,Deepa Sharma,food_delivery_partner,hi,Pune,Maharashtra,1724.71,885.28,5.2,08:00-22:00,UPI|WALLET,486,IndusInd,SYNTHETIC
+WK0323,Arjun Singh,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,1489.58,1145.69,10.5,10:00-21:00,UPI|WALLET,1186,ICICI,SYNTHETIC
+WK0324,Amit Kulkarni,freelance_platform_worker,en,Hyderabad,Telangana,2083.47,694.58,9.9,10:00-21:00,UPI|BANK_TRANSFER,1271,SBI,SYNTHETIC
+WK0325,Ganesh Nair,cab_auto_driver,kn,Bengaluru,Karnataka,1123.89,561.7,6.9,06:00-22:00,UPI|BANK_TRANSFER,352,SBI,SYNTHETIC
+WK0326,Ashok Rao,food_delivery_partner,en,Chennai,Tamil Nadu,1160.07,644.42,4.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER,420,SBI,SYNTHETIC
+WK0327,Rekha Shetty,food_delivery_partner,hi,Mumbai,Maharashtra,1535.29,450.9,6.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,147,Kotak,SYNTHETIC
+WK0328,Manoj Reddy,food_delivery_partner,te,Hyderabad,Telangana,1267.81,579.89,6.3,08:00-22:00,UPI|WALLET,803,Kotak,SYNTHETIC
+WK0329,Sunita Murthy,food_delivery_partner,hi,Mumbai,Maharashtra,1632.48,548.59,10.5,08:00-22:00,UPI|BANK_TRANSFER,1250,PNB,SYNTHETIC
+WK0330,Shankar Gowda,food_delivery_partner,en,Kolkata,West Bengal,1115.59,832.61,11.1,08:00-22:00,UPI,933,Yes Bank,SYNTHETIC
+WK0331,Ravi Nair,cab_auto_driver,en,Hyderabad,Telangana,1428.4,801.34,8.6,06:00-22:00,UPI|BANK_TRANSFER|IMPS,596,SBI,SYNTHETIC
+WK0332,Varun Das,food_delivery_partner,kn,Bengaluru,Karnataka,1569.47,732.71,5.6,08:00-22:00,UPI|WALLET,419,ICICI,SYNTHETIC
+WK0333,Mahesh Khan,food_delivery_partner,te,Hyderabad,Telangana,1427.01,385.48,8.9,08:00-22:00,UPI|BANK_TRANSFER,1418,SBI,SYNTHETIC
+WK0334,Nikhil Rao,food_delivery_partner,te,Hyderabad,Telangana,1671.86,450.17,6.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,295,SBI,SYNTHETIC
+WK0335,Salman Reddy,cab_auto_driver,te,Hyderabad,Telangana,1304.62,392.95,5.6,06:00-22:00,UPI,1412,PNB,SYNTHETIC
+WK0336,Prakash Shetty,food_delivery_partner,ta,Chennai,Tamil Nadu,1275.12,687.64,11.2,08:00-22:00,UPI|BANK_TRANSFER,697,Axis,SYNTHETIC
+WK0337,Anitha Sharma,food_delivery_partner,te,Hyderabad,Telangana,1527.94,563.68,10.4,08:00-22:00,UPI|WALLET,1323,SBI,SYNTHETIC
+WK0338,Geetha Verma,independent_service_provider,te,Hyderabad,Telangana,1019.3,533.59,10.2,09:00-20:00,UPI,816,Yes Bank,SYNTHETIC
+WK0339,Anitha Yadav,food_delivery_partner,kn,Bengaluru,Karnataka,1666.87,558.61,5.7,08:00-22:00,UPI|BANK_TRANSFER,1291,PNB,SYNTHETIC
+WK0340,Rekha Khan,cab_auto_driver,te,Hyderabad,Telangana,1670.75,503.56,9.5,06:00-22:00,UPI|BANK_TRANSFER,89,ICICI,SYNTHETIC
+WK0341,Santosh Naidu,independent_service_provider,en,Chennai,Tamil Nadu,1285.03,507.45,9.8,09:00-20:00,UPI,1354,HDFC,SYNTHETIC
+WK0342,Harish Murthy,cab_auto_driver,hi,Mumbai,Maharashtra,1590.54,671.77,7.7,06:00-22:00,UPI|WALLET,1024,SBI,SYNTHETIC
+WK0343,Harish Gowda,food_delivery_partner,hi,Pune,Maharashtra,969.63,526.5,10.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1147,SBI,SYNTHETIC
+WK0344,Santosh Reddy,cab_auto_driver,en,Bengaluru,Karnataka,1420.71,665.78,6.5,06:00-22:00,UPI,767,SBI,SYNTHETIC
+WK0345,Kiran Iyer,freelance_platform_worker,hi,Delhi,Delhi,1300.96,567.25,4.8,10:00-21:00,UPI|WALLET,82,HDFC,SYNTHETIC
+WK0346,Karthik Iyer,food_delivery_partner,hi,Pune,Maharashtra,1396.08,673.52,8.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,432,IndusInd,SYNTHETIC
+WK0347,Santosh Kumar,cab_auto_driver,hi,Delhi,Delhi,1337.17,480.06,4.9,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1028,ICICI,SYNTHETIC
+WK0348,Harish Gowda,freelance_platform_worker,hi,Delhi,Delhi,1900.68,890.06,5.6,10:00-21:00,UPI|BANK_TRANSFER,1132,Axis,SYNTHETIC
+WK0349,Varun Reddy,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1729.85,812.09,8.0,06:00-22:00,UPI|BANK_TRANSFER,944,HDFC,SYNTHETIC
+WK0350,Prakash Shaik,food_delivery_partner,ta,Chennai,Tamil Nadu,1399.9,883.25,6.9,08:00-22:00,UPI,237,IndusInd,SYNTHETIC
+WK0351,Lakshmi Iyer,freelance_platform_worker,kn,Bengaluru,Karnataka,2047.38,1200.11,7.7,10:00-21:00,UPI|WALLET|BANK_TRANSFER,484,IndusInd,SYNTHETIC
+WK0352,Ganesh Khan,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1082.36,598.26,8.6,08:00-22:00,UPI|BANK_TRANSFER,221,SBI,SYNTHETIC
+WK0353,Naveen Reddy,cab_auto_driver,ta,Chennai,Tamil Nadu,1960.66,711.69,7.3,06:00-22:00,UPI|BANK_TRANSFER,1312,SBI,SYNTHETIC
+WK0354,Selvam Kulkarni,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1811.3,475.71,9.4,06:00-22:00,UPI|WALLET,982,SBI,SYNTHETIC
+WK0355,Anitha Singh,cab_auto_driver,hi,Mumbai,Maharashtra,1377.46,433.66,6.7,06:00-22:00,UPI|WALLET,1075,IndusInd,SYNTHETIC
+WK0356,Farhan Verma,independent_service_provider,te,Vijayawada,Andhra Pradesh,937.11,838.07,6.2,09:00-20:00,UPI|WALLET,650,Axis,SYNTHETIC
+WK0357,Priya Reddy,food_delivery_partner,hi,Delhi,Delhi,1296.39,455.43,5.8,08:00-22:00,UPI|IMPS,779,HDFC,SYNTHETIC
+WK0358,Murugan Shaik,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,2644.88,1105.11,5.8,10:00-21:00,UPI|WALLET,734,Kotak,SYNTHETIC
+WK0359,Kiran Patel,independent_service_provider,te,Vijayawada,Andhra Pradesh,1715.97,908.72,11.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER,734,ICICI,SYNTHETIC
+WK0360,Rohit Khan,freelance_platform_worker,te,Hyderabad,Telangana,1458.06,1104.42,4.9,10:00-21:00,UPI|BANK_TRANSFER,1232,SBI,SYNTHETIC
+WK0361,Lakshmi Das,food_delivery_partner,en,Bengaluru,Karnataka,1608.97,540.7,7.5,08:00-22:00,UPI|BANK_TRANSFER|IMPS,613,Axis,SYNTHETIC
+WK0362,Kavitha Rao,cab_auto_driver,te,Hyderabad,Telangana,1708.35,596.21,10.1,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1392,SBI,SYNTHETIC
+WK0363,Santosh Murthy,food_delivery_partner,hi,Mumbai,Maharashtra,1372.53,600.27,9.0,08:00-22:00,UPI|WALLET,882,ICICI,SYNTHETIC
+WK0364,Deepak Sharma,independent_service_provider,en,Hyderabad,Telangana,1086.02,772.6,7.5,09:00-20:00,UPI|WALLET,702,HDFC,SYNTHETIC
+WK0365,Balaji Joshi,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1417.87,857.54,9.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1355,Yes Bank,SYNTHETIC
+WK0366,Deepak Verma,food_delivery_partner,te,Hyderabad,Telangana,1746.9,547.27,5.6,08:00-22:00,UPI|WALLET,608,SBI,SYNTHETIC
+WK0367,Arjun Naidu,independent_service_provider,kn,Bengaluru,Karnataka,1508.85,958.23,4.8,09:00-20:00,UPI|IMPS,1189,IndusInd,SYNTHETIC
+WK0368,Mahesh Joshi,food_delivery_partner,te,Hyderabad,Telangana,930.46,889.46,6.9,08:00-22:00,UPI|WALLET,48,Kotak,SYNTHETIC
+WK0369,Deepa Murthy,freelance_platform_worker,ta,Chennai,Tamil Nadu,2752.31,1139.92,5.2,10:00-21:00,UPI|IMPS,617,SBI,SYNTHETIC
+WK0370,Anitha Khan,freelance_platform_worker,en,Delhi,Delhi,1395.2,1023.91,11.3,10:00-21:00,UPI|WALLET,1406,IndusInd,SYNTHETIC
+WK0371,Salman Yadav,cab_auto_driver,hi,Mumbai,Maharashtra,2173.22,753.18,8.7,06:00-22:00,UPI|BANK_TRANSFER,795,IndusInd,SYNTHETIC
+WK0372,Balaji Singh,freelance_platform_worker,hi,Delhi,Delhi,2634.68,1348.15,5.7,10:00-21:00,UPI,229,PNB,SYNTHETIC
+WK0373,Vijay Pillai,freelance_platform_worker,en,Mumbai,Maharashtra,1248.85,664.97,9.7,10:00-21:00,UPI|BANK_TRANSFER,268,ICICI,SYNTHETIC
+WK0374,Selvam Das,food_delivery_partner,hi,Kolkata,West Bengal,1099.32,719.02,10.4,08:00-22:00,UPI|BANK_TRANSFER|IMPS,336,ICICI,SYNTHETIC
+WK0375,Lakshmi Khan,freelance_platform_worker,ta,Chennai,Tamil Nadu,1923.96,899.28,7.3,10:00-21:00,UPI,1015,Yes Bank,SYNTHETIC
+WK0376,Ganesh Shaik,food_delivery_partner,te,Hyderabad,Telangana,1408.86,848.18,7.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1324,ICICI,SYNTHETIC
+WK0377,Rajesh Murthy,freelance_platform_worker,hi,Pune,Maharashtra,1650.89,1399.33,4.8,10:00-21:00,UPI|BANK_TRANSFER|IMPS,1057,IndusInd,SYNTHETIC
+WK0378,Meena Verma,food_delivery_partner,kn,Bengaluru,Karnataka,1072.6,487.8,7.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,400,SBI,SYNTHETIC
+WK0379,Ganesh Khan,cab_auto_driver,hi,Kolkata,West Bengal,1921.55,769.52,9.1,06:00-22:00,UPI|BANK_TRANSFER,1194,HDFC,SYNTHETIC
+WK0380,Nikhil Murthy,cab_auto_driver,ta,Chennai,Tamil Nadu,1603.33,692.64,10.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,291,ICICI,SYNTHETIC
+WK0381,Kiran Patel,independent_service_provider,kn,Bengaluru,Karnataka,1642.07,614.19,7.5,09:00-20:00,UPI|BANK_TRANSFER,253,HDFC,SYNTHETIC
+WK0382,Sunita Yadav,cab_auto_driver,hi,Bengaluru,Karnataka,1929.77,632.26,10.9,06:00-22:00,UPI|WALLET|BANK_TRANSFER,711,PNB,SYNTHETIC
+WK0383,Sunita Das,cab_auto_driver,hi,Pune,Maharashtra,1655.16,600.92,7.0,06:00-22:00,UPI,949,PNB,SYNTHETIC
+WK0384,Selvam Reddy,freelance_platform_worker,hi,Kolkata,West Bengal,1597.72,865.74,9.4,10:00-21:00,UPI,172,PNB,SYNTHETIC
+WK0385,Deepak Khan,food_delivery_partner,kn,Bengaluru,Karnataka,1151.99,554.39,9.6,08:00-22:00,UPI|WALLET,289,Yes Bank,SYNTHETIC
+WK0386,Vijay Singh,food_delivery_partner,hi,Delhi,Delhi,1337.4,583.33,8.0,08:00-22:00,UPI|WALLET,1018,IndusInd,SYNTHETIC
+WK0387,Ganesh Joshi,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1134.75,643.8,9.8,08:00-22:00,UPI|BANK_TRANSFER|IMPS,522,IndusInd,SYNTHETIC
+WK0388,Ashok Singh,food_delivery_partner,hi,Hyderabad,Telangana,1185.12,811.81,4.7,08:00-22:00,UPI|WALLET,569,Yes Bank,SYNTHETIC
+WK0389,Selvam Kulkarni,food_delivery_partner,en,Hyderabad,Telangana,1528.88,554.97,6.2,08:00-22:00,UPI|WALLET|IMPS,671,SBI,SYNTHETIC
+WK0390,Balaji Yadav,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1354.87,602.82,5.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,638,PNB,SYNTHETIC
+WK0391,Prakash Patel,food_delivery_partner,hi,Delhi,Delhi,921.55,807.71,7.4,08:00-22:00,UPI|WALLET,515,Yes Bank,SYNTHETIC
+WK0392,Rajesh Reddy,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1672.76,631.54,6.8,08:00-22:00,UPI|WALLET,255,Kotak,SYNTHETIC
+WK0393,Imran Sharma,cab_auto_driver,en,Chennai,Tamil Nadu,1278.17,945.41,9.7,06:00-22:00,UPI,1171,SBI,SYNTHETIC
+WK0394,Varun Gowda,cab_auto_driver,kn,Bengaluru,Karnataka,1405.52,864.06,11.1,06:00-22:00,UPI|WALLET|IMPS,532,SBI,SYNTHETIC
+WK0395,Salman Gowda,freelance_platform_worker,en,Hyderabad,Telangana,2515.59,720.59,7.0,10:00-21:00,UPI|BANK_TRANSFER|IMPS,1318,HDFC,SYNTHETIC
+WK0396,Sunita Kulkarni,food_delivery_partner,hi,Hyderabad,Telangana,1010.32,398.49,9.6,08:00-22:00,UPI,538,Kotak,SYNTHETIC
+WK0397,Meena Naidu,food_delivery_partner,te,Hyderabad,Telangana,1745.1,573.87,8.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,766,PNB,SYNTHETIC
+WK0398,Murugan Nair,cab_auto_driver,en,Delhi,Delhi,2072.89,407.61,6.4,06:00-22:00,UPI|WALLET,1239,Yes Bank,SYNTHETIC
+WK0399,Sunita Reddy,cab_auto_driver,te,Hyderabad,Telangana,1344.97,761.26,5.6,06:00-22:00,UPI|WALLET,1378,PNB,SYNTHETIC
+WK0400,Anitha Naidu,food_delivery_partner,hi,Pune,Maharashtra,978.51,601.47,10.2,08:00-22:00,UPI|BANK_TRANSFER,71,HDFC,SYNTHETIC
+WK0401,Karthik Yadav,freelance_platform_worker,en,Hyderabad,Telangana,2128.62,776.88,9.7,10:00-21:00,UPI|BANK_TRANSFER,593,Axis,SYNTHETIC
+WK0402,Ganesh Murthy,cab_auto_driver,te,Hyderabad,Telangana,1665.15,743.52,6.2,06:00-22:00,UPI|BANK_TRANSFER,1134,PNB,SYNTHETIC
+WK0403,Sunita Pillai,independent_service_provider,te,Vijayawada,Andhra Pradesh,1035.04,466.98,10.3,09:00-20:00,UPI,542,IndusInd,SYNTHETIC
+WK0404,Ganesh Iyer,food_delivery_partner,hi,Kolkata,West Bengal,1710.68,551.45,5.9,08:00-22:00,UPI|WALLET,546,Axis,SYNTHETIC
+WK0405,Balaji Khan,independent_service_provider,en,Kolkata,West Bengal,1736.14,942.66,8.6,09:00-20:00,UPI,1151,HDFC,SYNTHETIC
+WK0406,Farhan Das,food_delivery_partner,ta,Chennai,Tamil Nadu,1046.8,720.06,5.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,454,Kotak,SYNTHETIC
+WK0407,Srinivas Shetty,food_delivery_partner,hi,Kolkata,West Bengal,1639.75,823.05,8.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,493,Yes Bank,SYNTHETIC
+WK0408,Ganesh Patel,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,2607.25,958.55,4.6,10:00-21:00,UPI,803,ICICI,SYNTHETIC
+WK0409,Kavitha Das,independent_service_provider,en,Hyderabad,Telangana,1609.45,986.12,8.0,09:00-20:00,UPI|WALLET,221,HDFC,SYNTHETIC
+WK0410,Ramesh Kumar,independent_service_provider,en,Bengaluru,Karnataka,1194.81,774.35,10.7,09:00-20:00,UPI|WALLET|BANK_TRANSFER,618,PNB,SYNTHETIC
+WK0411,Rekha Murthy,independent_service_provider,hi,Hyderabad,Telangana,1383.41,828.47,8.0,09:00-20:00,UPI|BANK_TRANSFER,969,PNB,SYNTHETIC
+WK0412,Santosh Joshi,independent_service_provider,hi,Mumbai,Maharashtra,842.4,600.65,7.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,1459,Axis,SYNTHETIC
+WK0413,Balaji Patel,food_delivery_partner,hi,Kolkata,West Bengal,997.69,635.2,6.9,08:00-22:00,UPI|WALLET|IMPS,283,ICICI,SYNTHETIC
+WK0414,Santosh Shetty,food_delivery_partner,ta,Chennai,Tamil Nadu,1628.65,411.13,11.4,08:00-22:00,UPI|BANK_TRANSFER,754,Axis,SYNTHETIC
+WK0415,Varun Gowda,food_delivery_partner,ta,Chennai,Tamil Nadu,988.18,845.84,7.3,08:00-22:00,UPI|WALLET,1165,Axis,SYNTHETIC
+WK0416,Rajesh Kumar,cab_auto_driver,ta,Chennai,Tamil Nadu,1120.75,931.93,10.2,06:00-22:00,UPI|BANK_TRANSFER,93,SBI,SYNTHETIC
+WK0417,Prakash Das,food_delivery_partner,hi,Delhi,Delhi,1056.75,424.14,10.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,903,HDFC,SYNTHETIC
+WK0418,Ravi Shetty,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1311.13,585.29,10.6,08:00-22:00,UPI|WALLET,799,ICICI,SYNTHETIC
+WK0419,Nikhil Yadav,cab_auto_driver,kn,Bengaluru,Karnataka,1885.02,654.6,8.2,06:00-22:00,UPI|WALLET,883,Axis,SYNTHETIC
+WK0420,Nikhil Joshi,independent_service_provider,kn,Bengaluru,Karnataka,1607.04,679.21,4.9,09:00-20:00,UPI|WALLET,1420,Axis,SYNTHETIC
+WK0421,Mahesh Das,cab_auto_driver,hi,Delhi,Delhi,1628.79,623.31,4.8,06:00-22:00,UPI,290,Axis,SYNTHETIC
+WK0422,Rohit Gowda,independent_service_provider,hi,Delhi,Delhi,1199.44,953.68,9.5,09:00-20:00,UPI|WALLET,764,HDFC,SYNTHETIC
+WK0423,Srinivas Rao,independent_service_provider,hi,Pune,Maharashtra,1749.8,813.06,10.0,09:00-20:00,UPI,132,SBI,SYNTHETIC
+WK0424,Rekha Pillai,independent_service_provider,te,Hyderabad,Telangana,1512.39,494.05,10.7,09:00-20:00,UPI|BANK_TRANSFER,857,Yes Bank,SYNTHETIC
+WK0425,Murugan Verma,freelance_platform_worker,ta,Chennai,Tamil Nadu,2495.28,1375.13,7.5,10:00-21:00,UPI,240,ICICI,SYNTHETIC
+WK0426,Kiran Kulkarni,food_delivery_partner,hi,Delhi,Delhi,1194.08,801.82,9.2,08:00-22:00,UPI|WALLET|IMPS,233,IndusInd,SYNTHETIC
+WK0427,Deepa Das,cab_auto_driver,hi,Delhi,Delhi,1913.24,422.01,10.5,06:00-22:00,UPI|BANK_TRANSFER|IMPS,103,HDFC,SYNTHETIC
+WK0428,Ramesh Kulkarni,cab_auto_driver,ta,Chennai,Tamil Nadu,2058.57,822.94,9.1,06:00-22:00,UPI|WALLET|IMPS,1311,ICICI,SYNTHETIC
+WK0429,Ravi Pillai,food_delivery_partner,en,Hyderabad,Telangana,1663.46,623.81,5.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,753,IndusInd,SYNTHETIC
+WK0430,Shankar Shaik,food_delivery_partner,en,Hyderabad,Telangana,965.31,590.86,5.4,08:00-22:00,UPI|BANK_TRANSFER,999,SBI,SYNTHETIC
+WK0431,Anitha Das,food_delivery_partner,en,Pune,Maharashtra,1324.69,476.23,6.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1353,ICICI,SYNTHETIC
+WK0432,Meena Yadav,cab_auto_driver,ta,Chennai,Tamil Nadu,2047.92,439.5,10.2,06:00-22:00,UPI|WALLET|IMPS,524,Axis,SYNTHETIC
+WK0433,Venkat Khan,food_delivery_partner,hi,Kolkata,West Bengal,1213.6,351.38,10.9,08:00-22:00,UPI|BANK_TRANSFER,929,Axis,SYNTHETIC
+WK0434,Swathi Khan,food_delivery_partner,hi,Hyderabad,Telangana,1114.44,833.98,10.0,08:00-22:00,UPI|BANK_TRANSFER,530,Axis,SYNTHETIC
+WK0435,Shankar Sharma,cab_auto_driver,en,Hyderabad,Telangana,1861.2,504.61,4.6,06:00-22:00,UPI|WALLET,1269,HDFC,SYNTHETIC
+WK0436,Varun Kumar,independent_service_provider,hi,Pune,Maharashtra,1659.66,922.7,6.8,09:00-20:00,UPI,1285,Axis,SYNTHETIC
+WK0437,Meena Sharma,independent_service_provider,te,Vijayawada,Andhra Pradesh,1191.53,854.38,6.0,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,601,Kotak,SYNTHETIC
+WK0438,Santosh Das,freelance_platform_worker,hi,Delhi,Delhi,1498.99,1125.64,6.2,10:00-21:00,UPI|BANK_TRANSFER,147,Axis,SYNTHETIC
+WK0439,Farhan Kumar,cab_auto_driver,ta,Chennai,Tamil Nadu,1501.48,794.95,9.1,06:00-22:00,UPI|WALLET|IMPS,1428,Axis,SYNTHETIC
+WK0440,Selvam Kumar,independent_service_provider,te,Hyderabad,Telangana,905.95,839.19,9.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1086,SBI,SYNTHETIC
+WK0441,Meena Patel,independent_service_provider,ta,Chennai,Tamil Nadu,1202.52,671.87,11.2,09:00-20:00,UPI|WALLET,691,Axis,SYNTHETIC
+WK0442,Santosh Naidu,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1256.2,431.67,6.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,889,PNB,SYNTHETIC
+WK0443,Priya Patel,cab_auto_driver,en,Hyderabad,Telangana,1979.66,471.47,9.8,06:00-22:00,UPI|BANK_TRANSFER,342,SBI,SYNTHETIC
+WK0444,Naveen Shaik,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,2794.06,639.38,6.9,10:00-21:00,UPI|WALLET,1016,SBI,SYNTHETIC
+WK0445,Ravi Joshi,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1571.56,792.54,5.9,08:00-22:00,UPI|WALLET,1240,ICICI,SYNTHETIC
+WK0446,Meena Gowda,food_delivery_partner,hi,Mumbai,Maharashtra,1501.37,807.07,9.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1185,PNB,SYNTHETIC
+WK0447,Varun Iyer,food_delivery_partner,hi,Pune,Maharashtra,903.26,620.01,8.3,08:00-22:00,UPI,729,HDFC,SYNTHETIC
+WK0448,Kavitha Kulkarni,cab_auto_driver,kn,Bengaluru,Karnataka,1440.46,651.81,9.6,06:00-22:00,UPI|BANK_TRANSFER,733,SBI,SYNTHETIC
+WK0449,Anitha Singh,food_delivery_partner,hi,Pune,Maharashtra,1044.11,820.51,8.5,08:00-22:00,UPI|WALLET|IMPS,987,Kotak,SYNTHETIC
+WK0450,Arjun Yadav,cab_auto_driver,hi,Delhi,Delhi,1718.57,520.86,4.9,06:00-22:00,UPI|IMPS,1277,Axis,SYNTHETIC
+WK0451,Nikhil Patel,independent_service_provider,te,Hyderabad,Telangana,1668.91,931.49,5.4,09:00-20:00,UPI|WALLET,120,Axis,SYNTHETIC
+WK0452,Farhan Sharma,freelance_platform_worker,en,Chennai,Tamil Nadu,1591.99,535.43,5.2,10:00-21:00,UPI|BANK_TRANSFER,473,ICICI,SYNTHETIC
+WK0453,Ravi Gowda,cab_auto_driver,hi,Hyderabad,Telangana,2150.14,602.23,6.1,06:00-22:00,UPI|WALLET,1318,HDFC,SYNTHETIC
+WK0454,Deepak Pillai,cab_auto_driver,en,Chennai,Tamil Nadu,1256.43,733.51,8.2,06:00-22:00,UPI,701,Axis,SYNTHETIC
+WK0455,Swathi Joshi,independent_service_provider,kn,Bengaluru,Karnataka,1152.71,1019.53,9.2,09:00-20:00,UPI|BANK_TRANSFER,303,SBI,SYNTHETIC
+WK0456,Salman Patel,independent_service_provider,hi,Bengaluru,Karnataka,1586.76,1034.11,7.3,09:00-20:00,UPI|WALLET,638,Kotak,SYNTHETIC
+WK0457,Manoj Singh,cab_auto_driver,ta,Chennai,Tamil Nadu,1824.38,470.46,6.1,06:00-22:00,UPI|WALLET,211,ICICI,SYNTHETIC
+WK0458,Vijay Murthy,food_delivery_partner,en,Hyderabad,Telangana,1396.42,676.05,10.6,08:00-22:00,UPI,966,SBI,SYNTHETIC
+WK0459,Mahesh Das,independent_service_provider,te,Vijayawada,Andhra Pradesh,1137.41,769.18,7.1,09:00-20:00,UPI|WALLET,1176,ICICI,SYNTHETIC
+WK0460,Balaji Nair,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1553.81,877.79,8.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,525,PNB,SYNTHETIC
+WK0461,Ashok Kulkarni,cab_auto_driver,ta,Chennai,Tamil Nadu,1728.68,795.36,9.2,06:00-22:00,UPI|WALLET,1410,SBI,SYNTHETIC
+WK0462,Srinivas Shetty,cab_auto_driver,en,Delhi,Delhi,1917.94,628.29,6.2,06:00-22:00,UPI|IMPS,665,Kotak,SYNTHETIC
+WK0463,Naveen Khan,food_delivery_partner,te,Hyderabad,Telangana,1524.07,811.13,8.2,08:00-22:00,UPI|WALLET,609,Kotak,SYNTHETIC
+WK0464,Ramesh Sharma,food_delivery_partner,kn,Bengaluru,Karnataka,1362.45,748.99,9.3,08:00-22:00,UPI|WALLET,1252,PNB,SYNTHETIC
+WK0465,Suresh Pillai,freelance_platform_worker,ta,Chennai,Tamil Nadu,1779.54,741.69,10.1,10:00-21:00,UPI|IMPS,659,HDFC,SYNTHETIC
+WK0466,Rekha Patel,independent_service_provider,hi,Hyderabad,Telangana,1754.99,692.49,4.6,09:00-20:00,UPI|BANK_TRANSFER,310,Axis,SYNTHETIC
+WK0467,Amit Gowda,food_delivery_partner,te,Hyderabad,Telangana,1281.72,427.68,6.3,08:00-22:00,UPI|WALLET,542,PNB,SYNTHETIC
+WK0468,Salman Yadav,food_delivery_partner,kn,Bengaluru,Karnataka,1182.81,557.09,10.1,08:00-22:00,UPI|BANK_TRANSFER|IMPS,75,SBI,SYNTHETIC
+WK0469,Suresh Yadav,independent_service_provider,te,Vijayawada,Andhra Pradesh,801.54,777.86,6.5,09:00-20:00,UPI|WALLET,955,PNB,SYNTHETIC
+WK0470,Anitha Shetty,freelance_platform_worker,ta,Chennai,Tamil Nadu,2770.44,678.57,8.3,10:00-21:00,UPI,559,SBI,SYNTHETIC
+WK0471,Manoj Das,food_delivery_partner,te,Hyderabad,Telangana,1590.94,513.12,9.5,08:00-22:00,UPI|BANK_TRANSFER,1075,SBI,SYNTHETIC
+WK0472,Karthik Murthy,food_delivery_partner,ta,Chennai,Tamil Nadu,1571.73,617.39,8.6,08:00-22:00,UPI|BANK_TRANSFER|IMPS,407,PNB,SYNTHETIC
+WK0473,Geetha Rao,cab_auto_driver,te,Hyderabad,Telangana,1793.54,552.29,10.3,06:00-22:00,UPI|WALLET|BANK_TRANSFER,436,Kotak,SYNTHETIC
+WK0474,Amit Shaik,food_delivery_partner,en,Kolkata,West Bengal,1392.41,758.97,7.5,08:00-22:00,UPI|WALLET|IMPS,1174,SBI,SYNTHETIC
+WK0475,Shankar Rao,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1230.49,565.96,6.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,138,Axis,SYNTHETIC
+WK0476,Arjun Shetty,freelance_platform_worker,hi,Mumbai,Maharashtra,2402.79,789.27,5.8,10:00-21:00,UPI|WALLET|BANK_TRANSFER,954,IndusInd,SYNTHETIC
+WK0477,Ravi Iyer,cab_auto_driver,hi,Delhi,Delhi,1492.79,447.64,6.8,06:00-22:00,UPI|BANK_TRANSFER,1140,ICICI,SYNTHETIC
+WK0478,Sunita Rao,cab_auto_driver,en,Hyderabad,Telangana,1680.05,843.88,5.3,06:00-22:00,UPI|WALLET,57,Axis,SYNTHETIC
+WK0479,Prakash Shetty,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1348.17,678.43,6.5,08:00-22:00,UPI|BANK_TRANSFER,1274,ICICI,SYNTHETIC
+WK0480,Ramesh Pillai,independent_service_provider,te,Hyderabad,Telangana,1226.44,1019.04,6.5,09:00-20:00,UPI|WALLET|BANK_TRANSFER,140,PNB,SYNTHETIC
+WK0481,Nikhil Patel,independent_service_provider,en,Hyderabad,Telangana,1777.77,443.14,10.0,09:00-20:00,UPI|BANK_TRANSFER,763,HDFC,SYNTHETIC
+WK0482,Nikhil Khan,cab_auto_driver,kn,Bengaluru,Karnataka,1507.53,685.81,5.3,06:00-22:00,UPI|WALLET,205,ICICI,SYNTHETIC
+WK0483,Swathi Rao,independent_service_provider,hi,Hyderabad,Telangana,954.12,1088.69,7.3,09:00-20:00,UPI|WALLET,1051,SBI,SYNTHETIC
+WK0484,Ravi Kulkarni,independent_service_provider,ta,Chennai,Tamil Nadu,1274.52,1024.91,10.9,09:00-20:00,UPI|WALLET,308,SBI,SYNTHETIC
+WK0485,Arjun Das,food_delivery_partner,en,Chennai,Tamil Nadu,1441.74,797.89,5.5,08:00-22:00,UPI,997,Axis,SYNTHETIC
+WK0486,Meena Nair,cab_auto_driver,hi,Pune,Maharashtra,1278.05,581.1,8.8,06:00-22:00,UPI|WALLET,47,IndusInd,SYNTHETIC
+WK0487,Vijay Rao,food_delivery_partner,ta,Chennai,Tamil Nadu,984.16,379.58,8.8,08:00-22:00,UPI|BANK_TRANSFER,1108,HDFC,SYNTHETIC
+WK0488,Lakshmi Pillai,food_delivery_partner,ta,Chennai,Tamil Nadu,1711.94,782.92,10.3,08:00-22:00,UPI|IMPS,1415,SBI,SYNTHETIC
+WK0489,Mahesh Shetty,freelance_platform_worker,hi,Mumbai,Maharashtra,1257.32,1253.99,6.5,10:00-21:00,UPI,839,HDFC,SYNTHETIC
+WK0490,Ashok Rao,cab_auto_driver,en,Chennai,Tamil Nadu,1990.68,489.73,9.5,06:00-22:00,UPI|WALLET,488,PNB,SYNTHETIC
+WK0491,Varun Shetty,cab_auto_driver,ta,Chennai,Tamil Nadu,1420.13,415.91,4.7,06:00-22:00,UPI|WALLET,170,PNB,SYNTHETIC
+WK0492,Arjun Nair,food_delivery_partner,te,Hyderabad,Telangana,1143.26,773.69,6.1,08:00-22:00,UPI|WALLET,451,Axis,SYNTHETIC
+WK0493,Balaji Kulkarni,cab_auto_driver,hi,Mumbai,Maharashtra,2158.18,387.38,8.2,06:00-22:00,UPI,301,Kotak,SYNTHETIC
+WK0494,Mahesh Reddy,independent_service_provider,en,Kolkata,West Bengal,1359.76,437.59,11.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,352,Axis,SYNTHETIC
+WK0495,Naveen Reddy,food_delivery_partner,en,Delhi,Delhi,1274.3,460.83,4.8,08:00-22:00,UPI|BANK_TRANSFER,327,Yes Bank,SYNTHETIC
+WK0496,Nikhil Nair,cab_auto_driver,en,Bengaluru,Karnataka,1323.71,575.34,9.4,06:00-22:00,UPI,222,Kotak,SYNTHETIC
+WK0497,Selvam Gowda,food_delivery_partner,ta,Chennai,Tamil Nadu,1614.55,449.96,9.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1192,PNB,SYNTHETIC
+WK0498,Imran Verma,food_delivery_partner,kn,Bengaluru,Karnataka,1292.54,594.19,4.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1012,SBI,SYNTHETIC
+WK0499,Lakshmi Joshi,food_delivery_partner,hi,Kolkata,West Bengal,1427.1,716.74,10.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,88,Kotak,SYNTHETIC
+WK0500,Meena Das,food_delivery_partner,ta,Chennai,Tamil Nadu,1052.06,770.26,10.0,08:00-22:00,UPI,1290,ICICI,SYNTHETIC
+WK0501,Ravi Singh,food_delivery_partner,hi,Pune,Maharashtra,1600.42,617.44,10.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1332,HDFC,SYNTHETIC
+WK0502,Rekha Shaik,food_delivery_partner,kn,Bengaluru,Karnataka,1635.69,809.34,8.4,08:00-22:00,UPI|WALLET,1324,HDFC,SYNTHETIC
+WK0503,Kavitha Gowda,cab_auto_driver,kn,Bengaluru,Karnataka,1637.67,811.75,10.7,06:00-22:00,UPI|BANK_TRANSFER,653,PNB,SYNTHETIC
+WK0504,Shankar Pillai,food_delivery_partner,hi,Hyderabad,Telangana,1706.02,824.03,4.6,08:00-22:00,UPI|IMPS,816,IndusInd,SYNTHETIC
+WK0505,Manoj Nair,independent_service_provider,en,Hyderabad,Telangana,1024.55,530.85,6.5,09:00-20:00,UPI|WALLET,259,SBI,SYNTHETIC
+WK0506,Priya Khan,freelance_platform_worker,en,Hyderabad,Telangana,2760.12,877.65,8.8,10:00-21:00,UPI,1040,PNB,SYNTHETIC
+WK0507,Kiran Yadav,cab_auto_driver,hi,Mumbai,Maharashtra,2049.85,654.07,4.7,06:00-22:00,UPI|WALLET,1105,PNB,SYNTHETIC
+WK0508,Selvam Naidu,food_delivery_partner,hi,Delhi,Delhi,910.98,378.01,4.6,08:00-22:00,UPI|WALLET|IMPS,399,Yes Bank,SYNTHETIC
+WK0509,Salman Murthy,food_delivery_partner,en,Hyderabad,Telangana,1493.57,413.85,10.5,08:00-22:00,UPI,196,SBI,SYNTHETIC
+WK0510,Prakash Kumar,food_delivery_partner,ta,Chennai,Tamil Nadu,1226.56,391.14,4.7,08:00-22:00,UPI|WALLET,143,ICICI,SYNTHETIC
+WK0511,Santosh Verma,freelance_platform_worker,en,Mumbai,Maharashtra,2048.76,640.09,8.0,10:00-21:00,UPI|IMPS,679,IndusInd,SYNTHETIC
+WK0512,Manoj Shaik,independent_service_provider,hi,Bengaluru,Karnataka,1071.67,744.87,5.2,09:00-20:00,UPI|WALLET,1214,Yes Bank,SYNTHETIC
+WK0513,Anitha Yadav,food_delivery_partner,ta,Chennai,Tamil Nadu,1249.67,684.65,7.0,08:00-22:00,UPI,216,Yes Bank,SYNTHETIC
+WK0514,Kavitha Yadav,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1359.29,549.49,5.3,08:00-22:00,UPI,147,ICICI,SYNTHETIC
+WK0515,Manoj Rao,cab_auto_driver,hi,Mumbai,Maharashtra,1574.73,798.99,5.3,06:00-22:00,UPI|WALLET,1065,SBI,SYNTHETIC
+WK0516,Meena Verma,cab_auto_driver,ta,Chennai,Tamil Nadu,1642.32,449.24,10.5,06:00-22:00,UPI|BANK_TRANSFER,453,ICICI,SYNTHETIC
+WK0517,Rajesh Naidu,freelance_platform_worker,hi,Pune,Maharashtra,2244.85,1129.41,8.1,10:00-21:00,UPI|WALLET|BANK_TRANSFER,773,ICICI,SYNTHETIC
+WK0518,Salman Gowda,cab_auto_driver,ta,Chennai,Tamil Nadu,1521.96,620.31,9.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1404,Kotak,SYNTHETIC
+WK0519,Meena Patel,independent_service_provider,hi,Pune,Maharashtra,1416.35,859.39,8.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1321,IndusInd,SYNTHETIC
+WK0520,Balaji Naidu,food_delivery_partner,te,Hyderabad,Telangana,1240.71,796.54,9.6,08:00-22:00,UPI|BANK_TRANSFER,371,Axis,SYNTHETIC
+WK0521,Harish Gowda,food_delivery_partner,en,Pune,Maharashtra,1743.9,650.16,5.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,564,SBI,SYNTHETIC
+WK0522,Priya Pillai,independent_service_provider,hi,Mumbai,Maharashtra,1634.04,1053.39,7.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,1065,Kotak,SYNTHETIC
+WK0523,Arjun Naidu,freelance_platform_worker,en,Delhi,Delhi,1811.39,651.68,7.5,10:00-21:00,UPI|WALLET,614,PNB,SYNTHETIC
+WK0524,Suresh Naidu,freelance_platform_worker,te,Hyderabad,Telangana,1623.15,1385.27,10.7,10:00-21:00,UPI|BANK_TRANSFER,1277,ICICI,SYNTHETIC
+WK0525,Ganesh Joshi,cab_auto_driver,ta,Chennai,Tamil Nadu,1951.43,789.63,8.0,06:00-22:00,UPI|WALLET|BANK_TRANSFER,432,HDFC,SYNTHETIC
+WK0526,Deepa Verma,food_delivery_partner,en,Delhi,Delhi,1728.39,595.3,10.4,08:00-22:00,UPI|WALLET,374,HDFC,SYNTHETIC
+WK0527,Naveen Yadav,cab_auto_driver,kn,Bengaluru,Karnataka,2178.24,572.59,9.1,06:00-22:00,UPI|WALLET,519,IndusInd,SYNTHETIC
+WK0528,Swathi Shaik,cab_auto_driver,en,Hyderabad,Telangana,1648.26,707.22,11.1,06:00-22:00,UPI,1013,Yes Bank,SYNTHETIC
+WK0529,Vijay Singh,cab_auto_driver,en,Hyderabad,Telangana,2112.69,398.72,10.3,06:00-22:00,UPI,1350,Kotak,SYNTHETIC
+WK0530,Vijay Sharma,independent_service_provider,hi,Mumbai,Maharashtra,887.5,877.29,6.2,09:00-20:00,UPI,641,SBI,SYNTHETIC
+WK0531,Meena Yadav,cab_auto_driver,ta,Chennai,Tamil Nadu,1915.37,787.73,9.1,06:00-22:00,UPI,1141,Axis,SYNTHETIC
+WK0532,Vijay Patel,independent_service_provider,en,Delhi,Delhi,945.01,931.69,8.1,09:00-20:00,UPI|WALLET|IMPS,694,PNB,SYNTHETIC
+WK0533,Ganesh Rao,cab_auto_driver,hi,Delhi,Delhi,2039.79,857.96,10.2,06:00-22:00,UPI|BANK_TRANSFER,1368,ICICI,SYNTHETIC
+WK0534,Shankar Murthy,independent_service_provider,en,Vijayawada,Andhra Pradesh,1316.82,810.45,10.0,09:00-20:00,UPI|WALLET,957,IndusInd,SYNTHETIC
+WK0535,Venkat Nair,cab_auto_driver,en,Delhi,Delhi,1626.04,773.12,5.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,72,Axis,SYNTHETIC
+WK0536,Shankar Shaik,cab_auto_driver,hi,Bengaluru,Karnataka,1354.32,422.88,8.7,06:00-22:00,UPI|WALLET|IMPS,1348,Axis,SYNTHETIC
+WK0537,Venkat Rao,food_delivery_partner,hi,Delhi,Delhi,1133.58,860.98,5.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,448,IndusInd,SYNTHETIC
+WK0538,Harish Yadav,food_delivery_partner,hi,Delhi,Delhi,1708.92,594.5,5.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,698,Yes Bank,SYNTHETIC
+WK0539,Sunita Pillai,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1172.13,559.12,9.5,08:00-22:00,UPI|BANK_TRANSFER,1357,SBI,SYNTHETIC
+WK0540,Harish Reddy,food_delivery_partner,kn,Bengaluru,Karnataka,1654.34,841.03,8.2,08:00-22:00,UPI|BANK_TRANSFER,237,Kotak,SYNTHETIC
+WK0541,Meena Shetty,independent_service_provider,en,Delhi,Delhi,920.13,730.36,9.3,09:00-20:00,UPI,289,Yes Bank,SYNTHETIC
+WK0542,Rohit Shetty,freelance_platform_worker,hi,Delhi,Delhi,1806.13,996.06,8.5,10:00-21:00,UPI|BANK_TRANSFER,308,HDFC,SYNTHETIC
+WK0543,Arjun Gowda,freelance_platform_worker,kn,Bengaluru,Karnataka,2014.49,925.98,10.3,10:00-21:00,UPI|WALLET|BANK_TRANSFER,644,Kotak,SYNTHETIC
+WK0544,Lakshmi Shaik,cab_auto_driver,ta,Chennai,Tamil Nadu,1259.6,778.6,11.3,06:00-22:00,UPI|WALLET,715,HDFC,SYNTHETIC
+WK0545,Rohit Nair,independent_service_provider,ta,Chennai,Tamil Nadu,1567.56,1033.88,6.1,09:00-20:00,UPI|WALLET,780,ICICI,SYNTHETIC
+WK0546,Kavitha Verma,cab_auto_driver,hi,Hyderabad,Telangana,1390.13,539.75,5.0,06:00-22:00,UPI|BANK_TRANSFER,1394,IndusInd,SYNTHETIC
+WK0547,Deepak Singh,food_delivery_partner,en,Pune,Maharashtra,1272.96,784.16,8.6,08:00-22:00,UPI|WALLET,1268,SBI,SYNTHETIC
+WK0548,Deepa Das,food_delivery_partner,hi,Mumbai,Maharashtra,1425.09,483.08,11.4,08:00-22:00,UPI|WALLET|IMPS,678,SBI,SYNTHETIC
+WK0549,Rohit Nair,food_delivery_partner,kn,Bengaluru,Karnataka,1682.75,442.0,11.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1358,ICICI,SYNTHETIC
+WK0550,Shankar Verma,cab_auto_driver,en,Delhi,Delhi,1208.77,615.3,4.8,06:00-22:00,UPI,743,ICICI,SYNTHETIC
+WK0551,Vijay Rao,food_delivery_partner,ta,Chennai,Tamil Nadu,1527.58,506.48,9.7,08:00-22:00,UPI,1236,Axis,SYNTHETIC
+WK0552,Harish Kumar,food_delivery_partner,hi,Mumbai,Maharashtra,1690.83,595.82,9.2,08:00-22:00,UPI|WALLET,702,HDFC,SYNTHETIC
+WK0553,Priya Naidu,food_delivery_partner,hi,Mumbai,Maharashtra,1272.56,538.94,8.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1458,HDFC,SYNTHETIC
+WK0554,Prakash Kulkarni,food_delivery_partner,hi,Mumbai,Maharashtra,1507.51,351.95,10.6,08:00-22:00,UPI|WALLET|IMPS,766,IndusInd,SYNTHETIC
+WK0555,Balaji Shaik,food_delivery_partner,hi,Mumbai,Maharashtra,1157.46,385.27,9.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER,840,Axis,SYNTHETIC
+WK0556,Arjun Murthy,cab_auto_driver,ta,Chennai,Tamil Nadu,1323.23,845.06,10.1,06:00-22:00,UPI,599,ICICI,SYNTHETIC
+WK0557,Rajesh Patel,food_delivery_partner,te,Hyderabad,Telangana,1332.7,505.05,9.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,490,SBI,SYNTHETIC
+WK0558,Arjun Iyer,food_delivery_partner,en,Chennai,Tamil Nadu,1208.86,820.84,6.1,08:00-22:00,UPI,567,Axis,SYNTHETIC
+WK0559,Rajesh Khan,food_delivery_partner,kn,Bengaluru,Karnataka,1014.26,876.1,7.0,08:00-22:00,UPI|BANK_TRANSFER,976,HDFC,SYNTHETIC
+WK0560,Arjun Shaik,freelance_platform_worker,te,Hyderabad,Telangana,2358.73,1142.37,5.4,10:00-21:00,UPI|WALLET,1238,Axis,SYNTHETIC
+WK0561,Meena Nair,freelance_platform_worker,hi,Hyderabad,Telangana,2508.87,966.92,4.6,10:00-21:00,UPI|WALLET,943,IndusInd,SYNTHETIC
+WK0562,Santosh Reddy,independent_service_provider,te,Vijayawada,Andhra Pradesh,834.06,593.93,10.7,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1066,Yes Bank,SYNTHETIC
+WK0563,Nikhil Singh,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1626.86,624.7,6.0,08:00-22:00,UPI|WALLET,947,PNB,SYNTHETIC
+WK0564,Arjun Yadav,independent_service_provider,te,Vijayawada,Andhra Pradesh,930.86,934.27,10.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,729,HDFC,SYNTHETIC
+WK0565,Ramesh Nair,cab_auto_driver,te,Hyderabad,Telangana,1979.6,715.32,10.1,06:00-22:00,UPI,1100,SBI,SYNTHETIC
+WK0566,Kavitha Pillai,food_delivery_partner,en,Bengaluru,Karnataka,1556.63,442.09,7.3,08:00-22:00,UPI,1240,Kotak,SYNTHETIC
+WK0567,Manoj Khan,cab_auto_driver,te,Hyderabad,Telangana,2031.9,572.56,11.0,06:00-22:00,UPI|IMPS,1333,HDFC,SYNTHETIC
+WK0568,Suresh Shaik,freelance_platform_worker,te,Hyderabad,Telangana,1993.55,947.27,10.9,10:00-21:00,UPI|WALLET,1451,HDFC,SYNTHETIC
+WK0569,Arjun Nair,cab_auto_driver,en,Pune,Maharashtra,1832.55,412.74,8.0,06:00-22:00,UPI,978,ICICI,SYNTHETIC
+WK0570,Priya Shetty,food_delivery_partner,en,Pune,Maharashtra,948.81,821.51,10.0,08:00-22:00,UPI|IMPS,242,HDFC,SYNTHETIC
+WK0571,Srinivas Patel,independent_service_provider,te,Hyderabad,Telangana,1031.21,717.0,6.2,09:00-20:00,UPI|WALLET|IMPS,1102,PNB,SYNTHETIC
+WK0572,Harish Nair,cab_auto_driver,hi,Bengaluru,Karnataka,1956.76,945.6,10.7,06:00-22:00,UPI|BANK_TRANSFER,1377,PNB,SYNTHETIC
+WK0573,Naveen Iyer,freelance_platform_worker,kn,Bengaluru,Karnataka,2365.14,572.97,11.4,10:00-21:00,UPI|WALLET|BANK_TRANSFER,611,HDFC,SYNTHETIC
+WK0574,Sunita Nair,cab_auto_driver,en,Kolkata,West Bengal,1722.68,613.55,5.1,06:00-22:00,UPI|BANK_TRANSFER,447,Yes Bank,SYNTHETIC
+WK0575,Sunita Singh,food_delivery_partner,en,Vijayawada,Andhra Pradesh,917.98,648.88,11.3,08:00-22:00,UPI|WALLET,1101,SBI,SYNTHETIC
+WK0576,Rohit Shaik,food_delivery_partner,hi,Delhi,Delhi,1235.04,353.08,8.6,08:00-22:00,UPI,1004,SBI,SYNTHETIC
+WK0577,Selvam Sharma,food_delivery_partner,te,Hyderabad,Telangana,1192.79,716.84,7.5,08:00-22:00,UPI|WALLET|IMPS,153,SBI,SYNTHETIC
+WK0578,Vijay Rao,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1401.36,426.55,7.2,08:00-22:00,UPI|BANK_TRANSFER,946,Axis,SYNTHETIC
+WK0579,Varun Das,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,2393.42,1349.96,5.6,10:00-21:00,UPI|BANK_TRANSFER,606,Kotak,SYNTHETIC
+WK0580,Salman Shaik,independent_service_provider,hi,Kolkata,West Bengal,1466.4,577.99,4.9,09:00-20:00,UPI|WALLET,495,IndusInd,SYNTHETIC
+WK0581,Rekha Yadav,food_delivery_partner,hi,Kolkata,West Bengal,972.57,873.01,6.9,08:00-22:00,UPI|BANK_TRANSFER,307,Yes Bank,SYNTHETIC
+WK0582,Selvam Patel,independent_service_provider,ta,Chennai,Tamil Nadu,1144.11,985.61,6.7,09:00-20:00,UPI,873,ICICI,SYNTHETIC
+WK0583,Ravi Khan,food_delivery_partner,en,Vijayawada,Andhra Pradesh,959.81,839.75,11.1,08:00-22:00,UPI,376,SBI,SYNTHETIC
+WK0584,Salman Murthy,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1724.07,728.14,7.8,06:00-22:00,UPI,984,PNB,SYNTHETIC
+WK0585,Deepak Gowda,independent_service_provider,hi,Delhi,Delhi,1465.36,487.74,11.2,09:00-20:00,UPI|WALLET,56,PNB,SYNTHETIC
+WK0586,Varun Kumar,independent_service_provider,hi,Delhi,Delhi,1189.76,1025.77,5.8,09:00-20:00,UPI|WALLET|BANK_TRANSFER,786,ICICI,SYNTHETIC
+WK0587,Ravi Khan,food_delivery_partner,hi,Delhi,Delhi,1400.98,693.24,9.0,08:00-22:00,UPI,534,SBI,SYNTHETIC
+WK0588,Arjun Naidu,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1597.64,448.43,8.5,08:00-22:00,UPI|IMPS,995,HDFC,SYNTHETIC
+WK0589,Mahesh Sharma,cab_auto_driver,kn,Bengaluru,Karnataka,2043.17,827.28,8.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1256,SBI,SYNTHETIC
+WK0590,Shankar Patel,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1891.93,590.38,9.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER,414,ICICI,SYNTHETIC
+WK0591,Arjun Patel,independent_service_provider,te,Hyderabad,Telangana,1069.94,840.61,7.7,09:00-20:00,UPI|BANK_TRANSFER,403,HDFC,SYNTHETIC
+WK0592,Shankar Das,freelance_platform_worker,te,Hyderabad,Telangana,1492.66,773.74,10.3,10:00-21:00,UPI|WALLET|BANK_TRANSFER,1250,SBI,SYNTHETIC
+WK0593,Manoj Rao,independent_service_provider,en,Chennai,Tamil Nadu,1704.82,824.32,5.8,09:00-20:00,UPI|IMPS,660,Yes Bank,SYNTHETIC
+WK0594,Amit Patel,independent_service_provider,kn,Bengaluru,Karnataka,1088.07,1037.82,10.0,09:00-20:00,UPI|WALLET,696,IndusInd,SYNTHETIC
+WK0595,Swathi Sharma,independent_service_provider,te,Hyderabad,Telangana,994.44,421.4,6.1,09:00-20:00,UPI|WALLET,1046,Axis,SYNTHETIC
+WK0596,Murugan Iyer,cab_auto_driver,ta,Chennai,Tamil Nadu,2142.21,384.27,5.2,06:00-22:00,UPI|BANK_TRANSFER,714,HDFC,SYNTHETIC
+WK0597,Meena Murthy,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1222.83,600.23,10.6,06:00-22:00,UPI|BANK_TRANSFER,997,Yes Bank,SYNTHETIC
+WK0598,Ganesh Nair,food_delivery_partner,en,Kolkata,West Bengal,1506.48,450.6,5.3,08:00-22:00,UPI|BANK_TRANSFER,347,Kotak,SYNTHETIC
+WK0599,Geetha Kumar,independent_service_provider,hi,Kolkata,West Bengal,1211.04,992.05,9.8,09:00-20:00,UPI|BANK_TRANSFER|IMPS,1071,Axis,SYNTHETIC
+WK0600,Rekha Khan,cab_auto_driver,hi,Hyderabad,Telangana,1681.78,721.52,5.9,06:00-22:00,UPI|IMPS,859,HDFC,SYNTHETIC
+WK0601,Swathi Khan,food_delivery_partner,ta,Chennai,Tamil Nadu,1410.95,382.99,9.7,08:00-22:00,UPI|BANK_TRANSFER,80,SBI,SYNTHETIC
+WK0602,Venkat Kulkarni,freelance_platform_worker,te,Hyderabad,Telangana,2398.21,1253.81,7.2,10:00-21:00,UPI|WALLET|BANK_TRANSFER|IMPS,638,PNB,SYNTHETIC
+WK0603,Rekha Shaik,freelance_platform_worker,te,Hyderabad,Telangana,1323.54,1177.81,8.9,10:00-21:00,UPI|WALLET|BANK_TRANSFER,193,SBI,SYNTHETIC
+WK0604,Deepak Reddy,food_delivery_partner,en,Bengaluru,Karnataka,1519.05,880.33,5.2,08:00-22:00,UPI,889,HDFC,SYNTHETIC
+WK0605,Nikhil Verma,independent_service_provider,en,Hyderabad,Telangana,1703.25,553.02,8.5,09:00-20:00,UPI|WALLET,337,Axis,SYNTHETIC
+WK0606,Geetha Shetty,independent_service_provider,te,Hyderabad,Telangana,809.32,908.51,9.9,09:00-20:00,UPI|WALLET,1290,SBI,SYNTHETIC
+WK0607,Anitha Patel,food_delivery_partner,ta,Chennai,Tamil Nadu,1206.51,419.18,7.4,08:00-22:00,UPI|BANK_TRANSFER,134,Axis,SYNTHETIC
+WK0608,Ganesh Singh,food_delivery_partner,hi,Bengaluru,Karnataka,1383.62,686.52,4.6,08:00-22:00,UPI|WALLET|IMPS,415,ICICI,SYNTHETIC
+WK0609,Ravi Pillai,food_delivery_partner,kn,Bengaluru,Karnataka,1096.62,806.65,10.5,08:00-22:00,UPI|WALLET,982,SBI,SYNTHETIC
+WK0610,Ravi Pillai,cab_auto_driver,te,Hyderabad,Telangana,2179.44,731.67,8.5,06:00-22:00,UPI|BANK_TRANSFER,269,ICICI,SYNTHETIC
+WK0611,Meena Reddy,food_delivery_partner,en,Kolkata,West Bengal,1518.5,670.85,9.4,08:00-22:00,UPI|WALLET|IMPS,1238,HDFC,SYNTHETIC
+WK0612,Meena Shaik,cab_auto_driver,hi,Mumbai,Maharashtra,1208.07,685.17,9.7,06:00-22:00,UPI|IMPS,365,SBI,SYNTHETIC
+WK0613,Anitha Naidu,food_delivery_partner,en,Chennai,Tamil Nadu,1146.16,842.0,7.8,08:00-22:00,UPI|WALLET,795,SBI,SYNTHETIC
+WK0614,Manoj Singh,food_delivery_partner,hi,Pune,Maharashtra,1344.04,586.71,6.0,08:00-22:00,UPI|WALLET|IMPS,1350,IndusInd,SYNTHETIC
+WK0615,Mahesh Kulkarni,independent_service_provider,te,Vijayawada,Andhra Pradesh,1343.59,589.69,11.3,09:00-20:00,UPI|WALLET|IMPS,495,Yes Bank,SYNTHETIC
+WK0616,Farhan Kumar,independent_service_provider,te,Hyderabad,Telangana,1472.84,630.81,5.2,09:00-20:00,UPI|WALLET|IMPS,581,SBI,SYNTHETIC
+WK0617,Srinivas Shetty,cab_auto_driver,te,Vijayawada,Andhra Pradesh,2073.71,850.87,5.4,06:00-22:00,UPI|BANK_TRANSFER,1432,SBI,SYNTHETIC
+WK0618,Suresh Joshi,independent_service_provider,en,Chennai,Tamil Nadu,860.94,749.37,9.8,09:00-20:00,UPI|WALLET,1426,SBI,SYNTHETIC
+WK0619,Priya Naidu,food_delivery_partner,en,Bengaluru,Karnataka,1000.84,534.37,6.1,08:00-22:00,UPI|IMPS,1218,PNB,SYNTHETIC
+WK0620,Rohit Joshi,food_delivery_partner,te,Hyderabad,Telangana,1398.44,552.51,6.4,08:00-22:00,UPI|WALLET,633,ICICI,SYNTHETIC
+WK0621,Selvam Reddy,cab_auto_driver,te,Hyderabad,Telangana,1832.61,545.71,10.4,06:00-22:00,UPI|IMPS,436,HDFC,SYNTHETIC
+WK0622,Deepak Gowda,cab_auto_driver,hi,Pune,Maharashtra,1918.08,678.77,8.0,06:00-22:00,UPI|WALLET,1374,PNB,SYNTHETIC
+WK0623,Santosh Shaik,food_delivery_partner,te,Hyderabad,Telangana,1593.55,606.7,7.4,08:00-22:00,UPI|BANK_TRANSFER,804,HDFC,SYNTHETIC
+WK0624,Murugan Singh,cab_auto_driver,hi,Hyderabad,Telangana,2078.0,500.03,7.3,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,785,SBI,SYNTHETIC
+WK0625,Srinivas Verma,freelance_platform_worker,hi,Pune,Maharashtra,2490.98,505.87,8.0,10:00-21:00,UPI|WALLET,500,PNB,SYNTHETIC
+WK0626,Naveen Kulkarni,independent_service_provider,te,Vijayawada,Andhra Pradesh,1089.51,970.86,10.4,09:00-20:00,UPI|WALLET,742,SBI,SYNTHETIC
+WK0627,Rekha Sharma,freelance_platform_worker,te,Hyderabad,Telangana,1837.19,818.87,6.3,10:00-21:00,UPI|WALLET,386,PNB,SYNTHETIC
+WK0628,Selvam Gowda,cab_auto_driver,hi,Hyderabad,Telangana,1774.06,675.76,8.4,06:00-22:00,UPI|BANK_TRANSFER,1065,HDFC,SYNTHETIC
+WK0629,Rohit Nair,food_delivery_partner,kn,Bengaluru,Karnataka,1589.26,710.12,5.3,08:00-22:00,UPI,661,PNB,SYNTHETIC
+WK0630,Balaji Nair,food_delivery_partner,hi,Delhi,Delhi,1340.8,875.27,10.7,08:00-22:00,UPI,658,Axis,SYNTHETIC
+WK0631,Swathi Kulkarni,food_delivery_partner,en,Pune,Maharashtra,1525.02,643.93,5.6,08:00-22:00,UPI|BANK_TRANSFER,372,PNB,SYNTHETIC
+WK0632,Mahesh Singh,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1638.32,576.75,6.5,08:00-22:00,UPI,400,HDFC,SYNTHETIC
+WK0633,Suresh Shetty,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1568.67,644.09,5.6,08:00-22:00,UPI|BANK_TRANSFER,1254,ICICI,SYNTHETIC
+WK0634,Nikhil Murthy,food_delivery_partner,en,Hyderabad,Telangana,1581.14,351.95,8.3,08:00-22:00,UPI|WALLET,447,SBI,SYNTHETIC
+WK0635,Anitha Sharma,food_delivery_partner,hi,Pune,Maharashtra,1537.03,448.99,4.6,08:00-22:00,UPI|WALLET,950,Axis,SYNTHETIC
+WK0636,Imran Kumar,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1133.48,595.67,6.2,08:00-22:00,UPI|BANK_TRANSFER,75,IndusInd,SYNTHETIC
+WK0637,Swathi Das,independent_service_provider,en,Hyderabad,Telangana,1387.29,547.48,7.9,09:00-20:00,UPI|WALLET|BANK_TRANSFER,142,ICICI,SYNTHETIC
+WK0638,Vijay Pillai,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1988.98,888.68,10.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1413,Yes Bank,SYNTHETIC
+WK0639,Kavitha Nair,independent_service_provider,kn,Bengaluru,Karnataka,990.74,862.96,8.7,09:00-20:00,UPI|WALLET|BANK_TRANSFER,212,ICICI,SYNTHETIC
+WK0640,Kavitha Patel,cab_auto_driver,te,Hyderabad,Telangana,1262.48,803.45,9.1,06:00-22:00,UPI,330,SBI,SYNTHETIC
+WK0641,Harish Yadav,food_delivery_partner,hi,Delhi,Delhi,1104.21,602.32,5.8,08:00-22:00,UPI,786,Kotak,SYNTHETIC
+WK0642,Ashok Das,food_delivery_partner,hi,Delhi,Delhi,995.52,672.76,7.1,08:00-22:00,UPI|WALLET,1267,SBI,SYNTHETIC
+WK0643,Rohit Nair,freelance_platform_worker,te,Hyderabad,Telangana,1935.35,999.07,7.1,10:00-21:00,UPI|WALLET,1200,HDFC,SYNTHETIC
+WK0644,Anitha Joshi,independent_service_provider,hi,Hyderabad,Telangana,1574.44,795.01,5.7,09:00-20:00,UPI|WALLET,528,Yes Bank,SYNTHETIC
+WK0645,Shankar Joshi,cab_auto_driver,hi,Pune,Maharashtra,1802.69,587.16,10.5,06:00-22:00,UPI|BANK_TRANSFER|IMPS,1124,ICICI,SYNTHETIC
+WK0646,Rohit Kumar,independent_service_provider,en,Bengaluru,Karnataka,1654.76,584.92,11.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1282,ICICI,SYNTHETIC
+WK0647,Harish Verma,food_delivery_partner,hi,Pune,Maharashtra,960.17,728.14,9.8,08:00-22:00,UPI,305,SBI,SYNTHETIC
+WK0648,Karthik Shetty,cab_auto_driver,kn,Bengaluru,Karnataka,2059.28,574.47,9.2,06:00-22:00,UPI|BANK_TRANSFER,928,Axis,SYNTHETIC
+WK0649,Manoj Singh,food_delivery_partner,en,Bengaluru,Karnataka,1243.61,831.33,5.1,08:00-22:00,UPI|WALLET,890,Axis,SYNTHETIC
+WK0650,Balaji Gowda,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,2225.29,1283.37,5.2,10:00-21:00,UPI|WALLET|BANK_TRANSFER,1033,PNB,SYNTHETIC
+WK0651,Rajesh Shetty,cab_auto_driver,kn,Bengaluru,Karnataka,1560.97,946.86,6.2,06:00-22:00,UPI|BANK_TRANSFER,908,Axis,SYNTHETIC
+WK0652,Arjun Kulkarni,food_delivery_partner,kn,Bengaluru,Karnataka,1103.44,680.15,5.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,493,HDFC,SYNTHETIC
+WK0653,Venkat Singh,cab_auto_driver,kn,Bengaluru,Karnataka,1283.69,800.41,4.8,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1163,SBI,SYNTHETIC
+WK0654,Geetha Shetty,food_delivery_partner,te,Hyderabad,Telangana,1375.09,734.53,4.9,08:00-22:00,UPI|BANK_TRANSFER,1287,PNB,SYNTHETIC
+WK0655,Ashok Rao,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1625.84,647.59,7.1,08:00-22:00,UPI|WALLET|IMPS,243,Axis,SYNTHETIC
+WK0656,Karthik Iyer,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1326.17,860.51,9.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,647,SBI,SYNTHETIC
+WK0657,Meena Kumar,freelance_platform_worker,hi,Mumbai,Maharashtra,2592.52,745.79,11.1,10:00-21:00,UPI,706,PNB,SYNTHETIC
+WK0658,Ashok Khan,food_delivery_partner,en,Hyderabad,Telangana,1471.36,847.86,10.2,08:00-22:00,UPI|WALLET,359,PNB,SYNTHETIC
+WK0659,Ganesh Gowda,cab_auto_driver,ta,Chennai,Tamil Nadu,1199.4,508.21,9.4,06:00-22:00,UPI|WALLET,188,Yes Bank,SYNTHETIC
+WK0660,Selvam Naidu,freelance_platform_worker,ta,Chennai,Tamil Nadu,1238.94,1100.75,6.1,10:00-21:00,UPI|WALLET,539,Axis,SYNTHETIC
+WK0661,Srinivas Murthy,food_delivery_partner,en,Bengaluru,Karnataka,1662.55,558.29,5.9,08:00-22:00,UPI|WALLET|IMPS,91,PNB,SYNTHETIC
+WK0662,Arjun Reddy,cab_auto_driver,en,Kolkata,West Bengal,2127.0,851.7,7.8,06:00-22:00,UPI|WALLET|BANK_TRANSFER,945,ICICI,SYNTHETIC
+WK0663,Kiran Gowda,food_delivery_partner,en,Mumbai,Maharashtra,1169.8,451.11,6.8,08:00-22:00,UPI,128,PNB,SYNTHETIC
+WK0664,Santosh Kulkarni,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1258.94,518.92,7.6,08:00-22:00,UPI|BANK_TRANSFER,1162,Kotak,SYNTHETIC
+WK0665,Naveen Yadav,independent_service_provider,te,Hyderabad,Telangana,889.46,483.1,5.3,09:00-20:00,UPI,857,ICICI,SYNTHETIC
+WK0666,Mahesh Das,cab_auto_driver,hi,Bengaluru,Karnataka,1491.3,428.71,9.4,06:00-22:00,UPI|WALLET,1094,HDFC,SYNTHETIC
+WK0667,Naveen Iyer,cab_auto_driver,en,Chennai,Tamil Nadu,1687.5,801.58,5.0,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,184,PNB,SYNTHETIC
+WK0668,Nikhil Shaik,independent_service_provider,en,Pune,Maharashtra,1119.61,452.95,7.1,09:00-20:00,UPI,486,SBI,SYNTHETIC
+WK0669,Kiran Reddy,food_delivery_partner,hi,Mumbai,Maharashtra,1432.47,566.73,9.6,08:00-22:00,UPI|BANK_TRANSFER,740,IndusInd,SYNTHETIC
+WK0670,Karthik Gowda,food_delivery_partner,te,Hyderabad,Telangana,1275.5,853.69,10.9,08:00-22:00,UPI|WALLET,1027,Kotak,SYNTHETIC
+WK0671,Ravi Shetty,independent_service_provider,en,Mumbai,Maharashtra,997.4,457.92,8.1,09:00-20:00,UPI|BANK_TRANSFER,416,SBI,SYNTHETIC
+WK0672,Murugan Pillai,food_delivery_partner,kn,Bengaluru,Karnataka,1432.9,567.42,8.2,08:00-22:00,UPI|WALLET,332,Axis,SYNTHETIC
+WK0673,Karthik Sharma,cab_auto_driver,te,Hyderabad,Telangana,1386.77,525.08,7.1,06:00-22:00,UPI,1080,IndusInd,SYNTHETIC
+WK0674,Prakash Murthy,independent_service_provider,hi,Mumbai,Maharashtra,1305.5,542.21,7.2,09:00-20:00,UPI,1233,Axis,SYNTHETIC
+WK0675,Prakash Kulkarni,food_delivery_partner,en,Mumbai,Maharashtra,1340.7,694.42,4.9,08:00-22:00,UPI|BANK_TRANSFER,1089,SBI,SYNTHETIC
+WK0676,Venkat Das,independent_service_provider,hi,Bengaluru,Karnataka,1661.74,510.6,7.1,09:00-20:00,UPI|WALLET,1153,PNB,SYNTHETIC
+WK0677,Harish Patel,freelance_platform_worker,en,Chennai,Tamil Nadu,1723.42,1227.72,4.6,10:00-21:00,UPI|WALLET,452,Yes Bank,SYNTHETIC
+WK0678,Mahesh Joshi,cab_auto_driver,en,Kolkata,West Bengal,2062.34,816.07,10.6,06:00-22:00,UPI|BANK_TRANSFER|IMPS,449,IndusInd,SYNTHETIC
+WK0679,Shankar Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1248.79,430.03,5.8,08:00-22:00,UPI|WALLET|IMPS,1212,SBI,SYNTHETIC
+WK0680,Ravi Khan,food_delivery_partner,hi,Pune,Maharashtra,1211.27,579.14,8.0,08:00-22:00,UPI,229,IndusInd,SYNTHETIC
+WK0681,Sunita Sharma,food_delivery_partner,hi,Mumbai,Maharashtra,1024.81,670.81,8.8,08:00-22:00,UPI|WALLET,1420,SBI,SYNTHETIC
+WK0682,Naveen Gowda,independent_service_provider,kn,Bengaluru,Karnataka,1218.72,607.7,6.3,09:00-20:00,UPI|BANK_TRANSFER,513,SBI,SYNTHETIC
+WK0683,Kavitha Nair,freelance_platform_worker,en,Vijayawada,Andhra Pradesh,2149.14,1393.0,10.2,10:00-21:00,UPI|WALLET|IMPS,638,Yes Bank,SYNTHETIC
+WK0684,Anitha Yadav,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,1764.74,1039.13,6.5,10:00-21:00,UPI|IMPS,1277,Yes Bank,SYNTHETIC
+WK0685,Kiran Sharma,freelance_platform_worker,hi,Pune,Maharashtra,2593.98,911.04,4.9,10:00-21:00,UPI|BANK_TRANSFER,1091,HDFC,SYNTHETIC
+WK0686,Venkat Murthy,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1650.34,703.02,6.9,06:00-22:00,UPI|BANK_TRANSFER|IMPS,1433,PNB,SYNTHETIC
+WK0687,Salman Rao,food_delivery_partner,hi,Pune,Maharashtra,1670.06,732.82,8.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,679,Axis,SYNTHETIC
+WK0688,Kiran Kulkarni,cab_auto_driver,en,Hyderabad,Telangana,1990.99,665.31,4.6,06:00-22:00,UPI,964,Yes Bank,SYNTHETIC
+WK0689,Anitha Naidu,food_delivery_partner,te,Hyderabad,Telangana,1698.37,669.6,7.2,08:00-22:00,UPI,837,IndusInd,SYNTHETIC
+WK0690,Ramesh Gowda,independent_service_provider,te,Vijayawada,Andhra Pradesh,1310.57,629.97,8.7,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,114,ICICI,SYNTHETIC
+WK0691,Santosh Khan,food_delivery_partner,en,Delhi,Delhi,1324.5,496.08,6.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,634,Axis,SYNTHETIC
+WK0692,Vijay Rao,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1117.05,446.76,10.3,06:00-22:00,UPI|WALLET|IMPS,644,IndusInd,SYNTHETIC
+WK0693,Karthik Khan,cab_auto_driver,ta,Chennai,Tamil Nadu,1312.89,616.95,9.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1455,PNB,SYNTHETIC
+WK0694,Kavitha Singh,food_delivery_partner,hi,Pune,Maharashtra,1165.57,745.68,5.6,08:00-22:00,UPI|WALLET,127,Kotak,SYNTHETIC
+WK0695,Geetha Gowda,cab_auto_driver,en,Hyderabad,Telangana,1491.76,523.81,11.2,06:00-22:00,UPI|BANK_TRANSFER,686,SBI,SYNTHETIC
+WK0696,Ravi Yadav,food_delivery_partner,te,Hyderabad,Telangana,962.27,889.5,10.0,08:00-22:00,UPI|BANK_TRANSFER,577,IndusInd,SYNTHETIC
+WK0697,Venkat Naidu,food_delivery_partner,te,Hyderabad,Telangana,1059.26,895.39,5.0,08:00-22:00,UPI|WALLET,386,IndusInd,SYNTHETIC
+WK0698,Imran Kumar,food_delivery_partner,en,Delhi,Delhi,1669.7,730.55,10.6,08:00-22:00,UPI|WALLET,148,Yes Bank,SYNTHETIC
+WK0699,Mahesh Shetty,cab_auto_driver,hi,Kolkata,West Bengal,1386.7,482.52,10.7,06:00-22:00,UPI|WALLET,1454,SBI,SYNTHETIC
+WK0700,Rekha Singh,food_delivery_partner,en,Mumbai,Maharashtra,901.66,835.32,9.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,331,IndusInd,SYNTHETIC
+WK0701,Murugan Pillai,food_delivery_partner,ta,Chennai,Tamil Nadu,1695.96,362.23,11.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,874,IndusInd,SYNTHETIC
+WK0702,Balaji Yadav,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1493.4,583.33,8.6,06:00-22:00,UPI|WALLET,682,ICICI,SYNTHETIC
+WK0703,Prakash Kumar,cab_auto_driver,kn,Bengaluru,Karnataka,1910.33,718.21,9.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,56,Yes Bank,SYNTHETIC
+WK0704,Selvam Rao,independent_service_provider,kn,Bengaluru,Karnataka,1676.83,559.39,8.1,09:00-20:00,UPI|IMPS,112,PNB,SYNTHETIC
+WK0705,Deepak Reddy,cab_auto_driver,te,Hyderabad,Telangana,1196.11,381.72,6.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1279,HDFC,SYNTHETIC
+WK0706,Sunita Murthy,independent_service_provider,en,Chennai,Tamil Nadu,1209.28,1062.67,6.2,09:00-20:00,UPI,838,PNB,SYNTHETIC
+WK0707,Farhan Nair,cab_auto_driver,hi,Delhi,Delhi,1859.09,821.53,8.3,06:00-22:00,UPI|WALLET,863,HDFC,SYNTHETIC
+WK0708,Karthik Nair,food_delivery_partner,ta,Chennai,Tamil Nadu,1133.94,549.62,9.1,08:00-22:00,UPI|BANK_TRANSFER,661,ICICI,SYNTHETIC
+WK0709,Santosh Yadav,freelance_platform_worker,en,Hyderabad,Telangana,2282.87,755.94,6.4,10:00-21:00,UPI|WALLET,1187,IndusInd,SYNTHETIC
+WK0710,Balaji Sharma,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1422.75,684.16,6.5,08:00-22:00,UPI|WALLET,1052,SBI,SYNTHETIC
+WK0711,Sunita Nair,cab_auto_driver,hi,Pune,Maharashtra,1587.41,904.5,6.6,06:00-22:00,UPI|BANK_TRANSFER|IMPS,910,HDFC,SYNTHETIC
+WK0712,Geetha Gowda,food_delivery_partner,te,Hyderabad,Telangana,1637.66,598.43,8.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1073,IndusInd,SYNTHETIC
+WK0713,Harish Gowda,cab_auto_driver,te,Hyderabad,Telangana,1152.56,819.64,7.3,06:00-22:00,UPI|WALLET|BANK_TRANSFER,252,SBI,SYNTHETIC
+WK0714,Selvam Shetty,freelance_platform_worker,kn,Bengaluru,Karnataka,2523.82,900.77,9.7,10:00-21:00,UPI|WALLET|BANK_TRANSFER|IMPS,320,Axis,SYNTHETIC
+WK0715,Mahesh Gowda,food_delivery_partner,en,Mumbai,Maharashtra,1150.24,845.8,6.4,08:00-22:00,UPI|BANK_TRANSFER,517,SBI,SYNTHETIC
+WK0716,Balaji Nair,independent_service_provider,en,Vijayawada,Andhra Pradesh,1495.12,990.28,5.2,09:00-20:00,UPI|WALLET|IMPS,829,SBI,SYNTHETIC
+WK0717,Sunita Sharma,food_delivery_partner,kn,Bengaluru,Karnataka,1024.5,494.69,8.3,08:00-22:00,UPI|BANK_TRANSFER,998,ICICI,SYNTHETIC
+WK0718,Rekha Kumar,food_delivery_partner,en,Vijayawada,Andhra Pradesh,944.66,866.87,9.1,08:00-22:00,UPI|WALLET,279,HDFC,SYNTHETIC
+WK0719,Varun Rao,independent_service_provider,te,Hyderabad,Telangana,989.06,772.57,9.9,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1141,SBI,SYNTHETIC
+WK0720,Sunita Das,cab_auto_driver,hi,Mumbai,Maharashtra,1921.87,512.96,5.3,06:00-22:00,UPI|WALLET,976,SBI,SYNTHETIC
+WK0721,Kiran Naidu,freelance_platform_worker,kn,Bengaluru,Karnataka,2581.57,514.07,7.7,10:00-21:00,UPI|BANK_TRANSFER,1048,SBI,SYNTHETIC
+WK0722,Ravi Joshi,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,2257.02,538.14,4.8,10:00-21:00,UPI|WALLET|BANK_TRANSFER|IMPS,930,SBI,SYNTHETIC
+WK0723,Imran Kumar,freelance_platform_worker,te,Hyderabad,Telangana,1670.15,592.19,8.4,10:00-21:00,UPI|BANK_TRANSFER|IMPS,201,PNB,SYNTHETIC
+WK0724,Nikhil Naidu,cab_auto_driver,en,Hyderabad,Telangana,1306.97,505.96,4.6,06:00-22:00,UPI|BANK_TRANSFER,349,ICICI,SYNTHETIC
+WK0725,Mahesh Pillai,food_delivery_partner,te,Hyderabad,Telangana,1205.08,742.66,6.2,08:00-22:00,UPI,556,IndusInd,SYNTHETIC
+WK0726,Imran Kulkarni,independent_service_provider,hi,Mumbai,Maharashtra,1200.06,441.15,5.5,09:00-20:00,UPI|WALLET,1213,PNB,SYNTHETIC
+WK0727,Santosh Sharma,cab_auto_driver,te,Hyderabad,Telangana,1116.55,886.77,7.3,06:00-22:00,UPI|WALLET|IMPS,313,SBI,SYNTHETIC
+WK0728,Suresh Kumar,food_delivery_partner,ta,Chennai,Tamil Nadu,1679.59,749.15,7.9,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1308,ICICI,SYNTHETIC
+WK0729,Kiran Verma,cab_auto_driver,ta,Chennai,Tamil Nadu,1303.27,412.45,11.0,06:00-22:00,UPI|BANK_TRANSFER,1418,SBI,SYNTHETIC
+WK0730,Prakash Verma,independent_service_provider,hi,Mumbai,Maharashtra,1390.4,586.34,6.2,09:00-20:00,UPI|WALLET|IMPS,454,Yes Bank,SYNTHETIC
+WK0731,Prakash Shetty,food_delivery_partner,kn,Bengaluru,Karnataka,1599.23,383.34,4.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,835,HDFC,SYNTHETIC
+WK0732,Kiran Gowda,cab_auto_driver,hi,Mumbai,Maharashtra,1562.88,576.22,9.4,06:00-22:00,UPI|BANK_TRANSFER,771,ICICI,SYNTHETIC
+WK0733,Ravi Singh,food_delivery_partner,hi,Bengaluru,Karnataka,1699.8,414.39,8.0,08:00-22:00,UPI|BANK_TRANSFER,682,IndusInd,SYNTHETIC
+WK0734,Rohit Iyer,cab_auto_driver,kn,Bengaluru,Karnataka,1821.14,783.66,4.5,06:00-22:00,UPI|WALLET,832,HDFC,SYNTHETIC
+WK0735,Swathi Shetty,independent_service_provider,en,Chennai,Tamil Nadu,1078.5,969.09,7.0,09:00-20:00,UPI|WALLET|BANK_TRANSFER,716,PNB,SYNTHETIC
+WK0736,Manoj Sharma,independent_service_provider,ta,Chennai,Tamil Nadu,1131.29,727.48,5.0,09:00-20:00,UPI|BANK_TRANSFER,892,IndusInd,SYNTHETIC
+WK0737,Harish Iyer,food_delivery_partner,kn,Bengaluru,Karnataka,1426.58,352.28,5.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1011,Yes Bank,SYNTHETIC
+WK0738,Meena Patel,freelance_platform_worker,hi,Delhi,Delhi,2378.95,1215.77,6.2,10:00-21:00,UPI|BANK_TRANSFER,868,IndusInd,SYNTHETIC
+WK0739,Lakshmi Yadav,freelance_platform_worker,kn,Bengaluru,Karnataka,2512.03,948.15,8.4,10:00-21:00,UPI,769,PNB,SYNTHETIC
+WK0740,Murugan Shetty,independent_service_provider,te,Hyderabad,Telangana,991.55,660.33,7.8,09:00-20:00,UPI|WALLET,880,IndusInd,SYNTHETIC
+WK0741,Harish Reddy,cab_auto_driver,hi,Hyderabad,Telangana,1465.89,464.97,7.5,06:00-22:00,UPI|BANK_TRANSFER,258,Axis,SYNTHETIC
+WK0742,Rohit Rao,independent_service_provider,kn,Bengaluru,Karnataka,1175.85,771.26,10.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1087,HDFC,SYNTHETIC
+WK0743,Meena Singh,food_delivery_partner,hi,Mumbai,Maharashtra,1294.69,469.03,7.0,08:00-22:00,UPI|BANK_TRANSFER,976,HDFC,SYNTHETIC
+WK0744,Shankar Khan,food_delivery_partner,hi,Pune,Maharashtra,1175.89,822.09,6.0,08:00-22:00,UPI|BANK_TRANSFER,195,PNB,SYNTHETIC
+WK0745,Varun Iyer,independent_service_provider,kn,Bengaluru,Karnataka,872.5,829.53,7.7,09:00-20:00,UPI|WALLET|IMPS,754,HDFC,SYNTHETIC
+WK0746,Salman Gowda,cab_auto_driver,kn,Bengaluru,Karnataka,2056.52,777.82,8.1,06:00-22:00,UPI|BANK_TRANSFER,402,Axis,SYNTHETIC
+WK0747,Anitha Gowda,cab_auto_driver,hi,Delhi,Delhi,1962.88,527.38,9.5,06:00-22:00,UPI|WALLET,463,IndusInd,SYNTHETIC
+WK0748,Kavitha Iyer,food_delivery_partner,ta,Chennai,Tamil Nadu,996.68,893.9,11.3,08:00-22:00,UPI|WALLET,1383,Kotak,SYNTHETIC
+WK0749,Deepak Verma,cab_auto_driver,ta,Chennai,Tamil Nadu,1569.91,394.53,11.4,06:00-22:00,UPI|WALLET|IMPS,875,SBI,SYNTHETIC
+WK0750,Arjun Das,independent_service_provider,en,Mumbai,Maharashtra,1152.96,939.27,5.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1347,HDFC,SYNTHETIC
+WK0751,Kiran Pillai,freelance_platform_worker,te,Hyderabad,Telangana,1328.32,931.35,7.1,10:00-21:00,UPI|WALLET|BANK_TRANSFER,448,SBI,SYNTHETIC
+WK0752,Balaji Murthy,freelance_platform_worker,te,Hyderabad,Telangana,2434.15,1280.83,5.8,10:00-21:00,UPI|BANK_TRANSFER|IMPS,689,Kotak,SYNTHETIC
+WK0753,Sunita Murthy,freelance_platform_worker,te,Hyderabad,Telangana,2791.54,1204.18,11.2,10:00-21:00,UPI|WALLET,1149,Axis,SYNTHETIC
+WK0754,Mahesh Iyer,freelance_platform_worker,te,Hyderabad,Telangana,2133.9,541.63,7.2,10:00-21:00,UPI|WALLET|BANK_TRANSFER,153,Axis,SYNTHETIC
+WK0755,Rekha Gowda,cab_auto_driver,hi,Delhi,Delhi,2077.79,671.01,8.9,06:00-22:00,UPI|WALLET,415,IndusInd,SYNTHETIC
+WK0756,Manoj Verma,cab_auto_driver,en,Mumbai,Maharashtra,1778.15,538.12,6.3,06:00-22:00,UPI|WALLET,580,SBI,SYNTHETIC
+WK0757,Ashok Singh,independent_service_provider,hi,Delhi,Delhi,1448.14,996.54,5.0,09:00-20:00,UPI|WALLET,885,SBI,SYNTHETIC
+WK0758,Srinivas Yadav,independent_service_provider,en,Kolkata,West Bengal,966.7,530.79,5.5,09:00-20:00,UPI|WALLET,1182,ICICI,SYNTHETIC
+WK0759,Srinivas Gowda,food_delivery_partner,en,Kolkata,West Bengal,1047.69,669.18,8.1,08:00-22:00,UPI|IMPS,1184,Axis,SYNTHETIC
+WK0760,Imran Das,cab_auto_driver,hi,Kolkata,West Bengal,1635.41,920.36,7.0,06:00-22:00,UPI|BANK_TRANSFER,763,SBI,SYNTHETIC
+WK0761,Ramesh Gowda,cab_auto_driver,te,Hyderabad,Telangana,1449.38,561.45,11.0,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1289,ICICI,SYNTHETIC
+WK0762,Ravi Sharma,food_delivery_partner,kn,Bengaluru,Karnataka,1007.58,836.24,7.7,08:00-22:00,UPI,1298,ICICI,SYNTHETIC
+WK0763,Priya Yadav,food_delivery_partner,hi,Mumbai,Maharashtra,1478.54,534.3,10.6,08:00-22:00,UPI|WALLET,662,SBI,SYNTHETIC
+WK0764,Ravi Das,cab_auto_driver,en,Bengaluru,Karnataka,1607.67,418.8,10.0,06:00-22:00,UPI|WALLET,608,Kotak,SYNTHETIC
+WK0765,Rajesh Patel,cab_auto_driver,en,Hyderabad,Telangana,1643.62,534.69,7.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,344,SBI,SYNTHETIC
+WK0766,Farhan Joshi,food_delivery_partner,te,Hyderabad,Telangana,1697.88,856.47,7.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,696,HDFC,SYNTHETIC
+WK0767,Farhan Shetty,freelance_platform_worker,te,Hyderabad,Telangana,1566.91,1219.71,9.6,10:00-21:00,UPI|BANK_TRANSFER,214,PNB,SYNTHETIC
+WK0768,Lakshmi Kulkarni,freelance_platform_worker,en,Delhi,Delhi,2058.22,689.88,9.9,10:00-21:00,UPI|WALLET,1210,IndusInd,SYNTHETIC
+WK0769,Varun Nair,food_delivery_partner,kn,Bengaluru,Karnataka,1697.2,858.27,11.1,08:00-22:00,UPI|WALLET|IMPS,975,SBI,SYNTHETIC
+WK0770,Srinivas Rao,independent_service_provider,en,Mumbai,Maharashtra,1348.43,1039.07,6.7,09:00-20:00,UPI|BANK_TRANSFER,1249,ICICI,SYNTHETIC
+WK0771,Imran Singh,freelance_platform_worker,en,Kolkata,West Bengal,2602.45,553.54,6.9,10:00-21:00,UPI|WALLET,1224,SBI,SYNTHETIC
+WK0772,Ravi Shetty,cab_auto_driver,hi,Pune,Maharashtra,1716.51,578.92,8.6,06:00-22:00,UPI|WALLET|BANK_TRANSFER,500,Axis,SYNTHETIC
+WK0773,Salman Sharma,food_delivery_partner,en,Kolkata,West Bengal,910.62,886.53,7.5,08:00-22:00,UPI|BANK_TRANSFER,1092,IndusInd,SYNTHETIC
+WK0774,Ramesh Sharma,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,2662.24,1054.74,4.9,10:00-21:00,UPI|BANK_TRANSFER,567,Axis,SYNTHETIC
+WK0775,Prakash Khan,independent_service_provider,en,Hyderabad,Telangana,1422.74,1036.99,5.0,09:00-20:00,UPI,1026,Yes Bank,SYNTHETIC
+WK0776,Karthik Shetty,food_delivery_partner,hi,Delhi,Delhi,1062.06,582.18,7.1,08:00-22:00,UPI|WALLET,1217,SBI,SYNTHETIC
+WK0777,Imran Kumar,freelance_platform_worker,hi,Mumbai,Maharashtra,2607.1,510.98,5.0,10:00-21:00,UPI|WALLET,441,IndusInd,SYNTHETIC
+WK0778,Ashok Kumar,cab_auto_driver,hi,Bengaluru,Karnataka,1598.42,409.0,9.2,06:00-22:00,UPI|WALLET,1088,SBI,SYNTHETIC
+WK0779,Varun Singh,cab_auto_driver,ta,Chennai,Tamil Nadu,1987.72,600.09,5.2,06:00-22:00,UPI|WALLET,641,Kotak,SYNTHETIC
+WK0780,Balaji Verma,food_delivery_partner,en,Hyderabad,Telangana,1114.22,711.04,5.0,08:00-22:00,UPI,864,SBI,SYNTHETIC
+WK0781,Selvam Kulkarni,food_delivery_partner,kn,Bengaluru,Karnataka,1196.44,870.33,6.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1337,PNB,SYNTHETIC
+WK0782,Ramesh Naidu,food_delivery_partner,en,Chennai,Tamil Nadu,976.94,583.35,7.4,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1185,IndusInd,SYNTHETIC
+WK0783,Sunita Das,cab_auto_driver,te,Hyderabad,Telangana,2124.33,784.87,7.5,06:00-22:00,UPI|BANK_TRANSFER|IMPS,959,Yes Bank,SYNTHETIC
+WK0784,Ashok Verma,food_delivery_partner,kn,Bengaluru,Karnataka,1639.07,827.45,8.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,297,Kotak,SYNTHETIC
+WK0785,Kiran Pillai,cab_auto_driver,hi,Pune,Maharashtra,1229.58,536.4,9.2,06:00-22:00,UPI,749,Axis,SYNTHETIC
+WK0786,Priya Gowda,food_delivery_partner,kn,Bengaluru,Karnataka,1187.88,636.97,5.4,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1327,ICICI,SYNTHETIC
+WK0787,Arjun Nair,food_delivery_partner,te,Hyderabad,Telangana,1214.42,483.69,5.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,492,Kotak,SYNTHETIC
+WK0788,Deepak Sharma,independent_service_provider,en,Chennai,Tamil Nadu,893.33,520.01,6.3,09:00-20:00,UPI|WALLET,446,SBI,SYNTHETIC
+WK0789,Swathi Nair,cab_auto_driver,te,Vijayawada,Andhra Pradesh,2189.48,837.78,10.6,06:00-22:00,UPI|WALLET,1165,Axis,SYNTHETIC
+WK0790,Rajesh Yadav,food_delivery_partner,hi,Pune,Maharashtra,1712.49,392.07,11.1,08:00-22:00,UPI,209,SBI,SYNTHETIC
+WK0791,Naveen Verma,cab_auto_driver,en,Kolkata,West Bengal,1575.2,528.31,6.9,06:00-22:00,UPI|WALLET,490,SBI,SYNTHETIC
+WK0792,Srinivas Kulkarni,food_delivery_partner,hi,Kolkata,West Bengal,1568.84,700.41,6.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,732,ICICI,SYNTHETIC
+WK0793,Suresh Patel,food_delivery_partner,te,Hyderabad,Telangana,1213.6,896.89,9.7,08:00-22:00,UPI|WALLET,1107,ICICI,SYNTHETIC
+WK0794,Meena Naidu,cab_auto_driver,en,Bengaluru,Karnataka,1688.49,895.17,6.6,06:00-22:00,UPI,1409,SBI,SYNTHETIC
+WK0795,Naveen Sharma,food_delivery_partner,kn,Bengaluru,Karnataka,1595.05,677.45,8.0,08:00-22:00,UPI|BANK_TRANSFER,689,Yes Bank,SYNTHETIC
+WK0796,Ramesh Das,cab_auto_driver,en,Delhi,Delhi,1500.39,533.34,4.7,06:00-22:00,UPI,1280,SBI,SYNTHETIC
+WK0797,Kiran Pillai,cab_auto_driver,kn,Bengaluru,Karnataka,2068.56,411.49,4.6,06:00-22:00,UPI|WALLET,55,ICICI,SYNTHETIC
+WK0798,Rohit Iyer,food_delivery_partner,en,Bengaluru,Karnataka,1104.69,752.16,10.7,08:00-22:00,UPI|BANK_TRANSFER,436,HDFC,SYNTHETIC
+WK0799,Sunita Yadav,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1565.39,786.79,7.5,08:00-22:00,UPI,539,HDFC,SYNTHETIC
+WK0800,Nikhil Pillai,food_delivery_partner,en,Hyderabad,Telangana,1273.71,790.96,7.7,08:00-22:00,UPI,170,PNB,SYNTHETIC
+WK0801,Anitha Kulkarni,food_delivery_partner,kn,Bengaluru,Karnataka,1198.74,649.0,6.4,08:00-22:00,UPI,1132,SBI,SYNTHETIC
+WK0802,Santosh Kumar,cab_auto_driver,en,Bengaluru,Karnataka,1636.64,882.88,9.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,677,SBI,SYNTHETIC
+WK0803,Swathi Kumar,independent_service_provider,hi,Mumbai,Maharashtra,1303.35,568.56,4.6,09:00-20:00,UPI|WALLET|BANK_TRANSFER,960,ICICI,SYNTHETIC
+WK0804,Srinivas Joshi,independent_service_provider,te,Vijayawada,Andhra Pradesh,858.96,1092.32,8.2,09:00-20:00,UPI|WALLET|BANK_TRANSFER,585,PNB,SYNTHETIC
+WK0805,Priya Joshi,cab_auto_driver,en,Hyderabad,Telangana,1515.17,903.69,4.7,06:00-22:00,UPI|WALLET,1384,ICICI,SYNTHETIC
+WK0806,Mahesh Kumar,independent_service_provider,kn,Bengaluru,Karnataka,1508.19,611.17,5.6,09:00-20:00,UPI|WALLET,613,IndusInd,SYNTHETIC
+WK0807,Geetha Rao,food_delivery_partner,te,Hyderabad,Telangana,1709.78,394.25,9.9,08:00-22:00,UPI,802,SBI,SYNTHETIC
+WK0808,Balaji Rao,food_delivery_partner,en,Mumbai,Maharashtra,1168.07,825.45,4.6,08:00-22:00,UPI|BANK_TRANSFER,1040,SBI,SYNTHETIC
+WK0809,Amit Sharma,freelance_platform_worker,hi,Pune,Maharashtra,1763.16,599.8,11.2,10:00-21:00,UPI|WALLET|BANK_TRANSFER,1144,ICICI,SYNTHETIC
+WK0810,Naveen Verma,freelance_platform_worker,hi,Delhi,Delhi,1359.04,647.95,10.5,10:00-21:00,UPI|IMPS,96,SBI,SYNTHETIC
+WK0811,Varun Pillai,food_delivery_partner,hi,Bengaluru,Karnataka,975.54,556.68,7.1,08:00-22:00,UPI|WALLET,85,SBI,SYNTHETIC
+WK0812,Murugan Sharma,food_delivery_partner,kn,Bengaluru,Karnataka,1061.54,664.5,4.9,08:00-22:00,UPI,45,SBI,SYNTHETIC
+WK0813,Deepak Iyer,food_delivery_partner,te,Hyderabad,Telangana,1159.5,529.13,10.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER,187,Kotak,SYNTHETIC
+WK0814,Deepa Sharma,freelance_platform_worker,te,Hyderabad,Telangana,2008.16,1191.77,4.8,10:00-21:00,UPI|WALLET|BANK_TRANSFER,745,HDFC,SYNTHETIC
+WK0815,Srinivas Joshi,food_delivery_partner,en,Bengaluru,Karnataka,1033.19,412.74,10.9,08:00-22:00,UPI|WALLET|IMPS,204,Yes Bank,SYNTHETIC
+WK0816,Ravi Kulkarni,food_delivery_partner,kn,Bengaluru,Karnataka,1424.58,559.4,5.9,08:00-22:00,UPI|BANK_TRANSFER,543,SBI,SYNTHETIC
+WK0817,Imran Patel,food_delivery_partner,ta,Chennai,Tamil Nadu,1739.41,429.63,6.9,08:00-22:00,UPI|BANK_TRANSFER,49,ICICI,SYNTHETIC
+WK0818,Lakshmi Pillai,cab_auto_driver,hi,Pune,Maharashtra,1940.07,435.0,7.5,06:00-22:00,UPI|BANK_TRANSFER|IMPS,262,ICICI,SYNTHETIC
+WK0819,Imran Reddy,independent_service_provider,en,Mumbai,Maharashtra,996.6,529.83,11.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,674,Kotak,SYNTHETIC
+WK0820,Karthik Murthy,food_delivery_partner,en,Vijayawada,Andhra Pradesh,1611.88,811.43,11.4,08:00-22:00,UPI,1015,ICICI,SYNTHETIC
+WK0821,Ravi Verma,freelance_platform_worker,te,Hyderabad,Telangana,2039.37,901.47,4.9,10:00-21:00,UPI|WALLET,864,SBI,SYNTHETIC
+WK0822,Varun Reddy,food_delivery_partner,en,Hyderabad,Telangana,923.16,796.09,6.6,08:00-22:00,UPI,856,ICICI,SYNTHETIC
+WK0823,Karthik Joshi,independent_service_provider,hi,Pune,Maharashtra,895.52,876.61,8.7,09:00-20:00,UPI|WALLET,1075,Yes Bank,SYNTHETIC
+WK0824,Prakash Joshi,food_delivery_partner,hi,Bengaluru,Karnataka,1269.97,795.27,5.1,08:00-22:00,UPI,952,Yes Bank,SYNTHETIC
+WK0825,Ashok Naidu,cab_auto_driver,ta,Chennai,Tamil Nadu,1902.96,933.74,7.9,06:00-22:00,UPI|WALLET,808,HDFC,SYNTHETIC
+WK0826,Rajesh Singh,independent_service_provider,te,Hyderabad,Telangana,1714.73,724.68,4.6,09:00-20:00,UPI|WALLET,82,ICICI,SYNTHETIC
+WK0827,Shankar Naidu,food_delivery_partner,te,Hyderabad,Telangana,1073.84,513.33,9.0,08:00-22:00,UPI|WALLET,1348,HDFC,SYNTHETIC
+WK0828,Deepa Reddy,independent_service_provider,ta,Chennai,Tamil Nadu,1601.85,1078.86,8.8,09:00-20:00,UPI,1080,Yes Bank,SYNTHETIC
+WK0829,Srinivas Murthy,cab_auto_driver,kn,Bengaluru,Karnataka,2110.18,703.77,9.8,06:00-22:00,UPI|BANK_TRANSFER,1042,IndusInd,SYNTHETIC
+WK0830,Vijay Joshi,cab_auto_driver,en,Delhi,Delhi,2128.4,479.46,5.7,06:00-22:00,UPI|WALLET,255,Kotak,SYNTHETIC
+WK0831,Mahesh Nair,food_delivery_partner,ta,Chennai,Tamil Nadu,1391.6,881.18,5.4,08:00-22:00,UPI|BANK_TRANSFER,1141,PNB,SYNTHETIC
+WK0832,Karthik Yadav,cab_auto_driver,kn,Bengaluru,Karnataka,1470.37,434.01,10.4,06:00-22:00,UPI|BANK_TRANSFER,331,HDFC,SYNTHETIC
+WK0833,Kavitha Pillai,cab_auto_driver,en,Bengaluru,Karnataka,1593.17,488.48,8.1,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1301,IndusInd,SYNTHETIC
+WK0834,Rekha Kulkarni,food_delivery_partner,kn,Bengaluru,Karnataka,1561.12,478.11,11.2,08:00-22:00,UPI,484,Axis,SYNTHETIC
+WK0835,Harish Verma,freelance_platform_worker,en,Chennai,Tamil Nadu,1881.7,993.67,6.3,10:00-21:00,UPI|BANK_TRANSFER,566,IndusInd,SYNTHETIC
+WK0836,Sunita Khan,food_delivery_partner,hi,Delhi,Delhi,1524.48,372.46,6.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1299,HDFC,SYNTHETIC
+WK0837,Santosh Sharma,cab_auto_driver,ta,Chennai,Tamil Nadu,1187.44,473.66,8.4,06:00-22:00,UPI,1214,Kotak,SYNTHETIC
+WK0838,Nikhil Yadav,cab_auto_driver,hi,Bengaluru,Karnataka,1381.72,458.75,5.9,06:00-22:00,UPI,1186,Kotak,SYNTHETIC
+WK0839,Selvam Iyer,cab_auto_driver,ta,Chennai,Tamil Nadu,1938.47,827.77,7.6,06:00-22:00,UPI,1295,Kotak,SYNTHETIC
+WK0840,Naveen Shetty,food_delivery_partner,hi,Kolkata,West Bengal,1719.58,515.59,11.4,08:00-22:00,UPI|WALLET,1236,SBI,SYNTHETIC
+WK0841,Nikhil Singh,food_delivery_partner,ta,Chennai,Tamil Nadu,1729.43,511.79,7.4,08:00-22:00,UPI|BANK_TRANSFER,1304,HDFC,SYNTHETIC
+WK0842,Mahesh Shetty,cab_auto_driver,en,Bengaluru,Karnataka,1523.1,568.95,9.9,06:00-22:00,UPI|BANK_TRANSFER,1416,SBI,SYNTHETIC
+WK0843,Priya Gowda,cab_auto_driver,hi,Mumbai,Maharashtra,1833.35,658.35,9.2,06:00-22:00,UPI|WALLET|IMPS,540,SBI,SYNTHETIC
+WK0844,Priya Khan,cab_auto_driver,en,Bengaluru,Karnataka,1342.39,829.47,7.6,06:00-22:00,UPI|WALLET,1283,Yes Bank,SYNTHETIC
+WK0845,Kavitha Shaik,food_delivery_partner,en,Bengaluru,Karnataka,954.92,552.58,10.1,08:00-22:00,UPI|WALLET,1101,Axis,SYNTHETIC
+WK0846,Srinivas Nair,cab_auto_driver,te,Hyderabad,Telangana,1901.66,741.3,6.0,06:00-22:00,UPI|IMPS,93,PNB,SYNTHETIC
+WK0847,Naveen Patel,cab_auto_driver,en,Chennai,Tamil Nadu,1693.21,558.49,5.9,06:00-22:00,UPI|BANK_TRANSFER|IMPS,1375,ICICI,SYNTHETIC
+WK0848,Deepa Naidu,food_delivery_partner,te,Hyderabad,Telangana,1488.36,558.05,6.5,08:00-22:00,UPI|WALLET|IMPS,686,Yes Bank,SYNTHETIC
+WK0849,Arjun Naidu,food_delivery_partner,hi,Kolkata,West Bengal,1175.0,553.47,5.2,08:00-22:00,UPI|BANK_TRANSFER|IMPS,171,SBI,SYNTHETIC
+WK0850,Ashok Iyer,cab_auto_driver,hi,Delhi,Delhi,1355.67,891.04,7.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,548,ICICI,SYNTHETIC
+WK0851,Prakash Pillai,independent_service_provider,hi,Kolkata,West Bengal,1748.38,426.45,11.0,09:00-20:00,UPI|BANK_TRANSFER,48,SBI,SYNTHETIC
+WK0852,Mahesh Sharma,food_delivery_partner,hi,Mumbai,Maharashtra,1371.98,463.62,6.8,08:00-22:00,UPI|WALLET,820,ICICI,SYNTHETIC
+WK0853,Swathi Singh,cab_auto_driver,en,Bengaluru,Karnataka,1641.97,883.99,10.7,06:00-22:00,UPI,218,PNB,SYNTHETIC
+WK0854,Priya Khan,food_delivery_partner,kn,Bengaluru,Karnataka,1394.39,441.05,10.1,08:00-22:00,UPI|BANK_TRANSFER,1423,Kotak,SYNTHETIC
+WK0855,Ashok Iyer,cab_auto_driver,hi,Delhi,Delhi,1529.29,411.04,6.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,46,Yes Bank,SYNTHETIC
+WK0856,Varun Kumar,independent_service_provider,hi,Hyderabad,Telangana,1798.63,617.58,7.0,09:00-20:00,UPI,723,SBI,SYNTHETIC
+WK0857,Priya Sharma,cab_auto_driver,ta,Chennai,Tamil Nadu,2180.95,391.43,5.8,06:00-22:00,UPI|WALLET|BANK_TRANSFER,236,PNB,SYNTHETIC
+WK0858,Ramesh Reddy,cab_auto_driver,ta,Chennai,Tamil Nadu,1982.66,840.45,8.5,06:00-22:00,UPI|WALLET|BANK_TRANSFER,485,PNB,SYNTHETIC
+WK0859,Sunita Khan,food_delivery_partner,en,Mumbai,Maharashtra,1544.17,499.43,9.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER,489,Axis,SYNTHETIC
+WK0860,Shankar Naidu,independent_service_provider,hi,Hyderabad,Telangana,994.46,1064.11,8.1,09:00-20:00,UPI|WALLET,326,PNB,SYNTHETIC
+WK0861,Ashok Murthy,freelance_platform_worker,hi,Pune,Maharashtra,2773.37,1284.69,10.2,10:00-21:00,UPI|WALLET,1358,SBI,SYNTHETIC
+WK0862,Santosh Das,food_delivery_partner,hi,Delhi,Delhi,1513.18,567.36,10.9,08:00-22:00,UPI|WALLET,1215,Kotak,SYNTHETIC
+WK0863,Anitha Joshi,freelance_platform_worker,te,Hyderabad,Telangana,2214.42,619.08,9.6,10:00-21:00,UPI|WALLET,1399,Axis,SYNTHETIC
+WK0864,Vijay Khan,independent_service_provider,hi,Mumbai,Maharashtra,1249.94,878.29,6.7,09:00-20:00,UPI|BANK_TRANSFER,267,SBI,SYNTHETIC
+WK0865,Imran Joshi,food_delivery_partner,hi,Delhi,Delhi,1462.4,644.29,9.7,08:00-22:00,UPI|BANK_TRANSFER,688,SBI,SYNTHETIC
+WK0866,Amit Yadav,food_delivery_partner,en,Hyderabad,Telangana,1264.1,716.99,6.4,08:00-22:00,UPI,728,PNB,SYNTHETIC
+WK0867,Farhan Patel,freelance_platform_worker,en,Pune,Maharashtra,1389.01,891.7,9.7,10:00-21:00,UPI|IMPS,959,SBI,SYNTHETIC
+WK0868,Geetha Patel,independent_service_provider,te,Hyderabad,Telangana,1522.18,424.69,9.5,09:00-20:00,UPI|WALLET,1058,IndusInd,SYNTHETIC
+WK0869,Arjun Pillai,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1566.15,935.01,5.6,06:00-22:00,UPI|WALLET|BANK_TRANSFER,150,ICICI,SYNTHETIC
+WK0870,Sunita Khan,food_delivery_partner,kn,Bengaluru,Karnataka,1328.93,744.95,6.3,08:00-22:00,UPI|BANK_TRANSFER,898,SBI,SYNTHETIC
+WK0871,Anitha Gowda,cab_auto_driver,hi,Kolkata,West Bengal,1147.61,704.72,4.6,06:00-22:00,UPI|WALLET,212,IndusInd,SYNTHETIC
+WK0872,Kavitha Singh,cab_auto_driver,en,Bengaluru,Karnataka,1850.7,449.63,10.2,06:00-22:00,UPI|WALLET|BANK_TRANSFER,654,PNB,SYNTHETIC
+WK0873,Santosh Gowda,independent_service_provider,hi,Pune,Maharashtra,1401.73,575.95,8.4,09:00-20:00,UPI|BANK_TRANSFER|IMPS,816,Kotak,SYNTHETIC
+WK0874,Geetha Singh,independent_service_provider,en,Mumbai,Maharashtra,1628.65,559.43,5.6,09:00-20:00,UPI|WALLET|BANK_TRANSFER,876,ICICI,SYNTHETIC
+WK0875,Prakash Reddy,independent_service_provider,ta,Chennai,Tamil Nadu,1706.95,799.47,4.5,09:00-20:00,UPI|BANK_TRANSFER,337,HDFC,SYNTHETIC
+WK0876,Srinivas Iyer,food_delivery_partner,hi,Kolkata,West Bengal,1679.43,843.07,11.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,196,ICICI,SYNTHETIC
+WK0877,Farhan Nair,food_delivery_partner,en,Bengaluru,Karnataka,1281.61,760.09,10.0,08:00-22:00,UPI,257,SBI,SYNTHETIC
+WK0878,Anitha Shetty,cab_auto_driver,en,Hyderabad,Telangana,2185.29,930.44,9.8,06:00-22:00,UPI|WALLET|IMPS,265,Axis,SYNTHETIC
+WK0879,Deepak Verma,cab_auto_driver,en,Bengaluru,Karnataka,1823.69,866.69,7.0,06:00-22:00,UPI,46,Kotak,SYNTHETIC
+WK0880,Prakash Verma,food_delivery_partner,en,Hyderabad,Telangana,1467.87,691.8,7.3,08:00-22:00,UPI,1134,Axis,SYNTHETIC
+WK0881,Rajesh Patel,food_delivery_partner,hi,Delhi,Delhi,1590.46,639.81,4.5,08:00-22:00,UPI|WALLET|BANK_TRANSFER,468,Axis,SYNTHETIC
+WK0882,Imran Iyer,freelance_platform_worker,te,Hyderabad,Telangana,2372.99,585.18,10.3,10:00-21:00,UPI|BANK_TRANSFER,536,SBI,SYNTHETIC
+WK0883,Nikhil Kumar,independent_service_provider,hi,Pune,Maharashtra,1322.86,606.45,9.5,09:00-20:00,UPI|WALLET,524,HDFC,SYNTHETIC
+WK0884,Murugan Singh,cab_auto_driver,ta,Chennai,Tamil Nadu,1542.15,647.61,5.4,06:00-22:00,UPI|WALLET|BANK_TRANSFER,1206,SBI,SYNTHETIC
+WK0885,Santosh Murthy,independent_service_provider,hi,Hyderabad,Telangana,885.92,810.49,4.8,09:00-20:00,UPI,1360,SBI,SYNTHETIC
+WK0886,Lakshmi Verma,food_delivery_partner,en,Pune,Maharashtra,1495.36,505.55,7.7,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1383,Yes Bank,SYNTHETIC
+WK0887,Harish Verma,cab_auto_driver,hi,Mumbai,Maharashtra,2181.47,703.58,7.6,06:00-22:00,UPI|WALLET,1292,SBI,SYNTHETIC
+WK0888,Anitha Shetty,freelance_platform_worker,ta,Chennai,Tamil Nadu,2202.42,1360.46,5.2,10:00-21:00,UPI,156,SBI,SYNTHETIC
+WK0889,Sunita Nair,food_delivery_partner,hi,Mumbai,Maharashtra,1537.84,527.64,11.1,08:00-22:00,UPI|WALLET|BANK_TRANSFER,909,SBI,SYNTHETIC
+WK0890,Imran Reddy,cab_auto_driver,en,Delhi,Delhi,1959.99,559.8,8.0,06:00-22:00,UPI|WALLET|BANK_TRANSFER,212,Kotak,SYNTHETIC
+WK0891,Farhan Iyer,food_delivery_partner,en,Chennai,Tamil Nadu,1219.83,379.65,5.3,08:00-22:00,UPI,854,SBI,SYNTHETIC
+WK0892,Srinivas Kumar,cab_auto_driver,ta,Chennai,Tamil Nadu,2162.33,805.05,5.7,06:00-22:00,UPI,806,SBI,SYNTHETIC
+WK0893,Ashok Murthy,independent_service_provider,kn,Bengaluru,Karnataka,1208.64,765.14,7.8,09:00-20:00,UPI|BANK_TRANSFER|IMPS,49,IndusInd,SYNTHETIC
+WK0894,Ashok Shetty,independent_service_provider,kn,Bengaluru,Karnataka,879.03,597.72,8.8,09:00-20:00,UPI|WALLET,249,ICICI,SYNTHETIC
+WK0895,Meena Joshi,independent_service_provider,te,Hyderabad,Telangana,1406.55,933.56,5.0,09:00-20:00,UPI,1417,IndusInd,SYNTHETIC
+WK0896,Swathi Shetty,cab_auto_driver,ta,Chennai,Tamil Nadu,2177.04,664.15,6.4,06:00-22:00,UPI|BANK_TRANSFER,1163,ICICI,SYNTHETIC
+WK0897,Sunita Gowda,food_delivery_partner,te,Hyderabad,Telangana,1390.19,674.94,5.2,08:00-22:00,UPI|WALLET|BANK_TRANSFER,550,IndusInd,SYNTHETIC
+WK0898,Mahesh Khan,food_delivery_partner,hi,Kolkata,West Bengal,1523.78,584.76,5.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1158,Yes Bank,SYNTHETIC
+WK0899,Kavitha Verma,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1661.14,751.75,6.7,06:00-22:00,UPI|WALLET|BANK_TRANSFER,229,SBI,SYNTHETIC
+WK0900,Murugan Nair,freelance_platform_worker,hi,Kolkata,West Bengal,1857.07,911.33,10.9,10:00-21:00,UPI|WALLET,348,SBI,SYNTHETIC
+WK0901,Ganesh Iyer,food_delivery_partner,hi,Delhi,Delhi,1360.98,893.84,7.9,08:00-22:00,UPI|WALLET,643,HDFC,SYNTHETIC
+WK0902,Amit Murthy,independent_service_provider,hi,Mumbai,Maharashtra,1001.75,940.94,6.7,09:00-20:00,UPI|WALLET|IMPS,288,ICICI,SYNTHETIC
+WK0903,Imran Naidu,independent_service_provider,ta,Chennai,Tamil Nadu,892.32,723.49,5.1,09:00-20:00,UPI|WALLET,658,PNB,SYNTHETIC
+WK0904,Nikhil Khan,food_delivery_partner,en,Hyderabad,Telangana,938.17,701.0,11.4,08:00-22:00,UPI,472,HDFC,SYNTHETIC
+WK0905,Arjun Gowda,food_delivery_partner,hi,Kolkata,West Bengal,1024.05,556.91,8.2,08:00-22:00,UPI|WALLET|IMPS,432,SBI,SYNTHETIC
+WK0906,Imran Rao,food_delivery_partner,en,Kolkata,West Bengal,1709.51,418.89,4.5,08:00-22:00,UPI,1393,Yes Bank,SYNTHETIC
+WK0907,Farhan Pillai,cab_auto_driver,hi,Pune,Maharashtra,1951.85,583.38,8.2,06:00-22:00,UPI|WALLET,759,Axis,SYNTHETIC
+WK0908,Swathi Iyer,food_delivery_partner,en,Delhi,Delhi,1132.23,727.51,6.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1199,Yes Bank,SYNTHETIC
+WK0909,Swathi Murthy,freelance_platform_worker,te,Vijayawada,Andhra Pradesh,2697.8,989.42,8.4,10:00-21:00,UPI|WALLET|BANK_TRANSFER,1372,Kotak,SYNTHETIC
+WK0910,Rajesh Naidu,food_delivery_partner,ta,Chennai,Tamil Nadu,1388.66,635.45,11.3,08:00-22:00,UPI,755,Axis,SYNTHETIC
+WK0911,Kavitha Murthy,cab_auto_driver,kn,Bengaluru,Karnataka,2173.7,869.37,9.9,06:00-22:00,UPI|WALLET|IMPS,592,Axis,SYNTHETIC
+WK0912,Salman Das,independent_service_provider,en,Pune,Maharashtra,1236.12,860.42,10.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER,355,Yes Bank,SYNTHETIC
+WK0913,Naveen Sharma,food_delivery_partner,ta,Chennai,Tamil Nadu,1643.44,877.57,8.9,08:00-22:00,UPI|WALLET,1248,SBI,SYNTHETIC
+WK0914,Venkat Kulkarni,food_delivery_partner,ta,Chennai,Tamil Nadu,1250.56,806.76,7.5,08:00-22:00,UPI|IMPS,1388,Yes Bank,SYNTHETIC
+WK0915,Srinivas Nair,food_delivery_partner,en,Pune,Maharashtra,1152.96,679.55,7.1,08:00-22:00,UPI|BANK_TRANSFER,1107,ICICI,SYNTHETIC
+WK0916,Srinivas Shetty,cab_auto_driver,te,Hyderabad,Telangana,1914.85,727.38,8.9,06:00-22:00,UPI|BANK_TRANSFER|IMPS,297,PNB,SYNTHETIC
+WK0917,Ramesh Yadav,independent_service_provider,en,Bengaluru,Karnataka,906.16,1009.91,7.7,09:00-20:00,UPI|BANK_TRANSFER|IMPS,984,PNB,SYNTHETIC
+WK0918,Vijay Naidu,independent_service_provider,te,Vijayawada,Andhra Pradesh,1665.29,578.07,10.9,09:00-20:00,UPI,572,SBI,SYNTHETIC
+WK0919,Sunita Patel,freelance_platform_worker,en,Hyderabad,Telangana,2442.73,903.37,6.3,10:00-21:00,UPI|BANK_TRANSFER,280,IndusInd,SYNTHETIC
+WK0920,Geetha Sharma,cab_auto_driver,te,Hyderabad,Telangana,2098.49,717.15,6.8,06:00-22:00,UPI|WALLET,549,PNB,SYNTHETIC
+WK0921,Deepa Shetty,cab_auto_driver,kn,Bengaluru,Karnataka,2171.62,477.15,9.3,06:00-22:00,UPI|BANK_TRANSFER,390,Yes Bank,SYNTHETIC
+WK0922,Mahesh Das,freelance_platform_worker,te,Hyderabad,Telangana,2760.22,1358.58,8.7,10:00-21:00,UPI,699,IndusInd,SYNTHETIC
+WK0923,Karthik Yadav,cab_auto_driver,en,Delhi,Delhi,1686.22,643.46,6.0,06:00-22:00,UPI|IMPS,165,Kotak,SYNTHETIC
+WK0924,Imran Iyer,independent_service_provider,hi,Pune,Maharashtra,1586.6,766.67,10.5,09:00-20:00,UPI|WALLET,1050,Yes Bank,SYNTHETIC
+WK0925,Salman Patel,freelance_platform_worker,hi,Delhi,Delhi,1835.27,1180.49,10.8,10:00-21:00,UPI|WALLET,232,ICICI,SYNTHETIC
+WK0926,Vijay Shaik,food_delivery_partner,te,Hyderabad,Telangana,986.02,561.65,9.4,08:00-22:00,UPI|WALLET|BANK_TRANSFER,1225,IndusInd,SYNTHETIC
+WK0927,Farhan Sharma,cab_auto_driver,hi,Hyderabad,Telangana,2029.11,492.36,11.3,06:00-22:00,UPI|IMPS,1313,SBI,SYNTHETIC
+WK0928,Varun Patel,food_delivery_partner,en,Bengaluru,Karnataka,1260.87,795.9,11.3,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,169,PNB,SYNTHETIC
+WK0929,Swathi Naidu,food_delivery_partner,hi,Hyderabad,Telangana,1568.13,473.19,8.9,08:00-22:00,UPI|WALLET,150,HDFC,SYNTHETIC
+WK0930,Priya Murthy,freelance_platform_worker,en,Bengaluru,Karnataka,2333.7,819.56,4.9,10:00-21:00,UPI|WALLET,682,PNB,SYNTHETIC
+WK0931,Ravi Reddy,independent_service_provider,te,Vijayawada,Andhra Pradesh,1397.99,709.1,9.9,09:00-20:00,UPI,250,HDFC,SYNTHETIC
+WK0932,Arjun Shaik,independent_service_provider,hi,Hyderabad,Telangana,1203.93,825.88,4.9,09:00-20:00,UPI|WALLET,453,SBI,SYNTHETIC
+WK0933,Ashok Yadav,food_delivery_partner,te,Hyderabad,Telangana,1309.67,565.79,7.9,08:00-22:00,UPI|BANK_TRANSFER,56,HDFC,SYNTHETIC
+WK0934,Karthik Naidu,food_delivery_partner,en,Pune,Maharashtra,1648.01,513.94,9.8,08:00-22:00,UPI,743,Axis,SYNTHETIC
+WK0935,Priya Das,cab_auto_driver,te,Hyderabad,Telangana,1613.77,540.73,7.5,06:00-22:00,UPI|WALLET,832,Yes Bank,SYNTHETIC
+WK0936,Murugan Verma,independent_service_provider,en,Bengaluru,Karnataka,1391.99,512.24,11.1,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,1001,IndusInd,SYNTHETIC
+WK0937,Deepa Reddy,cab_auto_driver,hi,Pune,Maharashtra,2043.04,802.02,7.0,06:00-22:00,UPI|IMPS,1359,ICICI,SYNTHETIC
+WK0938,Sunita Kulkarni,independent_service_provider,te,Hyderabad,Telangana,1521.88,1034.95,10.3,09:00-20:00,UPI|BANK_TRANSFER,1240,IndusInd,SYNTHETIC
+WK0939,Amit Naidu,food_delivery_partner,kn,Bengaluru,Karnataka,1364.03,555.89,4.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,474,Axis,SYNTHETIC
+WK0940,Manoj Joshi,food_delivery_partner,kn,Bengaluru,Karnataka,1594.5,899.41,11.2,08:00-22:00,UPI|BANK_TRANSFER,197,SBI,SYNTHETIC
+WK0941,Rekha Reddy,food_delivery_partner,kn,Bengaluru,Karnataka,1645.87,802.12,11.0,08:00-22:00,UPI|WALLET|IMPS,316,HDFC,SYNTHETIC
+WK0942,Shankar Singh,food_delivery_partner,en,Kolkata,West Bengal,1555.9,352.76,10.1,08:00-22:00,UPI|BANK_TRANSFER,1229,ICICI,SYNTHETIC
+WK0943,Ravi Patel,independent_service_provider,hi,Delhi,Delhi,1508.09,527.12,8.9,09:00-20:00,UPI|WALLET,514,IndusInd,SYNTHETIC
+WK0944,Meena Khan,independent_service_provider,te,Vijayawada,Andhra Pradesh,1029.48,610.38,6.4,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1397,HDFC,SYNTHETIC
+WK0945,Arjun Sharma,food_delivery_partner,hi,Kolkata,West Bengal,999.63,782.3,9.3,08:00-22:00,UPI|WALLET,1288,HDFC,SYNTHETIC
+WK0946,Kavitha Shaik,independent_service_provider,hi,Delhi,Delhi,1484.27,903.79,8.9,09:00-20:00,UPI,537,HDFC,SYNTHETIC
+WK0947,Sunita Joshi,food_delivery_partner,te,Hyderabad,Telangana,1398.37,369.13,9.4,08:00-22:00,UPI,175,HDFC,SYNTHETIC
+WK0948,Mahesh Pillai,independent_service_provider,ta,Chennai,Tamil Nadu,1141.33,697.81,7.3,09:00-20:00,UPI|WALLET|BANK_TRANSFER,640,SBI,SYNTHETIC
+WK0949,Sunita Kumar,independent_service_provider,ta,Chennai,Tamil Nadu,1361.52,647.33,10.9,09:00-20:00,UPI,757,Kotak,SYNTHETIC
+WK0950,Mahesh Iyer,independent_service_provider,hi,Mumbai,Maharashtra,1781.67,1033.96,9.1,09:00-20:00,UPI,132,Axis,SYNTHETIC
+WK0951,Rekha Nair,food_delivery_partner,hi,Delhi,Delhi,1726.73,897.4,11.3,08:00-22:00,UPI|WALLET|IMPS,159,HDFC,SYNTHETIC
+WK0952,Sunita Yadav,cab_auto_driver,en,Bengaluru,Karnataka,2133.94,679.03,7.2,06:00-22:00,UPI|WALLET|IMPS,985,ICICI,SYNTHETIC
+WK0953,Murugan Nair,cab_auto_driver,en,Kolkata,West Bengal,1243.21,919.22,10.8,06:00-22:00,UPI|WALLET,672,SBI,SYNTHETIC
+WK0954,Imran Kumar,independent_service_provider,hi,Hyderabad,Telangana,1733.56,544.21,5.5,09:00-20:00,UPI|WALLET|BANK_TRANSFER|IMPS,796,SBI,SYNTHETIC
+WK0955,Ramesh Pillai,freelance_platform_worker,ta,Chennai,Tamil Nadu,2235.13,860.0,10.6,10:00-21:00,UPI|BANK_TRANSFER,1052,SBI,SYNTHETIC
+WK0956,Vijay Khan,independent_service_provider,te,Hyderabad,Telangana,1178.54,650.94,4.8,09:00-20:00,UPI|WALLET|BANK_TRANSFER,783,HDFC,SYNTHETIC
+WK0957,Mahesh Nair,freelance_platform_worker,en,Bengaluru,Karnataka,2271.82,774.71,7.8,10:00-21:00,UPI|WALLET|IMPS,594,IndusInd,SYNTHETIC
+WK0958,Ravi Das,freelance_platform_worker,hi,Bengaluru,Karnataka,1804.24,1075.0,10.6,10:00-21:00,UPI,916,SBI,SYNTHETIC
+WK0959,Kavitha Rao,independent_service_provider,hi,Kolkata,West Bengal,1095.59,795.05,8.8,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1078,SBI,SYNTHETIC
+WK0960,Vijay Gowda,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1314.39,561.54,7.8,06:00-22:00,UPI|WALLET,1439,SBI,SYNTHETIC
+WK0961,Vijay Kulkarni,food_delivery_partner,en,Mumbai,Maharashtra,1656.77,768.98,10.9,08:00-22:00,UPI,1186,SBI,SYNTHETIC
+WK0962,Ashok Gowda,freelance_platform_worker,en,Delhi,Delhi,1710.92,944.4,11.1,10:00-21:00,UPI|WALLET|BANK_TRANSFER,999,ICICI,SYNTHETIC
+WK0963,Suresh Kumar,cab_auto_driver,kn,Bengaluru,Karnataka,1762.72,615.34,5.6,06:00-22:00,UPI|WALLET,945,Axis,SYNTHETIC
+WK0964,Srinivas Rao,food_delivery_partner,kn,Bengaluru,Karnataka,1527.93,729.54,10.8,08:00-22:00,UPI|WALLET,75,HDFC,SYNTHETIC
+WK0965,Nikhil Pillai,food_delivery_partner,hi,Pune,Maharashtra,1256.38,863.2,6.9,08:00-22:00,UPI|BANK_TRANSFER|IMPS,1226,Axis,SYNTHETIC
+WK0966,Lakshmi Singh,independent_service_provider,hi,Hyderabad,Telangana,1130.23,587.19,8.5,09:00-20:00,UPI|WALLET,463,SBI,SYNTHETIC
+WK0967,Vijay Kumar,freelance_platform_worker,hi,Kolkata,West Bengal,2733.38,819.68,9.9,10:00-21:00,UPI|IMPS,481,SBI,SYNTHETIC
+WK0968,Vijay Kumar,cab_auto_driver,hi,Pune,Maharashtra,1345.28,802.56,5.6,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,1170,PNB,SYNTHETIC
+WK0969,Nikhil Kulkarni,food_delivery_partner,en,Delhi,Delhi,1314.56,566.53,6.8,08:00-22:00,UPI|WALLET|BANK_TRANSFER,85,HDFC,SYNTHETIC
+WK0970,Ashok Kulkarni,food_delivery_partner,te,Hyderabad,Telangana,1217.22,739.84,7.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER,243,Kotak,SYNTHETIC
+WK0971,Shankar Iyer,freelance_platform_worker,hi,Pune,Maharashtra,2102.22,553.72,5.0,10:00-21:00,UPI|WALLET,795,HDFC,SYNTHETIC
+WK0972,Mahesh Singh,food_delivery_partner,te,Hyderabad,Telangana,1155.06,540.78,10.0,08:00-22:00,UPI|BANK_TRANSFER,846,PNB,SYNTHETIC
+WK0973,Balaji Rao,food_delivery_partner,en,Hyderabad,Telangana,1195.03,374.81,9.5,08:00-22:00,UPI|WALLET,593,Yes Bank,SYNTHETIC
+WK0974,Salman Nair,food_delivery_partner,hi,Hyderabad,Telangana,1689.43,404.02,5.0,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,923,HDFC,SYNTHETIC
+WK0975,Murugan Rao,cab_auto_driver,en,Mumbai,Maharashtra,1488.61,790.76,10.0,06:00-22:00,UPI,1098,HDFC,SYNTHETIC
+WK0976,Farhan Nair,food_delivery_partner,te,Hyderabad,Telangana,1252.28,643.41,5.0,08:00-22:00,UPI|BANK_TRANSFER,478,Kotak,SYNTHETIC
+WK0977,Amit Singh,food_delivery_partner,hi,Mumbai,Maharashtra,1188.23,735.34,5.4,08:00-22:00,UPI,700,Yes Bank,SYNTHETIC
+WK0978,Karthik Sharma,independent_service_provider,te,Vijayawada,Andhra Pradesh,1721.44,922.47,11.5,09:00-20:00,UPI|WALLET,979,SBI,SYNTHETIC
+WK0979,Shankar Shaik,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1638.88,856.82,6.9,08:00-22:00,UPI|BANK_TRANSFER|IMPS,936,SBI,SYNTHETIC
+WK0980,Kavitha Kulkarni,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1849.74,477.5,7.2,06:00-22:00,UPI|IMPS,306,IndusInd,SYNTHETIC
+WK0981,Manoj Yadav,freelance_platform_worker,en,Bengaluru,Karnataka,1799.82,711.93,8.4,10:00-21:00,UPI|WALLET,590,HDFC,SYNTHETIC
+WK0982,Rohit Iyer,cab_auto_driver,hi,Bengaluru,Karnataka,1253.94,616.24,10.1,06:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,486,IndusInd,SYNTHETIC
+WK0983,Murugan Das,independent_service_provider,en,Hyderabad,Telangana,1429.08,601.43,10.9,09:00-20:00,UPI|WALLET|BANK_TRANSFER,453,ICICI,SYNTHETIC
+WK0984,Salman Iyer,independent_service_provider,hi,Kolkata,West Bengal,1189.21,671.32,5.9,09:00-20:00,UPI|WALLET|IMPS,1380,PNB,SYNTHETIC
+WK0985,Vijay Gowda,independent_service_provider,hi,Kolkata,West Bengal,1211.44,720.3,7.1,09:00-20:00,UPI|WALLET,1455,SBI,SYNTHETIC
+WK0986,Sunita Verma,independent_service_provider,hi,Pune,Maharashtra,884.07,1079.89,5.8,09:00-20:00,UPI|WALLET,329,SBI,SYNTHETIC
+WK0987,Karthik Yadav,cab_auto_driver,te,Vijayawada,Andhra Pradesh,1692.29,693.77,10.6,06:00-22:00,UPI|WALLET,1106,Yes Bank,SYNTHETIC
+WK0988,Imran Shaik,independent_service_provider,kn,Bengaluru,Karnataka,1675.53,727.78,11.5,09:00-20:00,UPI,914,PNB,SYNTHETIC
+WK0989,Prakash Sharma,independent_service_provider,hi,Pune,Maharashtra,1463.78,682.44,7.8,09:00-20:00,UPI|WALLET|BANK_TRANSFER,1103,IndusInd,SYNTHETIC
+WK0990,Karthik Nair,cab_auto_driver,te,Hyderabad,Telangana,1339.8,761.03,9.5,06:00-22:00,UPI|BANK_TRANSFER,462,SBI,SYNTHETIC
+WK0991,Rajesh Singh,cab_auto_driver,en,Vijayawada,Andhra Pradesh,1949.46,933.79,4.8,06:00-22:00,UPI|BANK_TRANSFER,547,IndusInd,SYNTHETIC
+WK0992,Ravi Murthy,cab_auto_driver,hi,Pune,Maharashtra,1690.32,640.87,7.4,06:00-22:00,UPI|WALLET,450,PNB,SYNTHETIC
+WK0993,Manoj Rao,cab_auto_driver,hi,Mumbai,Maharashtra,1126.64,759.92,10.1,06:00-22:00,UPI,824,SBI,SYNTHETIC
+WK0994,Nikhil Joshi,food_delivery_partner,te,Vijayawada,Andhra Pradesh,1348.23,889.09,8.6,08:00-22:00,UPI|WALLET|BANK_TRANSFER|IMPS,317,SBI,SYNTHETIC
+WK0995,Kavitha Sharma,food_delivery_partner,en,Kolkata,West Bengal,1003.4,788.25,4.6,08:00-22:00,UPI,1156,ICICI,SYNTHETIC
+WK0996,Kavitha Sharma,cab_auto_driver,en,Hyderabad,Telangana,2163.05,684.67,9.1,06:00-22:00,UPI,1037,IndusInd,SYNTHETIC
+WK0997,Salman Gowda,food_delivery_partner,hi,Mumbai,Maharashtra,1529.86,627.01,8.2,08:00-22:00,UPI|WALLET,49,SBI,SYNTHETIC
+WK0998,Shankar Murthy,freelance_platform_worker,en,Mumbai,Maharashtra,1509.21,1223.31,8.5,10:00-21:00,UPI|BANK_TRANSFER|IMPS,537,Axis,SYNTHETIC
+WK0999,Manoj Sharma,cab_auto_driver,te,Hyderabad,Telangana,1436.02,484.55,8.5,06:00-22:00,UPI|WALLET,1084,PNB,SYNTHETIC
+WK1000,Meena Rao,food_delivery_partner,kn,Bengaluru,Karnataka,1451.36,795.72,10.6,08:00-22:00,UPI|BANK_TRANSFER|IMPS,865,ICICI,SYNTHETIC

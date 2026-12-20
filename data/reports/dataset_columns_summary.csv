@@ -1,0 +1,29 @@
+dataset,column,raw_dtype,total_rows,missing_count,missing_pct,mean,std,min,median,max,zero_count,negative_count
+paysim,step,int64,6362620,0,0.0,243.3972,142.332,1.0,239.0,743.0,0.0,0.0
+paysim,type,object,6362620,0,0.0,,,,,,,
+paysim,amount,float64,6362620,0,0.0,179861.9035,603858.184,0.0,75343.67,92445516.64,16.0,0.0
+paysim,nameOrig,object,6362620,0,0.0,,,,,,,
+paysim,oldbalanceOrg,float64,6362620,0,0.0,833883.1041,2888242.4461,0.0,14207.63,59585040.37,2102449.0,0.0
+paysim,newbalanceOrig,float64,6362620,0,0.0,855113.6686,2924048.2732,0.0,0.0,49585040.37,3609566.0,0.0
+paysim,nameDest,object,6362620,0,0.0,,,,,,,
+paysim,oldbalanceDest,float64,6362620,0,0.0,1100701.6665,3399179.8459,0.0,132712.19,356015889.35,2704388.0,0.0
+paysim,newbalanceDest,float64,6362620,0,0.0,1224996.3982,3674128.6534,0.0,214558.03,356179278.92,2439433.0,0.0
+paysim,isFraud,int64,6362620,0,0.0,,,,,,,
+paysim,isFlaggedFraud,int64,6362620,0,0.0,,,,,,,
+upi_transactions_2024,transaction id,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,timestamp,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,transaction type,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,merchant_category,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,amount (INR),int64,250000,0,0.0,1311.756,1848.0555,10.0,629.0,42099.0,0.0,0.0
+upi_transactions_2024,transaction_status,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,sender_age_group,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,receiver_age_group,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,sender_state,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,sender_bank,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,receiver_bank,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,device_type,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,network_type,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,fraud_flag,int64,250000,0,0.0,0.0019,0.0438,0.0,0.0,1.0,249520.0,0.0
+upi_transactions_2024,hour_of_day,int64,250000,0,0.0,14.681,5.1883,0.0,15.0,23.0,3388.0,0.0
+upi_transactions_2024,day_of_week,object,250000,0,0.0,,,,,,,
+upi_transactions_2024,is_weekend,int64,250000,0,0.0,0.2853,0.4516,0.0,0.0,1.0,178663.0,0.0

@@ -1,0 +1,81 @@
+{
+  "split": {
+    "method": "worker_disjoint_75_25",
+    "train_rows": 75020,
+    "test_rows": 24980,
+    "test_positive_rate_pct": 5.58
+  },
+  "target": "fraud_suspicion_label",
+  "results": [
+    {
+      "model": "Deterministic Rules (rules-v1.0)",
+      "precision": 0.6512,
+      "recall": 0.5452,
+      "f1": 0.5935,
+      "false_positive_rate": 0.0173,
+      "tn": 23179,
+      "fp": 407,
+      "fn": 634,
+      "tp": 760
+    },
+    {
+      "model": "Isolation Forest (unsupervised)",
+      "precision": 0.3091,
+      "recall": 0.3257,
+      "f1": 0.3171,
+      "false_positive_rate": 0.043,
+      "tn": 22571,
+      "fp": 1015,
+      "fn": 940,
+      "tp": 454
+    },
+    {
+      "model": "Random Forest (balanced)",
+      "precision": 0.3518,
+      "recall": 0.9756,
+      "f1": 0.5171,
+      "false_positive_rate": 0.1062,
+      "tn": 21080,
+      "fp": 2506,
+      "fn": 34,
+      "tp": 1360
+    },
+    {
+      "model": "XGBoost (scale_pos_weight)",
+      "precision": 0.3603,
+      "recall": 0.9792,
+      "f1": 0.5268,
+      "false_positive_rate": 0.1027,
+      "tn": 21163,
+      "fp": 2423,
+      "fn": 29,
+      "tp": 1365
+    }
+  ],
+  "rf_feature_importance": {
+    "new_recipient_indicator": 0.4282,
+    "transaction_amount_deviation": 0.1919,
+    "recipient_frequency": 0.1291,
+    "is_debit": 0.122,
+    "transactions_in_last_10_minutes": 0.0605,
+    "transactions_in_last_1_hour": 0.0324,
+    "is_pending_failed_reversed": 0.0223,
+    "ist_hour": 0.0073,
+    "unusual_time_indicator": 0.0052,
+    "duplicate_candidate_indicator": 0.0012
+  },
+  "guardrails": {
+    "normal_high_value_count": 636,
+    "rules_fp_on_normal_high_value": 349,
+    "iso_fp_on_normal_high_value": 25,
+    "rf_fp_on_normal_high_value": 423,
+    "xgb_fp_on_normal_high_value": 428,
+    "pending_failed_reversed_count": 1841,
+    "rules_fp_on_pfr": 0
+  },
+  "notes": [
+    "All evaluations use the synthetic gig-worker dataset ONLY (PaySim has simulator full-drain leakage; UPI 2024 fraud_flag is independent noise).",
+    "Do NOT interpret uncalibrated risk scores as fraud probabilities.",
+    "Production/MVP default remains deterministic rules-v1.0 for full explainability and zero false positives on PENDING/FAILED/REVERSED/NORMAL_HIGH_VALUE."
+  ]
+}

@@ -1,0 +1,19 @@
+scenario_type,default_direction,default_status,anomaly_label,fraud_suspicion_label,expected_action,generated_count,pct_of_dataset,rule_description
+NORMAL_INCOME,CREDIT,SUCCESS,0,0,NONE,13709,13.709,"Routine platform settlement, refund, or customer payment inside worker active hours from known sender."
+NORMAL_EXPENSE,DEBIT,SUCCESS,0,0,NONE,14358,14.358,"Routine small merchant payment, recharge, or known P2P expense within normal amount range."
+DELIVERY_INCOME,CREDIT,SUCCESS,0,0,NONE,14468,14.468,Food/parcel delivery payout or customer tip credited by known delivery platform.
+CAB_AUTO_EARNINGS,CREDIT,SUCCESS,0,0,NONE,10652,10.652,Ride-hailing settlement or passenger fare credited during active shift hours.
+FUEL_EXPENSE,DEBIT,SUCCESS,0,0,NONE,10767,10.767,Petrol/diesel/CNG expense at a repeat local fuel station during work hours.
+FOOD_EXPENSE,DEBIT,SUCCESS,0,0,NONE,10044,10.044,"Tea, snack, or meal purchase at a regular vendor during shift breaks."
+UTILITY_PAYMENT,DEBIT,SUCCESS,0,0,NONE,4876,4.876,"Recurring electricity, water, gas, or mobile bill payment to known biller."
+HIGH_VALUE_DEBIT_UNUSUAL,DEBIT,SUCCESS,1,1,VERIFY_WITH_BANK,1455,1.455,"Debit amount >= 4x worker average transaction size, to an unseen recipient or outside routine range."
+NEW_RECIPIENT_PAYMENT,DEBIT,SUCCESS,1,0,REVIEW_TRANSACTION,2941,2.941,Moderate-to-high debit sent to a recipient never seen previously in the worker's history.
+SHORT_INTERVAL_BURST,DEBIT,SUCCESS,1,1,VERIFY_WITH_BANK,2330,2.33,3+ debits occurring within a 10-minute window (velocity burst pattern).
+DUPLICATE_CANDIDATE,DEBIT,SUCCESS,1,0,CHECK_DUPLICATE,897,0.897,"Same worker, amount, and recipient repeated within 5 minutes — possible accidental double debit."
+UNUSUAL_TIMING,DEBIT,SUCCESS,1,0,REVIEW_TRANSACTION,1932,1.932,Debit occurring between 01:00 and 04:59 IST outside the worker's declared active hours.
+PENDING_TRANSACTION,DEBIT,PENDING,0,0,MONITOR_STATUS,2927,2.927,Transaction awaiting settlement confirmation. Pending status alone is NOT fraud.
+FAILED_TRANSACTION,DEBIT,FAILED,0,0,RETRY_OR_CHECK,2955,2.955,Transaction failed (network/bank timeout). Failed status alone is NOT fraud.
+REVERSED_TRANSACTION,DEBIT,REVERSED,0,0,VERIFY_SETTLEMENT,1459,1.459,Previously debited transaction reversed/refunded to source. Represented separately from fraud.
+UNRECOGNIZED_DEBIT_REPORT,DEBIT,SUCCESS,1,1,REPORT_UNAUTHORIZED,983,0.983,Unusual debit to an unknown recipient flagged as unrecognized in synthetic scenario testing.
+SUSPICIOUS_PATTERN_COMBO,DEBIT,SUCCESS,1,1,REPORT_UNAUTHORIZED,827,0.827,Compound anomaly: unusually high amount + unseen recipient + unusual timing / rapid sequence.
+NORMAL_HIGH_VALUE,DEBIT,SUCCESS,0,0,NONE,2420,2.42,"Legitimate high-value debit (rent, vehicle EMI, scheduled repair) to a KNOWN repeat recipient during active hours."

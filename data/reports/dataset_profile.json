@@ -1,0 +1,2102 @@
+{
+  "generated_by": "profile_datasets.py",
+  "workspace_path": "D:\\Paytym_saathi",
+  "datasets": {
+    "paysim": {
+      "meta": {
+        "file_name": "PS_20174392719_1491204439457_log.csv",
+        "full_path": "D:\\Paytym_saathi\\PS_20174392719_1491204439457_log.csv",
+        "extension": ".csv",
+        "file_format": "CSV",
+        "size_bytes": 493534783,
+        "size_mb_decimal": 493.53,
+        "size_mib_binary": 470.67,
+        "encoding_sample": "utf-8",
+        "has_utf8_bom": false,
+        "line_endings": "LF"
+      },
+      "shape": {
+        "rows": 6362620,
+        "columns": 11
+      },
+      "columns": [
+        "step",
+        "type",
+        "amount",
+        "nameOrig",
+        "oldbalanceOrg",
+        "newbalanceOrig",
+        "nameDest",
+        "oldbalanceDest",
+        "newbalanceDest",
+        "isFraud",
+        "isFlaggedFraud"
+      ],
+      "raw_dtypes": {
+        "step": "int64",
+        "type": "object",
+        "amount": "float64",
+        "nameOrig": "object",
+        "oldbalanceOrg": "float64",
+        "newbalanceOrig": "float64",
+        "nameDest": "object",
+        "oldbalanceDest": "float64",
+        "newbalanceDest": "float64",
+        "isFraud": "int64",
+        "isFlaggedFraud": "int64"
+      },
+      "optimized_dtypes": {
+        "step": "int32",
+        "type": "str",
+        "amount": "float64",
+        "nameOrig": "str",
+        "oldbalanceOrg": "float64",
+        "newbalanceOrig": "float64",
+        "nameDest": "str",
+        "oldbalanceDest": "float64",
+        "newbalanceDest": "float64",
+        "isFraud": "int8",
+        "isFlaggedFraud": "int8"
+      },
+      "missing_values": {
+        "step": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "type": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "amount": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "nameOrig": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "oldbalanceOrg": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "newbalanceOrig": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "nameDest": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "oldbalanceDest": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "newbalanceDest": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "isFraud": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "isFlaggedFraud": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "whitespace_empty_strings": {},
+      "duplicates": {
+        "method": "64-bit pandas hash_pandas_object over all columns (chunked, memory-efficient)",
+        "exact_duplicate_rows_est": 0,
+        "duplicate_core_key_step_type_amount_orig_dest_est": 0
+      },
+      "categorical_and_id_summary": {
+        "type": {
+          "CASH_OUT": {
+            "count": 2237500,
+            "pct": 35.1663
+          },
+          "PAYMENT": {
+            "count": 2151495,
+            "pct": 33.8146
+          },
+          "CASH_IN": {
+            "count": 1399284,
+            "pct": 21.9923
+          },
+          "TRANSFER": {
+            "count": 532909,
+            "pct": 8.3756
+          },
+          "DEBIT": {
+            "count": 41432,
+            "pct": 0.6512
+          }
+        },
+        "nameOrig": {
+          "unique_count_hash": 6353307,
+          "repeat_accounts": 9298,
+          "max_txns_per_account": 3,
+          "frequency_distribution": {
+            "1_txn": 6344009,
+            "2_txns": 9283,
+            "3_plus_txns": 15
+          },
+          "prefix_counts": {
+            "C": 6362620
+          }
+        },
+        "nameDest": {
+          "unique_count_hash": 2722362,
+          "repeat_accounts": 459658,
+          "max_txns_per_account": 113,
+          "frequency_distribution": {
+            "1_txn": 2262704,
+            "2_5_txns": 216279,
+            "6_20_txns": 200052,
+            "21_plus_txns": 43327
+          },
+          "prefix_counts": {
+            "C": 4211125,
+            "M": 2151495
+          }
+        }
+      },
+      "numeric_distributions": {
+        "step": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 243.3972,
+          "std": 142.332,
+          "min": 1.0,
+          "max": 743.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 9,
+            "p5": 16,
+            "p25": 156,
+            "p50": 239,
+            "p75": 335,
+            "p95": 490,
+            "p99": 681,
+            "p99.9": 710
+          },
+          "quantiles_method": "exact_histogram"
+        },
+        "amount": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 179861.9035,
+          "std": 603858.184,
+          "min": 0.0,
+          "max": 92445516.64,
+          "zero_count": 16,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 461.89,
+            "p5": 2245.55,
+            "p25": 13354.695,
+            "p50": 75343.67,
+            "p75": 208922.935,
+            "p95": 521335.435,
+            "p99": 1615331.425,
+            "p99.9": 8425422.311
+          },
+          "quantiles_method": "seeded_random_sample_n=317851"
+        },
+        "oldbalanceOrg": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 833883.1041,
+          "std": 2888242.4461,
+          "min": 0.0,
+          "max": 59585040.37,
+          "zero_count": 2102449,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 14207.63,
+            "p75": 107288.07,
+            "p95": 5846333.44,
+            "p99": 16078036.84,
+            "p99.9": 26741634.3365
+          },
+          "quantiles_method": "seeded_random_sample_n=317851"
+        },
+        "newbalanceOrig": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 855113.6686,
+          "std": 2924048.2732,
+          "min": 0.0,
+          "max": 49585040.37,
+          "zero_count": 3609566,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 143595.5,
+            "p95": 6002043.655,
+            "p99": 16251516.485,
+            "p99.9": 26890519.7675
+          },
+          "quantiles_method": "seeded_random_sample_n=317851"
+        },
+        "oldbalanceDest": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 1100701.6665,
+          "std": 3399179.8459,
+          "min": 0.0,
+          "max": 356015889.35,
+          "zero_count": 2704388,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 132712.19,
+            "p75": 946610.67,
+            "p95": 5139277.3,
+            "p99": 12420122.595,
+            "p99.9": 34701343.8165
+          },
+          "quantiles_method": "seeded_random_sample_n=317851"
+        },
+        "newbalanceDest": {
+          "count_non_null": 6362620,
+          "null_count": 0,
+          "mean": 1224996.3982,
+          "std": 3674128.6534,
+          "min": 0.0,
+          "max": 356179278.92,
+          "zero_count": 2439433,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 214558.03,
+            "p75": 1115502.685,
+            "p95": 5511934.66,
+            "p99": 13236994.375,
+            "p99.9": 40162547.0925
+          },
+          "quantiles_method": "seeded_random_sample_n=317851"
+        }
+      },
+      "step_coverage": {
+        "min_step": 1,
+        "max_step": 743,
+        "unique_steps": 743,
+        "missing_steps_count": 0,
+        "missing_steps_sample": [],
+        "approx_days": 30.96
+      },
+      "class_distribution": {
+        "isFraud": {
+          "0": {
+            "count": 6354407,
+            "pct": 99.870918
+          },
+          "1": {
+            "count": 8213,
+            "pct": 0.129082
+          }
+        },
+        "isFlaggedFraud": {
+          "0": {
+            "count": 6362604,
+            "pct": 99.999749
+          },
+          "1": {
+            "count": 16,
+            "pct": 0.000251
+          }
+        },
+        "fraud_vs_flagged_crosstab": {
+          "isFraud=0_isFlagged=0": 6354407,
+          "isFraud=1_isFlagged=0": 8197,
+          "isFraud=1_isFlagged=1": 16
+        },
+        "by_transaction_type": {
+          "CASH_IN": {
+            "total": 1399284,
+            "pct_of_dataset": 21.9923,
+            "fraud_count": 0,
+            "fraud_rate_pct": 0.0,
+            "flagged_fraud_count": 0
+          },
+          "CASH_OUT": {
+            "total": 2237500,
+            "pct_of_dataset": 35.1663,
+            "fraud_count": 4116,
+            "fraud_rate_pct": 0.184,
+            "flagged_fraud_count": 0
+          },
+          "DEBIT": {
+            "total": 41432,
+            "pct_of_dataset": 0.6512,
+            "fraud_count": 0,
+            "fraud_rate_pct": 0.0,
+            "flagged_fraud_count": 0
+          },
+          "PAYMENT": {
+            "total": 2151495,
+            "pct_of_dataset": 33.8146,
+            "fraud_count": 0,
+            "fraud_rate_pct": 0.0,
+            "flagged_fraud_count": 0
+          },
+          "TRANSFER": {
+            "total": 532909,
+            "pct_of_dataset": 8.3756,
+            "fraud_count": 4097,
+            "fraud_rate_pct": 0.7688,
+            "flagged_fraud_count": 16
+          }
+        },
+        "amount_by_fraud_label": {
+          "isFraud_1": {
+            "count_non_null": 8213,
+            "null_count": 0,
+            "mean": 1467967.2991,
+            "std": 2404106.574,
+            "min": 0.0,
+            "max": 10000000.0,
+            "zero_count": 16,
+            "negative_count": 0,
+            "quantiles": {
+              "p1": 1842.0,
+              "p5": 17484.29,
+              "p25": 127091.33,
+              "p50": 441423.44,
+              "p75": 1517771.48,
+              "p95": 8006429.04,
+              "p99": 10000000.0,
+              "p99.9": 10000000.0
+            },
+            "quantiles_method": "exact_all_fraud_rows"
+          },
+          "isFraud_0": {
+            "count_non_null": 6354407,
+            "null_count": 0,
+            "mean": 178197.0417,
+            "std": 596236.9344,
+            "min": 0.01,
+            "max": 92445516.64,
+            "zero_count": 0,
+            "negative_count": 0
+          },
+          "isFlaggedFraud_1": {
+            "count_non_null": 16,
+            "null_count": 0,
+            "mean": 4861597.7306,
+            "std": 3459057.3819,
+            "min": 353874.22,
+            "max": 10000000.0,
+            "zero_count": 0,
+            "negative_count": 0
+          }
+        }
+      },
+      "data_quality_checks": {
+        "amount_eq_10M_cap": 3207,
+        "dest_both_balances_zero_amt_gt_0": 2317276,
+        "dest_is_merchant_M": 2151495,
+        "dest_merchant_nonzero_new_bal": 0,
+        "dest_merchant_nonzero_old_bal": 0,
+        "dest_nonM_balance_mismatch_add_gt_0_01": 2037152,
+        "dest_nonM_both_zero_amt_gt_0": 165781,
+        "flagged_transfer_amt_gt_200k": 16,
+        "fraud_amount_eq_10M_cap": 287,
+        "fraud_amount_gt_10M": 0,
+        "fraud_dest_both_zero": 4076,
+        "fraud_full_drain_orig": 8024,
+        "non_cashin_amount_gt_oldbalanceOrg": 3601543,
+        "non_cashin_amount_gt_oldbalanceOrg_newbal_zero": 3601541,
+        "nonfraud_amount_gt_10M": 2443,
+        "nonfraud_full_drain_orig": 0,
+        "orig_balance_mismatch_fraud": 45,
+        "orig_balance_mismatch_gt_0_01": 3779503,
+        "orig_both_balances_zero_amt_gt_0": 2088969,
+        "self_transfer_orig_eq_dest": 0,
+        "transfer_amt_gt_200k": 409110
+      },
+      "sample_rows": [
+        {
+          "step": 1,
+          "type": "PAYMENT",
+          "amount": 9839.64,
+          "nameOrig": "C1231006815",
+          "oldbalanceOrg": 170136.0,
+          "newbalanceOrig": 160296.36,
+          "nameDest": "M1979787155",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 0,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "PAYMENT",
+          "amount": 1864.28,
+          "nameOrig": "C1666544295",
+          "oldbalanceOrg": 21249.0,
+          "newbalanceOrig": 19384.72,
+          "nameDest": "M2044282225",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 0,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "TRANSFER",
+          "amount": 181.0,
+          "nameOrig": "C1305486145",
+          "oldbalanceOrg": 181.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C553264065",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "CASH_OUT",
+          "amount": 181.0,
+          "nameOrig": "C840083671",
+          "oldbalanceOrg": 181.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C38997010",
+          "oldbalanceDest": 21182.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "PAYMENT",
+          "amount": 11668.14,
+          "nameOrig": "C2048537720",
+          "oldbalanceOrg": 41554.0,
+          "newbalanceOrig": 29885.86,
+          "nameDest": "M1230701703",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 0,
+          "isFlaggedFraud": 0
+        }
+      ],
+      "fraud_sample_rows": [
+        {
+          "step": 1,
+          "type": "TRANSFER",
+          "amount": 181.0,
+          "nameOrig": "C1305486145",
+          "oldbalanceOrg": 181.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C553264065",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "CASH_OUT",
+          "amount": 181.0,
+          "nameOrig": "C840083671",
+          "oldbalanceOrg": 181.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C38997010",
+          "oldbalanceDest": 21182.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "TRANSFER",
+          "amount": 2806.0,
+          "nameOrig": "C1420196421",
+          "oldbalanceOrg": 2806.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C972765878",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "CASH_OUT",
+          "amount": 2806.0,
+          "nameOrig": "C2101527076",
+          "oldbalanceOrg": 2806.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C1007251739",
+          "oldbalanceDest": 26202.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        },
+        {
+          "step": 1,
+          "type": "TRANSFER",
+          "amount": 20128.0,
+          "nameOrig": "C137533655",
+          "oldbalanceOrg": 20128.0,
+          "newbalanceOrig": 0.0,
+          "nameDest": "C1848415041",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 0
+        }
+      ],
+      "flagged_sample_rows": [
+        {
+          "step": 212,
+          "type": "TRANSFER",
+          "amount": 4953893.08,
+          "nameOrig": "C728984460",
+          "oldbalanceOrg": 4953893.08,
+          "newbalanceOrig": 4953893.08,
+          "nameDest": "C639921569",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 1
+        },
+        {
+          "step": 250,
+          "type": "TRANSFER",
+          "amount": 1343002.08,
+          "nameOrig": "C1100582606",
+          "oldbalanceOrg": 1343002.08,
+          "newbalanceOrig": 1343002.08,
+          "nameDest": "C1147517658",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 1
+        },
+        {
+          "step": 279,
+          "type": "TRANSFER",
+          "amount": 536624.41,
+          "nameOrig": "C1035541766",
+          "oldbalanceOrg": 536624.41,
+          "newbalanceOrig": 536624.41,
+          "nameDest": "C1100697970",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 1
+        },
+        {
+          "step": 387,
+          "type": "TRANSFER",
+          "amount": 4892193.09,
+          "nameOrig": "C908544136",
+          "oldbalanceOrg": 4892193.09,
+          "newbalanceOrig": 4892193.09,
+          "nameDest": "C891140444",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 1
+        },
+        {
+          "step": 425,
+          "type": "TRANSFER",
+          "amount": 10000000.0,
+          "nameOrig": "C689608084",
+          "oldbalanceOrg": 19585040.37,
+          "newbalanceOrig": 19585040.37,
+          "nameDest": "C1392803603",
+          "oldbalanceDest": 0.0,
+          "newbalanceDest": 0.0,
+          "isFraud": 1,
+          "isFlaggedFraud": 1
+        }
+      ],
+      "quantile_sample_rows": 317851
+    },
+    "upi_transactions_2024": {
+      "meta": {
+        "file_name": "upi_transactions_2024.csv",
+        "full_path": "D:\\Paytym_saathi\\upi_transactions_2024.csv",
+        "extension": ".csv",
+        "file_format": "CSV",
+        "size_bytes": 29811789,
+        "size_mb_decimal": 29.81,
+        "size_mib_binary": 28.43,
+        "encoding_sample": "utf-8",
+        "has_utf8_bom": false,
+        "line_endings": "LF"
+      },
+      "shape": {
+        "rows": 250000,
+        "columns": 17
+      },
+      "columns": [
+        "transaction id",
+        "timestamp",
+        "transaction type",
+        "merchant_category",
+        "amount (INR)",
+        "transaction_status",
+        "sender_age_group",
+        "receiver_age_group",
+        "sender_state",
+        "sender_bank",
+        "receiver_bank",
+        "device_type",
+        "network_type",
+        "fraud_flag",
+        "hour_of_day",
+        "day_of_week",
+        "is_weekend"
+      ],
+      "column_naming_issues": [
+        "transaction id",
+        "transaction type",
+        "amount (INR)"
+      ],
+      "raw_dtypes": {
+        "transaction id": "object",
+        "timestamp": "object",
+        "transaction type": "object",
+        "merchant_category": "object",
+        "amount (INR)": "int64",
+        "transaction_status": "object",
+        "sender_age_group": "object",
+        "receiver_age_group": "object",
+        "sender_state": "object",
+        "sender_bank": "object",
+        "receiver_bank": "object",
+        "device_type": "object",
+        "network_type": "object",
+        "fraud_flag": "int64",
+        "hour_of_day": "int64",
+        "day_of_week": "object",
+        "is_weekend": "int64"
+      },
+      "missing_values": {
+        "transaction id": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "timestamp": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "transaction type": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "merchant_category": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "amount (INR)": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "transaction_status": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "sender_age_group": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "receiver_age_group": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "sender_state": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "sender_bank": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "receiver_bank": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "device_type": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "network_type": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "fraud_flag": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "hour_of_day": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "day_of_week": {
+          "count": 0,
+          "pct": 0.0
+        },
+        "is_weekend": {
+          "count": 0,
+          "pct": 0.0
+        }
+      },
+      "whitespace_empty_strings": {},
+      "leading_trailing_whitespace": {},
+      "duplicates": {
+        "exact_duplicate_rows": 0,
+        "duplicate_transaction_id": 0,
+        "duplicate_core_fields": 0
+      },
+      "transaction_id_check": {
+        "matches_TXN_10digits": 250000,
+        "total_rows": 250000,
+        "min_id": "TXN0000000001",
+        "max_id": "TXN0000250000",
+        "strictly_sequential_from_1": true
+      },
+      "timestamp_analysis": {
+        "parse_errors": 0,
+        "min_timestamp": "2024-01-01 00:05:10",
+        "max_timestamp": "2024-12-30 23:55:40",
+        "unique_dates": 365,
+        "expected_calendar_days_in_span": 365,
+        "month_distribution": {
+          "2024-01": 21221,
+          "2024-02": 19759,
+          "2024-03": 21234,
+          "2024-04": 20536,
+          "2024-05": 21333,
+          "2024-06": 20628,
+          "2024-07": 21207,
+          "2024-08": 21231,
+          "2024-09": 20597,
+          "2024-10": 21252,
+          "2024-11": 20366,
+          "2024-12": 20636
+        },
+        "hour_of_day_mismatch": 0,
+        "day_of_week_mismatch": 0,
+        "is_weekend_mismatch": 0
+      },
+      "categorical_summary": {
+        "transaction type": {
+          "unique_count": 4,
+          "values": {
+            "P2P": {
+              "count": 112445,
+              "pct": 44.978
+            },
+            "P2M": {
+              "count": 87660,
+              "pct": 35.064
+            },
+            "Bill Payment": {
+              "count": 37368,
+              "pct": 14.9472
+            },
+            "Recharge": {
+              "count": 12527,
+              "pct": 5.0108
+            }
+          }
+        },
+        "merchant_category": {
+          "unique_count": 10,
+          "values": {
+            "Grocery": {
+              "count": 49966,
+              "pct": 19.9864
+            },
+            "Food": {
+              "count": 37464,
+              "pct": 14.9856
+            },
+            "Shopping": {
+              "count": 29872,
+              "pct": 11.9488
+            },
+            "Fuel": {
+              "count": 25063,
+              "pct": 10.0252
+            },
+            "Other": {
+              "count": 24828,
+              "pct": 9.9312
+            },
+            "Utilities": {
+              "count": 22338,
+              "pct": 8.9352
+            },
+            "Transport": {
+              "count": 20105,
+              "pct": 8.042
+            },
+            "Entertainment": {
+              "count": 20103,
+              "pct": 8.0412
+            },
+            "Healthcare": {
+              "count": 12663,
+              "pct": 5.0652
+            },
+            "Education": {
+              "count": 7598,
+              "pct": 3.0392
+            }
+          }
+        },
+        "transaction_status": {
+          "unique_count": 2,
+          "values": {
+            "SUCCESS": {
+              "count": 237624,
+              "pct": 95.0496
+            },
+            "FAILED": {
+              "count": 12376,
+              "pct": 4.9504
+            }
+          }
+        },
+        "sender_age_group": {
+          "unique_count": 5,
+          "values": {
+            "26-35": {
+              "count": 87432,
+              "pct": 34.9728
+            },
+            "36-45": {
+              "count": 62873,
+              "pct": 25.1492
+            },
+            "18-25": {
+              "count": 62345,
+              "pct": 24.938
+            },
+            "46-55": {
+              "count": 24841,
+              "pct": 9.9364
+            },
+            "56+": {
+              "count": 12509,
+              "pct": 5.0036
+            }
+          }
+        },
+        "receiver_age_group": {
+          "unique_count": 5,
+          "values": {
+            "26-35": {
+              "count": 87864,
+              "pct": 35.1456
+            },
+            "18-25": {
+              "count": 62611,
+              "pct": 25.0444
+            },
+            "36-45": {
+              "count": 62151,
+              "pct": 24.8604
+            },
+            "46-55": {
+              "count": 24823,
+              "pct": 9.9292
+            },
+            "56+": {
+              "count": 12551,
+              "pct": 5.0204
+            }
+          }
+        },
+        "sender_state": {
+          "unique_count": 10,
+          "values": {
+            "Maharashtra": {
+              "count": 37427,
+              "pct": 14.9708
+            },
+            "Uttar Pradesh": {
+              "count": 30125,
+              "pct": 12.05
+            },
+            "Karnataka": {
+              "count": 29756,
+              "pct": 11.9024
+            },
+            "Tamil Nadu": {
+              "count": 25367,
+              "pct": 10.1468
+            },
+            "Delhi": {
+              "count": 24870,
+              "pct": 9.948
+            },
+            "Telangana": {
+              "count": 22435,
+              "pct": 8.974
+            },
+            "Gujarat": {
+              "count": 20061,
+              "pct": 8.0244
+            },
+            "Andhra Pradesh": {
+              "count": 20006,
+              "pct": 8.0024
+            },
+            "Rajasthan": {
+              "count": 19981,
+              "pct": 7.9924
+            },
+            "West Bengal": {
+              "count": 19972,
+              "pct": 7.9888
+            }
+          }
+        },
+        "sender_bank": {
+          "unique_count": 8,
+          "values": {
+            "SBI": {
+              "count": 62693,
+              "pct": 25.0772
+            },
+            "HDFC": {
+              "count": 37485,
+              "pct": 14.994
+            },
+            "ICICI": {
+              "count": 29769,
+              "pct": 11.9076
+            },
+            "IndusInd": {
+              "count": 25173,
+              "pct": 10.0692
+            },
+            "Axis": {
+              "count": 25042,
+              "pct": 10.0168
+            },
+            "PNB": {
+              "count": 24946,
+              "pct": 9.9784
+            },
+            "Yes Bank": {
+              "count": 24860,
+              "pct": 9.944
+            },
+            "Kotak": {
+              "count": 20032,
+              "pct": 8.0128
+            }
+          }
+        },
+        "receiver_bank": {
+          "unique_count": 8,
+          "values": {
+            "SBI": {
+              "count": 62378,
+              "pct": 24.9512
+            },
+            "HDFC": {
+              "count": 37651,
+              "pct": 15.0604
+            },
+            "ICICI": {
+              "count": 29944,
+              "pct": 11.9776
+            },
+            "IndusInd": {
+              "count": 25086,
+              "pct": 10.0344
+            },
+            "Yes Bank": {
+              "count": 25009,
+              "pct": 10.0036
+            },
+            "Axis": {
+              "count": 24992,
+              "pct": 9.9968
+            },
+            "PNB": {
+              "count": 24802,
+              "pct": 9.9208
+            },
+            "Kotak": {
+              "count": 20138,
+              "pct": 8.0552
+            }
+          }
+        },
+        "device_type": {
+          "unique_count": 3,
+          "values": {
+            "Android": {
+              "count": 187777,
+              "pct": 75.1108
+            },
+            "iOS": {
+              "count": 49613,
+              "pct": 19.8452
+            },
+            "Web": {
+              "count": 12610,
+              "pct": 5.044
+            }
+          }
+        },
+        "network_type": {
+          "unique_count": 4,
+          "values": {
+            "4G": {
+              "count": 149813,
+              "pct": 59.9252
+            },
+            "5G": {
+              "count": 62582,
+              "pct": 25.0328
+            },
+            "WiFi": {
+              "count": 25134,
+              "pct": 10.0536
+            },
+            "3G": {
+              "count": 12471,
+              "pct": 4.9884
+            }
+          }
+        },
+        "day_of_week": {
+          "unique_count": 7,
+          "values": {
+            "Monday": {
+              "count": 36495,
+              "pct": 14.598
+            },
+            "Sunday": {
+              "count": 36003,
+              "pct": 14.4012
+            },
+            "Wednesday": {
+              "count": 35700,
+              "pct": 14.28
+            },
+            "Tuesday": {
+              "count": 35540,
+              "pct": 14.216
+            },
+            "Friday": {
+              "count": 35496,
+              "pct": 14.1984
+            },
+            "Thursday": {
+              "count": 35432,
+              "pct": 14.1728
+            },
+            "Saturday": {
+              "count": 35334,
+              "pct": 14.1336
+            }
+          }
+        },
+        "is_weekend": {
+          "unique_count": 2,
+          "values": {
+            "0": {
+              "count": 178663,
+              "pct": 71.4652
+            },
+            "1": {
+              "count": 71337,
+              "pct": 28.5348
+            }
+          }
+        },
+        "hour_of_day": {
+          "unique_count": 24,
+          "values": {
+            "19": {
+              "count": 21232,
+              "pct": 8.4928
+            },
+            "18": {
+              "count": 20064,
+              "pct": 8.0256
+            },
+            "20": {
+              "count": 18506,
+              "pct": 7.4024
+            },
+            "17": {
+              "count": 18340,
+              "pct": 7.336
+            },
+            "12": {
+              "count": 17516,
+              "pct": 7.0064
+            },
+            "11": {
+              "count": 16328,
+              "pct": 6.5312
+            },
+            "21": {
+              "count": 16253,
+              "pct": 6.5012
+            },
+            "13": {
+              "count": 15038,
+              "pct": 6.0152
+            },
+            "16": {
+              "count": 13992,
+              "pct": 5.5968
+            },
+            "10": {
+              "count": 13904,
+              "pct": 5.5616
+            },
+            "15": {
+              "count": 12624,
+              "pct": 5.0496
+            },
+            "14": {
+              "count": 11472,
+              "pct": 4.5888
+            },
+            "9": {
+              "count": 10450,
+              "pct": 4.18
+            },
+            "22": {
+              "count": 9364,
+              "pct": 3.7456
+            },
+            "8": {
+              "count": 8349,
+              "pct": 3.3396
+            },
+            "23": {
+              "count": 5817,
+              "pct": 2.3268
+            },
+            "7": {
+              "count": 5630,
+              "pct": 2.252
+            },
+            "6": {
+              "count": 3501,
+              "pct": 1.4004
+            },
+            "0": {
+              "count": 3388,
+              "pct": 1.3552
+            },
+            "1": {
+              "count": 2244,
+              "pct": 0.8976
+            },
+            "5": {
+              "count": 1742,
+              "pct": 0.6968
+            },
+            "2": {
+              "count": 1685,
+              "pct": 0.674
+            },
+            "3": {
+              "count": 1314,
+              "pct": 0.5256
+            },
+            "4": {
+              "count": 1247,
+              "pct": 0.4988
+            }
+          }
+        },
+        "fraud_flag": {
+          "unique_count": 2,
+          "values": {
+            "0": {
+              "count": 249520,
+              "pct": 99.808
+            },
+            "1": {
+              "count": 480,
+              "pct": 0.192
+            }
+          }
+        }
+      },
+      "numeric_distributions": {
+        "amount (INR)": {
+          "count_non_null": 250000,
+          "null_count": 0,
+          "mean": 1311.756,
+          "std": 1848.0555,
+          "min": 10.0,
+          "max": 42099.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 48.0,
+            "p5": 97.0,
+            "p25": 288.0,
+            "p50": 629.0,
+            "p75": 1596.0,
+            "p95": 4687.05,
+            "p99": 9003.01,
+            "p99.9": 16698.016
+          },
+          "quantiles_method": "exact"
+        },
+        "hour_of_day": {
+          "count_non_null": 250000,
+          "null_count": 0,
+          "mean": 14.681,
+          "std": 5.1883,
+          "min": 0.0,
+          "max": 23.0,
+          "zero_count": 3388,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 6.0,
+            "p25": 11.0,
+            "p50": 15.0,
+            "p75": 19.0,
+            "p95": 22.0,
+            "p99": 23.0,
+            "p99.9": 23.0
+          },
+          "quantiles_method": "exact"
+        },
+        "is_weekend": {
+          "count_non_null": 250000,
+          "null_count": 0,
+          "mean": 0.2853,
+          "std": 0.4516,
+          "min": 0.0,
+          "max": 1.0,
+          "zero_count": 178663,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 1.0,
+            "p95": 1.0,
+            "p99": 1.0,
+            "p99.9": 1.0
+          },
+          "quantiles_method": "exact"
+        },
+        "fraud_flag": {
+          "count_non_null": 250000,
+          "null_count": 0,
+          "mean": 0.0019,
+          "std": 0.0438,
+          "min": 0.0,
+          "max": 1.0,
+          "zero_count": 249520,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 0.0,
+            "p5": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p95": 0.0,
+            "p99": 0.0,
+            "p99.9": 1.0
+          },
+          "quantiles_method": "exact"
+        }
+      },
+      "amount_is_all_integers": true,
+      "class_distribution": {
+        "fraud_flag": {
+          "0": {
+            "count": 249520,
+            "pct": 99.808
+          },
+          "1": {
+            "count": 480,
+            "pct": 0.192
+          }
+        },
+        "by_transaction_status": {
+          "FAILED": {
+            "total": 12376,
+            "fraud_0": 12355,
+            "fraud_1": 21,
+            "fraud_rate_pct": 0.1697
+          },
+          "SUCCESS": {
+            "total": 237624,
+            "fraud_0": 237165,
+            "fraud_1": 459,
+            "fraud_rate_pct": 0.1932
+          }
+        },
+        "by_transaction_type": {
+          "Bill Payment": {
+            "total": 37368,
+            "fraud_0": 37291,
+            "fraud_1": 77,
+            "fraud_rate_pct": 0.2061
+          },
+          "P2M": {
+            "total": 87660,
+            "fraud_0": 87493,
+            "fraud_1": 167,
+            "fraud_rate_pct": 0.1905
+          },
+          "P2P": {
+            "total": 112445,
+            "fraud_0": 112239,
+            "fraud_1": 206,
+            "fraud_rate_pct": 0.1832
+          },
+          "Recharge": {
+            "total": 12527,
+            "fraud_0": 12497,
+            "fraud_1": 30,
+            "fraud_rate_pct": 0.2395
+          }
+        },
+        "by_merchant_category": {
+          "Education": {
+            "total": 7598,
+            "fraud_0": 7582,
+            "fraud_1": 16,
+            "fraud_rate_pct": 0.2106
+          },
+          "Entertainment": {
+            "total": 20103,
+            "fraud_0": 20063,
+            "fraud_1": 40,
+            "fraud_rate_pct": 0.199
+          },
+          "Food": {
+            "total": 37464,
+            "fraud_0": 37391,
+            "fraud_1": 73,
+            "fraud_rate_pct": 0.1949
+          },
+          "Fuel": {
+            "total": 25063,
+            "fraud_0": 25015,
+            "fraud_1": 48,
+            "fraud_rate_pct": 0.1915
+          },
+          "Grocery": {
+            "total": 49966,
+            "fraud_0": 49872,
+            "fraud_1": 94,
+            "fraud_rate_pct": 0.1881
+          },
+          "Healthcare": {
+            "total": 12663,
+            "fraud_0": 12642,
+            "fraud_1": 21,
+            "fraud_rate_pct": 0.1658
+          },
+          "Other": {
+            "total": 24828,
+            "fraud_0": 24778,
+            "fraud_1": 50,
+            "fraud_rate_pct": 0.2014
+          },
+          "Shopping": {
+            "total": 29872,
+            "fraud_0": 29810,
+            "fraud_1": 62,
+            "fraud_rate_pct": 0.2076
+          },
+          "Transport": {
+            "total": 20105,
+            "fraud_0": 20062,
+            "fraud_1": 43,
+            "fraud_rate_pct": 0.2139
+          },
+          "Utilities": {
+            "total": 22338,
+            "fraud_0": 22305,
+            "fraud_1": 33,
+            "fraud_rate_pct": 0.1477
+          }
+        },
+        "by_device_type": {
+          "Android": {
+            "total": 187777,
+            "fraud_0": 187413,
+            "fraud_1": 364,
+            "fraud_rate_pct": 0.1938
+          },
+          "Web": {
+            "total": 12610,
+            "fraud_0": 12584,
+            "fraud_1": 26,
+            "fraud_rate_pct": 0.2062
+          },
+          "iOS": {
+            "total": 49613,
+            "fraud_0": 49523,
+            "fraud_1": 90,
+            "fraud_rate_pct": 0.1814
+          }
+        },
+        "by_network_type": {
+          "3G": {
+            "total": 12471,
+            "fraud_0": 12447,
+            "fraud_1": 24,
+            "fraud_rate_pct": 0.1924
+          },
+          "4G": {
+            "total": 149813,
+            "fraud_0": 149531,
+            "fraud_1": 282,
+            "fraud_rate_pct": 0.1882
+          },
+          "5G": {
+            "total": 62582,
+            "fraud_0": 62467,
+            "fraud_1": 115,
+            "fraud_rate_pct": 0.1838
+          },
+          "WiFi": {
+            "total": 25134,
+            "fraud_0": 25075,
+            "fraud_1": 59,
+            "fraud_rate_pct": 0.2347
+          }
+        },
+        "by_is_weekend": {
+          "0": {
+            "total": 178663,
+            "fraud_0": 178326,
+            "fraud_1": 337,
+            "fraud_rate_pct": 0.1886
+          },
+          "1": {
+            "total": 71337,
+            "fraud_0": 71194,
+            "fraud_1": 143,
+            "fraud_rate_pct": 0.2005
+          }
+        },
+        "by_sender_age_group": {
+          "18-25": {
+            "total": 62345,
+            "fraud_0": 62202,
+            "fraud_1": 143,
+            "fraud_rate_pct": 0.2294
+          },
+          "26-35": {
+            "total": 87432,
+            "fraud_0": 87269,
+            "fraud_1": 163,
+            "fraud_rate_pct": 0.1864
+          },
+          "36-45": {
+            "total": 62873,
+            "fraud_0": 62757,
+            "fraud_1": 116,
+            "fraud_rate_pct": 0.1845
+          },
+          "46-55": {
+            "total": 24841,
+            "fraud_0": 24810,
+            "fraud_1": 31,
+            "fraud_rate_pct": 0.1248
+          },
+          "56+": {
+            "total": 12509,
+            "fraud_0": 12482,
+            "fraud_1": 27,
+            "fraud_rate_pct": 0.2158
+          }
+        },
+        "amount_by_fraud_flag": {
+          "fraud_flag_1": {
+            "count_non_null": 480,
+            "null_count": 0,
+            "mean": 1499.2313,
+            "std": 2238.3727,
+            "min": 28.0,
+            "max": 17718.0,
+            "zero_count": 0,
+            "negative_count": 0,
+            "quantiles": {
+              "p1": 49.79,
+              "p5": 94.9,
+              "p25": 260.0,
+              "p50": 618.5,
+              "p75": 1673.5,
+              "p95": 5496.95,
+              "p99": 11562.24,
+              "p99.9": 16251.302
+            },
+            "quantiles_method": "exact"
+          },
+          "fraud_flag_0": {
+            "count_non_null": 249520,
+            "null_count": 0,
+            "mean": 1311.3954,
+            "std": 1847.2069,
+            "min": 10.0,
+            "max": 42099.0,
+            "zero_count": 0,
+            "negative_count": 0,
+            "quantiles": {
+              "p1": 48.0,
+              "p5": 97.0,
+              "p25": 288.0,
+              "p50": 629.0,
+              "p75": 1596.0,
+              "p95": 4685.0,
+              "p99": 9000.62,
+              "p99.9": 16694.367
+            },
+            "quantiles_method": "exact"
+          }
+        }
+      },
+      "amount_by_status": {
+        "FAILED": {
+          "count_non_null": 12376,
+          "null_count": 0,
+          "mean": 1354.0075,
+          "std": 1974.4251,
+          "min": 13.0,
+          "max": 42099.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 47.0,
+            "p5": 99.0,
+            "p25": 287.0,
+            "p50": 636.0,
+            "p75": 1636.25,
+            "p95": 4858.25,
+            "p99": 9294.25,
+            "p99.9": 19281.875
+          },
+          "quantiles_method": "exact"
+        },
+        "SUCCESS": {
+          "count_non_null": 237624,
+          "null_count": 0,
+          "mean": 1309.5555,
+          "std": 1841.2097,
+          "min": 10.0,
+          "max": 41210.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 48.0,
+            "p5": 97.0,
+            "p25": 288.0,
+            "p50": 628.0,
+            "p75": 1594.0,
+            "p95": 4680.0,
+            "p99": 8976.0,
+            "p99.9": 16627.377
+          },
+          "quantiles_method": "exact"
+        }
+      },
+      "amount_by_transaction_type": {
+        "Bill Payment": {
+          "count_non_null": 37368,
+          "null_count": 0,
+          "mean": 1308.4924,
+          "std": 1826.559,
+          "min": 10.0,
+          "max": 41210.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 47.0,
+            "p5": 96.0,
+            "p25": 286.0,
+            "p50": 629.0,
+            "p75": 1600.0,
+            "p95": 4626.0,
+            "p99": 8964.98,
+            "p99.9": 16282.263
+          },
+          "quantiles_method": "exact"
+        },
+        "P2M": {
+          "count_non_null": 87660,
+          "null_count": 0,
+          "mean": 1320.0726,
+          "std": 1856.6319,
+          "min": 12.0,
+          "max": 30112.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 47.0,
+            "p5": 97.0,
+            "p25": 291.0,
+            "p50": 632.0,
+            "p75": 1609.0,
+            "p95": 4721.05,
+            "p99": 8999.82,
+            "p99.9": 16773.705
+          },
+          "quantiles_method": "exact"
+        },
+        "P2P": {
+          "count_non_null": 112445,
+          "null_count": 0,
+          "mean": 1308.6811,
+          "std": 1846.5586,
+          "min": 10.0,
+          "max": 42099.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 48.0,
+            "p5": 98.0,
+            "p25": 287.0,
+            "p50": 628.0,
+            "p75": 1588.0,
+            "p95": 4696.0,
+            "p99": 9052.24,
+            "p99.9": 16521.78
+          },
+          "quantiles_method": "exact"
+        },
+        "Recharge": {
+          "count_non_null": 12527,
+          "null_count": 0,
+          "mean": 1290.8957,
+          "std": 1864.7283,
+          "min": 17.0,
+          "max": 37263.0,
+          "zero_count": 0,
+          "negative_count": 0,
+          "quantiles": {
+            "p1": 50.0,
+            "p5": 100.0,
+            "p25": 284.0,
+            "p50": 618.0,
+            "p75": 1566.5,
+            "p95": 4507.1,
+            "p99": 8915.68,
+            "p99.9": 18646.042
+          },
+          "quantiles_method": "exact"
+        }
+      },
+      "amount_by_merchant_category": {
+        "Education": {
+          "count": 7598,
+          "mean": 5094.02,
+          "std": 4489.11,
+          "median": 3670.0,
+          "max": 42099
+        },
+        "Entertainment": {
+          "count": 20103,
+          "mean": 413.33,
+          "std": 346.1,
+          "median": 294.0,
+          "max": 5289
+        },
+        "Food": {
+          "count": 37464,
+          "mean": 531.69,
+          "std": 551.61,
+          "median": 332.0,
+          "max": 6409
+        },
+        "Fuel": {
+          "count": 25063,
+          "mean": 1555.38,
+          "std": 1276.25,
+          "median": 1037.0,
+          "max": 8468
+        },
+        "Grocery": {
+          "count": 49966,
+          "mean": 1166.35,
+          "std": 1041.76,
+          "median": 821.0,
+          "max": 9611
+        },
+        "Healthcare": {
+          "count": 12663,
+          "mean": 542.85,
+          "std": 502.54,
+          "median": 384.0,
+          "max": 8485
+        },
+        "Other": {
+          "count": 24828,
+          "mean": 848.78,
+          "std": 808.72,
+          "median": 615.0,
+          "max": 19289
+        },
+        "Shopping": {
+          "count": 29872,
+          "mean": 2573.09,
+          "std": 2617.67,
+          "median": 1564.0,
+          "max": 27259
+        },
+        "Transport": {
+          "count": 20105,
+          "mean": 308.0,
+          "std": 325.22,
+          "median": 189.0,
+          "max": 5171
+        },
+        "Utilities": {
+          "count": 22338,
+          "mean": 2361.11,
+          "std": 2221.03,
+          "median": 1863.5,
+          "max": 30351
+        }
+      },
+      "transaction_type_vs_status": {
+        "FAILED": {
+          "Bill Payment": 1824,
+          "P2M": 4339,
+          "P2P": 5575,
+          "Recharge": 638
+        },
+        "SUCCESS": {
+          "Bill Payment": 35544,
+          "P2M": 83321,
+          "P2P": 106870,
+          "Recharge": 11889
+        }
+      },
+      "semantic_checks": {
+        "p2p_with_merchant_category_count": 112445,
+        "p2p_with_merchant_category_pct": 100.0,
+        "sender_bank_eq_receiver_bank_count": 36321,
+        "sender_bank_eq_receiver_bank_pct": 14.53,
+        "receiver_age_group_null_by_tx_type": {
+          "Bill Payment": 0,
+          "P2M": 0,
+          "P2P": 0,
+          "Recharge": 0
+        },
+        "merchant_category_null_by_tx_type": {
+          "Bill Payment": 0,
+          "P2M": 0,
+          "P2P": 0,
+          "Recharge": 0
+        }
+      },
+      "hour_of_day_counts": {
+        "0": 3388,
+        "1": 2244,
+        "2": 1685,
+        "3": 1314,
+        "4": 1247,
+        "5": 1742,
+        "6": 3501,
+        "7": 5630,
+        "8": 8349,
+        "9": 10450,
+        "10": 13904,
+        "11": 16328,
+        "12": 17516,
+        "13": 15038,
+        "14": 11472,
+        "15": 12624,
+        "16": 13992,
+        "17": 18340,
+        "18": 20064,
+        "19": 21232,
+        "20": 18506,
+        "21": 16253,
+        "22": 9364,
+        "23": 5817
+      },
+      "sample_rows": [
+        {
+          "transaction id": "TXN0000000001",
+          "timestamp": "2024-10-08 15:17:28",
+          "transaction type": "P2P",
+          "merchant_category": "Entertainment",
+          "amount (INR)": 868,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "18-25",
+          "sender_state": "Delhi",
+          "sender_bank": "Axis",
+          "receiver_bank": "SBI",
+          "device_type": "Android",
+          "network_type": "4G",
+          "fraud_flag": 0,
+          "hour_of_day": 15,
+          "day_of_week": "Tuesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000000002",
+          "timestamp": "2024-04-11 06:56:00",
+          "transaction type": "P2M",
+          "merchant_category": "Grocery",
+          "amount (INR)": 1011,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "26-35",
+          "sender_state": "Uttar Pradesh",
+          "sender_bank": "ICICI",
+          "receiver_bank": "Axis",
+          "device_type": "iOS",
+          "network_type": "4G",
+          "fraud_flag": 0,
+          "hour_of_day": 6,
+          "day_of_week": "Thursday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000000003",
+          "timestamp": "2024-04-02 13:27:18",
+          "transaction type": "P2P",
+          "merchant_category": "Grocery",
+          "amount (INR)": 477,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "36-45",
+          "sender_state": "Karnataka",
+          "sender_bank": "Yes Bank",
+          "receiver_bank": "PNB",
+          "device_type": "Android",
+          "network_type": "4G",
+          "fraud_flag": 0,
+          "hour_of_day": 13,
+          "day_of_week": "Tuesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000000004",
+          "timestamp": "2024-01-07 10:09:17",
+          "transaction type": "P2P",
+          "merchant_category": "Fuel",
+          "amount (INR)": 2784,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "26-35",
+          "sender_state": "Delhi",
+          "sender_bank": "ICICI",
+          "receiver_bank": "PNB",
+          "device_type": "Android",
+          "network_type": "5G",
+          "fraud_flag": 0,
+          "hour_of_day": 10,
+          "day_of_week": "Sunday",
+          "is_weekend": 1
+        },
+        {
+          "transaction id": "TXN0000000005",
+          "timestamp": "2024-01-23 19:04:23",
+          "transaction type": "P2P",
+          "merchant_category": "Shopping",
+          "amount (INR)": 990,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "18-25",
+          "sender_state": "Delhi",
+          "sender_bank": "Axis",
+          "receiver_bank": "Yes Bank",
+          "device_type": "iOS",
+          "network_type": "WiFi",
+          "fraud_flag": 0,
+          "hour_of_day": 19,
+          "day_of_week": "Tuesday",
+          "is_weekend": 0
+        }
+      ],
+      "fraud_sample_rows": [
+        {
+          "transaction id": "TXN0000000741",
+          "timestamp": "2024-10-30 17:37:20",
+          "transaction type": "Recharge",
+          "merchant_category": "Healthcare",
+          "amount (INR)": 361,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "18-25",
+          "receiver_age_group": "18-25",
+          "sender_state": "Karnataka",
+          "sender_bank": "SBI",
+          "receiver_bank": "ICICI",
+          "device_type": "Android",
+          "network_type": "5G",
+          "fraud_flag": 1,
+          "hour_of_day": 17,
+          "day_of_week": "Wednesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000001229",
+          "timestamp": "2024-06-22 00:21:52",
+          "transaction type": "P2P",
+          "merchant_category": "Fuel",
+          "amount (INR)": 479,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "36-45",
+          "sender_state": "Karnataka",
+          "sender_bank": "SBI",
+          "receiver_bank": "HDFC",
+          "device_type": "iOS",
+          "network_type": "4G",
+          "fraud_flag": 1,
+          "hour_of_day": 0,
+          "day_of_week": "Saturday",
+          "is_weekend": 1
+        },
+        {
+          "transaction id": "TXN0000002778",
+          "timestamp": "2024-06-12 19:46:25",
+          "transaction type": "P2P",
+          "merchant_category": "Food",
+          "amount (INR)": 162,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "18-25",
+          "receiver_age_group": "36-45",
+          "sender_state": "Gujarat",
+          "sender_bank": "PNB",
+          "receiver_bank": "ICICI",
+          "device_type": "iOS",
+          "network_type": "4G",
+          "fraud_flag": 1,
+          "hour_of_day": 19,
+          "day_of_week": "Wednesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000003762",
+          "timestamp": "2024-01-30 19:57:42",
+          "transaction type": "P2M",
+          "merchant_category": "Transport",
+          "amount (INR)": 754,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "36-45",
+          "sender_state": "Karnataka",
+          "sender_bank": "ICICI",
+          "receiver_bank": "SBI",
+          "device_type": "Android",
+          "network_type": "5G",
+          "fraud_flag": 1,
+          "hour_of_day": 19,
+          "day_of_week": "Tuesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000003963",
+          "timestamp": "2024-11-28 21:36:02",
+          "transaction type": "P2P",
+          "merchant_category": "Healthcare",
+          "amount (INR)": 402,
+          "transaction_status": "SUCCESS",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "36-45",
+          "sender_state": "Maharashtra",
+          "sender_bank": "Yes Bank",
+          "receiver_bank": "Kotak",
+          "device_type": "Web",
+          "network_type": "4G",
+          "fraud_flag": 1,
+          "hour_of_day": 21,
+          "day_of_week": "Thursday",
+          "is_weekend": 0
+        }
+      ],
+      "failed_sample_rows": [
+        {
+          "transaction id": "TXN0000000061",
+          "timestamp": "2024-09-11 20:20:53",
+          "transaction type": "P2P",
+          "merchant_category": "Shopping",
+          "amount (INR)": 159,
+          "transaction_status": "FAILED",
+          "sender_age_group": "56+",
+          "receiver_age_group": "36-45",
+          "sender_state": "Tamil Nadu",
+          "sender_bank": "SBI",
+          "receiver_bank": "PNB",
+          "device_type": "Android",
+          "network_type": "5G",
+          "fraud_flag": 0,
+          "hour_of_day": 20,
+          "day_of_week": "Wednesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000000068",
+          "timestamp": "2024-08-14 18:30:01",
+          "transaction type": "P2M",
+          "merchant_category": "Shopping",
+          "amount (INR)": 221,
+          "transaction_status": "FAILED",
+          "sender_age_group": "46-55",
+          "receiver_age_group": "26-35",
+          "sender_state": "Delhi",
+          "sender_bank": "HDFC",
+          "receiver_bank": "IndusInd",
+          "device_type": "iOS",
+          "network_type": "5G",
+          "fraud_flag": 0,
+          "hour_of_day": 18,
+          "day_of_week": "Wednesday",
+          "is_weekend": 0
+        },
+        {
+          "transaction id": "TXN0000000153",
+          "timestamp": "2024-02-05 08:16:12",
+          "transaction type": "P2M",
+          "merchant_category": "Transport",
+          "amount (INR)": 16,
+          "transaction_status": "FAILED",
+          "sender_age_group": "26-35",
+          "receiver_age_group": "26-35",
+          "sender_state": "Uttar Pradesh",
+          "sender_bank": "PNB",
+          "receiver_bank": "PNB",
+          "device_type": "Android",
+          "network_type": "WiFi",
+          "fraud_flag": 0,
+          "hour_of_day": 8,
+          "day_of_week": "Monday",
+          "is_weekend": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Large original datasets & local databases (review license/size before committing)
+PS_20174392719_1491204439457_log.csv
+upi_transactions_2024.csv
+data/paytm_saathi.db
+data/paytm_saathi.db-wal
+data/paytm_saathi.db-shm
+data/uploads/
+data/tts_cache/
+data/synthetic/gig_worker_transactions.csv
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
